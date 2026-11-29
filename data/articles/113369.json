@@ -1,5 +1,5 @@
 {
- "date": "2026-11-28",
+ "date": "2026-11-29",
  "complexNo": "113369",
  "name": "힐스테이트다산",
  "articles": [
@@ -17,6 +17,36 @@
    "description": "왕추천.  27년1월25일 입주. 관리잘 된 집. 거실넓어요 집보여드려요",
    "realtor": "다산왕부동산 공인중개사사무소",
    "price_text": "67000"
+  },
+  {
+   "article_no": "2664681737",
+   "trade": "B1",
+   "deposit": 68000,
+   "rent": 0,
+   "area_exclusive": 84.69,
+   "area_supply": 113.05,
+   "floor": "고/23",
+   "building": "5211",
+   "direction": "ES",
+   "confirmed": "2026-11-28",
+   "description": "e조은추천.1월15일입주.시에어컨2.무융자.다산역.학세권.중앙공원",
+   "realtor": "다산e조은공인중개사사무소",
+   "price_text": "68000"
+  },
+  {
+   "article_no": "2664637975",
+   "trade": "B1",
+   "deposit": 68000,
+   "rent": 0,
+   "area_exclusive": 84.69,
+   "area_supply": 113.05,
+   "floor": "고/23",
+   "building": "5211",
+   "direction": "ES",
+   "confirmed": "2026-11-28",
+   "description": "추천,1월15일입주,관리잘된집,시.에2,다산역,초중고학세권",
+   "realtor": "현대미소공인중개사사무소",
+   "price_text": "68000"
   },
   {
    "article_no": "2664450746",
@@ -94,7 +124,7 @@
    "price_text": "68000"
   },
   {
-   "article_no": "2664450039",
+   "article_no": "2664643822",
    "trade": "B1",
    "deposit": 70000,
    "rent": 0,
@@ -103,13 +133,13 @@
    "floor": "중/29",
    "building": "5206",
    "direction": "SS",
-   "confirmed": "2026-11-27",
+   "confirmed": "2026-11-28",
    "description": "좋은집 추천1.입주협의.무융자.정남향.실거주 만족도 높은 후문앞동",
    "realtor": "다산로얄자이공인중개사사무소",
    "price_text": "70000"
   },
   {
-   "article_no": "2664208329",
+   "article_no": "2664622042",
    "trade": "B1",
    "deposit": 70000,
    "rent": 0,
@@ -118,9 +148,24 @@
    "floor": "중/29",
    "building": "5206",
    "direction": "SS",
-   "confirmed": "2026-11-26",
+   "confirmed": "2026-11-28",
    "description": "입주협의,정남향,햇살가득한집,후문동 인접",
    "realtor": "나라공인중개사",
+   "price_text": "70000"
+  },
+  {
+   "article_no": "2664638018",
+   "trade": "B1",
+   "deposit": 70000,
+   "rent": 0,
+   "area_exclusive": 84.69,
+   "area_supply": 113.05,
+   "floor": "중/29",
+   "building": "5206",
+   "direction": "SS",
+   "confirmed": "2026-11-28",
+   "description": "정남향,상태좋음,1월중순입주협의,초중고학세권,중앙공원",
+   "realtor": "현대미소공인중개사사무소",
    "price_text": "70000"
   },
   {
@@ -199,21 +244,6 @@
    "price_text": "70000"
   },
   {
-   "article_no": "2662392860",
-   "trade": "B1",
-   "deposit": 70000,
-   "rent": 0,
-   "area_exclusive": 84.69,
-   "area_supply": 113.05,
-   "floor": "중/29",
-   "building": "5206",
-   "direction": "SS",
-   "confirmed": "2026-11-17",
-   "description": "땡큐추천,로얄동로얄층,27년1,2월입주협의,학세권,다산역중심상권이용편리",
-   "realtor": "땡큐부동산공인중개사사무소",
-   "price_text": "70000"
-  },
-  {
    "article_no": "2662421536",
    "trade": "B1",
    "deposit": 70000,
@@ -226,6 +256,21 @@
    "confirmed": "2026-11-17",
    "description": "전세추천 l 역 가까운 로얄동 층 l 정남향 l 관리상태 좋아요",
    "realtor": "다산힐스드림공인중개사사무소",
+   "price_text": "70000"
+  },
+  {
+   "article_no": "2662392860",
+   "trade": "B1",
+   "deposit": 70000,
+   "rent": 0,
+   "area_exclusive": 84.69,
+   "area_supply": 113.05,
+   "floor": "중/29",
+   "building": "5206",
+   "direction": "SS",
+   "confirmed": "2026-11-17",
+   "description": "땡큐추천,로얄동로얄층,27년1,2월입주협의,학세권,다산역중심상권이용편리",
+   "realtor": "땡큐부동산공인중개사사무소",
    "price_text": "70000"
   },
   {
@@ -257,6 +302,21 @@
    "description": "27년2월 입주협의 시스템에어컨 2대 정남향 지하철 상가 공원 가까운동",
    "realtor": "다산신도시공인중개사사무소",
    "price_text": "73000"
+  },
+  {
+   "article_no": "2664639669",
+   "trade": "B1",
+   "deposit": 75000,
+   "rent": 0,
+   "area_exclusive": 84.69,
+   "area_supply": 113.05,
+   "floor": "중/29",
+   "building": "5203",
+   "direction": "SS",
+   "confirmed": "2026-11-28",
+   "description": "트인뷰,2월입주협의,정남향,시.에4대,상태좋음,초중고학세권,중앙공원",
+   "realtor": "현대미소공인중개사사무소",
+   "price_text": "75000"
   },
   {
    "article_no": "2664451157",
@@ -304,6 +364,21 @@
    "price_text": "75000"
   },
   {
+   "article_no": "2664651903",
+   "trade": "B1",
+   "deposit": 75000,
+   "rent": 0,
+   "area_exclusive": 84.69,
+   "area_supply": 113.05,
+   "floor": "저/29",
+   "building": "5208",
+   "direction": "ES",
+   "confirmed": "2026-11-28",
+   "description": "빠른입주 협의가능,컨디션 최상,직접보면반하는 집,다산역도보권,학세",
+   "realtor": "다산바로바로부동산중개",
+   "price_text": "75000"
+  },
+  {
    "article_no": "2660854736",
    "trade": "B1",
    "deposit": 75000,
@@ -316,21 +391,6 @@
    "confirmed": "2026-11-10",
    "description": "입주협의.정남향.트인 단지뷰.역가까운 동. 중앙공원.다산초중고 학세권",
    "realtor": "유승좋은날공인중개사사무소",
-   "price_text": "75000"
-  },
-  {
-   "article_no": "2658842190",
-   "trade": "B1",
-   "deposit": 75000,
-   "rent": 0,
-   "area_exclusive": 84.69,
-   "area_supply": 113.05,
-   "floor": "저/29",
-   "building": "5208",
-   "direction": "ES",
-   "confirmed": "2026-10-31",
-   "description": "빠른입주 협의가능,컨디션 최상,직접보면반하는 집,다산역도보권,학세",
-   "realtor": "다산바로바로부동산중개",
    "price_text": "75000"
   },
   {
@@ -407,6 +467,21 @@
    "description": "THE힐pick, 귀한월세, 2월협의, 로얄동층, 반려동물X",
    "realtor": "다산더힐공인중개사사무소",
    "price_text": "15000/280"
+  },
+  {
+   "article_no": "2664638451",
+   "trade": "B2",
+   "deposit": 10000,
+   "rent": 300,
+   "area_exclusive": 84.69,
+   "area_supply": 113.05,
+   "floor": "저/24",
+   "building": "5204",
+   "direction": "SS",
+   "confirmed": "2026-11-28",
+   "description": "정남향,입주협의,상태좋음,초중고학세권,중앙공원",
+   "realtor": "현대미소공인중개사사무소",
+   "price_text": "10000/300"
   },
   {
    "article_no": "2664399799",
