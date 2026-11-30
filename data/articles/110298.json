@@ -1,5 +1,5 @@
 {
- "date": "2026-11-29",
+ "date": "2026-11-30",
  "complexNo": "110298",
  "name": "다산롯데캐슬",
  "articles": [
@@ -19,7 +19,7 @@
    "price_text": "67000"
   },
   {
-   "article_no": "2664687938",
+   "article_no": "2664724963",
    "trade": "B1",
    "deposit": 75000,
    "rent": 0,
@@ -28,13 +28,13 @@
    "floor": "19/25",
    "building": "2203",
    "direction": "WS",
-   "confirmed": "2026-11-29",
+   "confirmed": "2026-11-30",
    "description": "집구할땐A이선유A,입주협의,엘배2대,중문,입지좋은 대단지 아파트",
    "realtor": "다산이선유공인중개사사무소",
    "price_text": "75000"
   },
   {
-   "article_no": "2664687637",
+   "article_no": "2664724480",
    "trade": "B1",
    "deposit": 75000,
    "rent": 0,
@@ -43,9 +43,39 @@
    "floor": "19/25",
    "building": "2203",
    "direction": "ES",
-   "confirmed": "2026-11-29",
+   "confirmed": "2026-11-30",
    "description": "i 12월 입주협의 i 다산 생활권 최고위치 i 학세권 i 중문 i",
    "realtor": "다산안녕공인중개사사무소",
+   "price_text": "75000"
+  },
+  {
+   "article_no": "2664724485",
+   "trade": "B1",
+   "deposit": 75000,
+   "rent": 0,
+   "area_exclusive": 84.97,
+   "area_supply": 113.2,
+   "floor": "19/25",
+   "building": "2203",
+   "direction": "WS",
+   "confirmed": "2026-11-30",
+   "description": "입주협의가능, 선호도 높은 A타입, 주인거주로 관리잘된집",
+   "realtor": "이음공인중개사사무소",
+   "price_text": "75000"
+  },
+  {
+   "article_no": "2664729772",
+   "trade": "B1",
+   "deposit": 75000,
+   "rent": 0,
+   "area_exclusive": 84.97,
+   "area_supply": 113.2,
+   "floor": "19/25",
+   "building": "2203",
+   "direction": "WS",
+   "confirmed": "2026-11-30",
+   "description": "다산역 초역세권, 엘베 2대 코어 트인 조망 A타입",
+   "realtor": "지킴 공인중개사사무소",
    "price_text": "75000"
   },
   {
@@ -64,7 +94,7 @@
    "price_text": "75000"
   },
   {
-   "article_no": "2664628927",
+   "article_no": "2664520273",
    "trade": "B1",
    "deposit": 75000,
    "rent": 0,
@@ -73,13 +103,13 @@
    "floor": "19/25",
    "building": "2203",
    "direction": "WS",
-   "confirmed": "2026-11-28",
-   "description": "입주협의가능, 선호도 높은 A타입, 주인거주로 관리잘된집",
-   "realtor": "이음공인중개사사무소",
+   "confirmed": "2026-11-27",
+   "description": "채광좋고 상권가까움 무융자 다산역 도보5분 날짜협의 가능",
+   "realtor": "다산위너공인중개사사무소",
    "price_text": "75000"
   },
   {
-   "article_no": "2664574758",
+   "article_no": "2664358150",
    "trade": "B1",
    "deposit": 75000,
    "rent": 0,
@@ -88,9 +118,9 @@
    "floor": "19/25",
    "building": "2203",
    "direction": "WS",
-   "confirmed": "2026-11-28",
-   "description": "다산역 초역세권, 엘베 2대 코어 트인 조망 A타입",
-   "realtor": "지킴 공인중개사사무소",
+   "confirmed": "2026-11-27",
+   "description": "입주협의, 역세권단지,중심상가이용편리",
+   "realtor": "나라공인중개사사무소",
    "price_text": "75000"
   },
   {
@@ -121,51 +151,6 @@
    "confirmed": "2026-11-27",
    "description": "e조은추천.입주협의.중문.초중고학세권.다사역역세권.중심상권",
    "realtor": "다산e조은공인중개사사무소",
-   "price_text": "75000"
-  },
-  {
-   "article_no": "2664358150",
-   "trade": "B1",
-   "deposit": 75000,
-   "rent": 0,
-   "area_exclusive": 84.97,
-   "area_supply": 113.2,
-   "floor": "19/25",
-   "building": "2203",
-   "direction": "WS",
-   "confirmed": "2026-11-27",
-   "description": "입주협의, 역세권단지,중심상가이용편리",
-   "realtor": "나라공인중개사사무소",
-   "price_text": "75000"
-  },
-  {
-   "article_no": "2664520273",
-   "trade": "B1",
-   "deposit": 75000,
-   "rent": 0,
-   "area_exclusive": 84.97,
-   "area_supply": 113.2,
-   "floor": "19/25",
-   "building": "2203",
-   "direction": "WS",
-   "confirmed": "2026-11-27",
-   "description": "채광좋고 상권가까움 무융자 다산역 도보5분 날짜협의 가능",
-   "realtor": "다산위너공인중개사사무소",
-   "price_text": "75000"
-  },
-  {
-   "article_no": "2664410904",
-   "trade": "B1",
-   "deposit": 75000,
-   "rent": 0,
-   "area_exclusive": 84.97,
-   "area_supply": 113.2,
-   "floor": "19/25",
-   "building": "2203",
-   "direction": "WS",
-   "confirmed": "2026-11-27",
-   "description": "A급강추.복드림.융자무.엘베2대.초역세권.트인뷰.다산역.초중고인접",
-   "realtor": "다산복드림부동산공인중개사사무소",
    "price_text": "75000"
   },
   {
@@ -304,21 +289,6 @@
    "price_text": "75000"
   },
   {
-   "article_no": "2662656992",
-   "trade": "B1",
-   "deposit": 75000,
-   "rent": 0,
-   "area_exclusive": 84.97,
-   "area_supply": 113.2,
-   "floor": "19/25",
-   "building": "2203",
-   "direction": "WS",
-   "confirmed": "2026-11-18",
-   "description": "날짜협의가능. 판상형. 84A타입. 학교와 가까운 동. 채광좋음",
-   "realtor": "다산8호선공인중개사사무소",
-   "price_text": "75000"
-  },
-  {
    "article_no": "2662681825",
    "trade": "B1",
    "deposit": 75000,
@@ -331,6 +301,21 @@
    "confirmed": "2026-11-18",
    "description": "땡큐추천,로얄동로얄층,컨디션최상,학세권,다산역중심상권이용편리,입주협의",
    "realtor": "땡큐부동산공인중개사사무소",
+   "price_text": "75000"
+  },
+  {
+   "article_no": "2662656992",
+   "trade": "B1",
+   "deposit": 75000,
+   "rent": 0,
+   "area_exclusive": 84.97,
+   "area_supply": 113.2,
+   "floor": "19/25",
+   "building": "2203",
+   "direction": "WS",
+   "confirmed": "2026-11-18",
+   "description": "날짜협의가능. 판상형. 84A타입. 학교와 가까운 동. 채광좋음",
+   "realtor": "다산8호선공인중개사사무소",
    "price_text": "75000"
   },
   {
@@ -634,7 +619,7 @@
    "price_text": "85000"
   },
   {
-   "article_no": "2664687959",
+   "article_no": "2664724991",
    "trade": "B2",
    "deposit": 50000,
    "rent": 100,
@@ -643,9 +628,39 @@
    "floor": "19/25",
    "building": "2203",
    "direction": "WS",
-   "confirmed": "2026-11-29",
+   "confirmed": "2026-11-30",
    "description": "집구할땐A이선유A,입주협의,엘배2대,중문,입지좋은 대단지 아파트",
    "realtor": "다산이선유공인중개사사무소",
+   "price_text": "50000/100"
+  },
+  {
+   "article_no": "2664724257",
+   "trade": "B2",
+   "deposit": 50000,
+   "rent": 100,
+   "area_exclusive": 84.97,
+   "area_supply": 113.2,
+   "floor": "19/25",
+   "building": "2203",
+   "direction": "WS",
+   "confirmed": "2026-11-30",
+   "description": "입주협의가능, 선호도 높은 A타입, 주인거주로 관리잘된집",
+   "realtor": "이음공인중개사사무소",
+   "price_text": "50000/100"
+  },
+  {
+   "article_no": "2664724481",
+   "trade": "B2",
+   "deposit": 50000,
+   "rent": 100,
+   "area_exclusive": 84.97,
+   "area_supply": 113.2,
+   "floor": "19/25",
+   "building": "2203",
+   "direction": "ES",
+   "confirmed": "2026-11-30",
+   "description": "i 주인거주로 관리 잘된 집 i 다산역 중심상권 이용편리 i 중문 i",
+   "realtor": "다산안녕공인중개사사무소",
    "price_text": "50000/100"
   },
   {
@@ -664,22 +679,7 @@
    "price_text": "50000/100"
   },
   {
-   "article_no": "2664687634",
-   "trade": "B2",
-   "deposit": 50000,
-   "rent": 100,
-   "area_exclusive": 84.97,
-   "area_supply": 113.2,
-   "floor": "19/25",
-   "building": "2203",
-   "direction": "ES",
-   "confirmed": "2026-11-29",
-   "description": "i 주인거주로 관리 잘된 집 i 다산역 중심상권 이용편리 i 중문 i",
-   "realtor": "다산안녕공인중개사사무소",
-   "price_text": "50000/100"
-  },
-  {
-   "article_no": "2664628920",
+   "article_no": "2664687959",
    "trade": "B2",
    "deposit": 50000,
    "rent": 100,
@@ -688,9 +688,9 @@
    "floor": "19/25",
    "building": "2203",
    "direction": "WS",
-   "confirmed": "2026-11-28",
-   "description": "입주협의가능, 선호도 높은 A타입, 주인거주로 관리잘된집",
-   "realtor": "이음공인중개사사무소",
+   "confirmed": "2026-11-29",
+   "description": "집구할땐A이선유A,입주협의,엘배2대,중문,입지좋은 대단지 아파트",
+   "realtor": "다산이선유공인중개사사무소",
    "price_text": "50000/100"
   },
   {
@@ -709,21 +709,6 @@
    "price_text": "50000/100"
   },
   {
-   "article_no": "2664570296",
-   "trade": "B2",
-   "deposit": 50000,
-   "rent": 100,
-   "area_exclusive": 84.97,
-   "area_supply": 113.2,
-   "floor": "19/25",
-   "building": "2203",
-   "direction": "WS",
-   "confirmed": "2026-11-28",
-   "description": "집구할땐A이선유A,입주협의,엘배2대,중문,입지좋은 대단지 아파트",
-   "realtor": "다산이선유공인중개사사무소",
-   "price_text": "50000/100"
-  },
-  {
    "article_no": "2664520251",
    "trade": "B2",
    "deposit": 50000,
@@ -739,21 +724,6 @@
    "price_text": "50000/100"
   },
   {
-   "article_no": "2664358162",
-   "trade": "B2",
-   "deposit": 50000,
-   "rent": 100,
-   "area_exclusive": 84.97,
-   "area_supply": 113.2,
-   "floor": "19/25",
-   "building": "2203",
-   "direction": "WS",
-   "confirmed": "2026-11-27",
-   "description": "입주협의, 역세권단지,중심상가이용편리",
-   "realtor": "나라공인중개사사무소",
-   "price_text": "50000/100"
-  },
-  {
    "article_no": "2664403913",
    "trade": "B2",
    "deposit": 50000,
@@ -766,6 +736,21 @@
    "confirmed": "2026-11-27",
    "description": "해잘들고트인뷰, 다산역,초중고 인접 로얄동층, 입주협의",
    "realtor": "다산역롯데 단지넷 부동산 공인중개사사무소",
+   "price_text": "50000/100"
+  },
+  {
+   "article_no": "2664358162",
+   "trade": "B2",
+   "deposit": 50000,
+   "rent": 100,
+   "area_exclusive": 84.97,
+   "area_supply": 113.2,
+   "floor": "19/25",
+   "building": "2203",
+   "direction": "WS",
+   "confirmed": "2026-11-27",
+   "description": "입주협의, 역세권단지,중심상가이용편리",
+   "realtor": "나라공인중개사사무소",
    "price_text": "50000/100"
   },
   {
@@ -814,21 +799,6 @@
    "price_text": "50000/100"
   },
   {
-   "article_no": "2664105233",
-   "trade": "B2",
-   "deposit": 50000,
-   "rent": 100,
-   "area_exclusive": 84.97,
-   "area_supply": 113.2,
-   "floor": "19/25",
-   "building": "2203",
-   "direction": "WS",
-   "confirmed": "2026-11-25",
-   "description": "코코추천, 빠른입주협의, 주인거주, 집상태굿, 트인부, 다산역, 학세권",
-   "realtor": "다산코코이편한부동산중개사무소",
-   "price_text": "50000/100"
-  },
-  {
    "article_no": "2664027849",
    "trade": "B2",
    "deposit": 50000,
@@ -841,6 +811,21 @@
    "confirmed": "2026-11-25",
    "description": "추천 탁트인뷰 중문 컨디션굿 입주협의 다산역5분 상가이용편리",
    "realtor": "다산롯데캐슬 공인중개사사무소",
+   "price_text": "50000/100"
+  },
+  {
+   "article_no": "2664105233",
+   "trade": "B2",
+   "deposit": 50000,
+   "rent": 100,
+   "area_exclusive": 84.97,
+   "area_supply": 113.2,
+   "floor": "19/25",
+   "building": "2203",
+   "direction": "WS",
+   "confirmed": "2026-11-25",
+   "description": "코코추천, 빠른입주협의, 주인거주, 집상태굿, 트인부, 다산역, 학세권",
+   "realtor": "다산코코이편한부동산중개사무소",
    "price_text": "50000/100"
   },
   {

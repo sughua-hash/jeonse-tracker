@@ -1,5 +1,5 @@
 {
- "date": "2026-11-29",
+ "date": "2026-11-30",
  "complexNo": "110765",
  "name": "고덕숲아이파크",
  "articles": [
@@ -17,6 +17,21 @@
    "description": "",
    "realtor": "나라공인",
    "price_text": "95000"
+  },
+  {
+   "article_no": "2664756080",
+   "trade": "B1",
+   "deposit": 110000,
+   "rent": 0,
+   "area_exclusive": 108.24,
+   "area_supply": 137.28,
+   "floor": "중/22",
+   "building": "106",
+   "direction": "SS",
+   "confirmed": "2026-11-30",
+   "description": "단독.풀옵션 융무 남향 명문중고교 구립서관 근거리입니다",
+   "realtor": "대일공인중개사",
+   "price_text": "110000"
   }
  ]
 }

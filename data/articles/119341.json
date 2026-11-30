@@ -1,5 +1,5 @@
 {
- "date": "2026-11-29",
+ "date": "2026-11-30",
  "complexNo": "119341",
  "name": "고덕아르테온",
  "articles": [
@@ -139,7 +139,7 @@
    "price_text": "102000"
   },
   {
-   "article_no": "2664689539",
+   "article_no": "2664727206",
    "trade": "B1",
    "deposit": 105000,
    "rent": 0,
@@ -148,7 +148,7 @@
    "floor": "고/31",
    "building": "303",
    "direction": "SS",
-   "confirmed": "2026-11-29",
+   "confirmed": "2026-11-30",
    "description": "34  융무  시스템4대   식세기  입주일 협의 시원한 뷰",
    "realtor": "고덕리더스부동산공인중개사사무소",
    "price_text": "105000"
@@ -169,7 +169,7 @@
    "price_text": "105000"
   },
   {
-   "article_no": "2664624087",
+   "article_no": "2664642073",
    "trade": "B1",
    "deposit": 105000,
    "rent": 0,
@@ -179,8 +179,8 @@
    "building": "303",
    "direction": "SS",
    "confirmed": "2026-11-28",
-   "description": "빠른입주 가능, 풀에어컨, 해잘드는집, 초품아,초역세권, 커뮤니티우수",
-   "realtor": "고덕굿모닝(437-6009)공인중개사사무소",
+   "description": "추천, 예쁜 단지 뷰, 풀에어컨, 초품아, 명품 커뮤니티, 빠른 입주 가",
+   "realtor": "자이햇살공인중개사사무소",
    "price_text": "105000"
   },
   {
@@ -214,7 +214,7 @@
    "price_text": "105000"
   },
   {
-   "article_no": "2664642073",
+   "article_no": "2664624087",
    "trade": "B1",
    "deposit": 105000,
    "rent": 0,
@@ -224,8 +224,8 @@
    "building": "303",
    "direction": "SS",
    "confirmed": "2026-11-28",
-   "description": "추천, 예쁜 단지 뷰, 풀에어컨, 초품아, 명품 커뮤니티, 빠른 입주 가",
-   "realtor": "자이햇살공인중개사사무소",
+   "description": "빠른입주 가능, 풀에어컨, 해잘드는집, 초품아,초역세권, 커뮤니티우수",
+   "realtor": "고덕굿모닝(437-6009)공인중개사사무소",
    "price_text": "105000"
   },
   {
@@ -244,21 +244,6 @@
    "price_text": "105000"
   },
   {
-   "article_no": "2664398165",
-   "trade": "B1",
-   "deposit": 105000,
-   "rent": 0,
-   "area_exclusive": 84.95,
-   "area_supply": 114.58,
-   "floor": "저/31",
-   "building": "303",
-   "direction": "WS",
-   "confirmed": "2026-11-27",
-   "description": "빠른입주가능. 날짜 조율 가능. 풀에어컨. 초품아. 역세권.우수 커뮤니티",
-   "realtor": "고덕햇살426-3336공인중개사사무소",
-   "price_text": "105000"
-  },
-  {
    "article_no": "2664425465",
    "trade": "B1",
    "deposit": 105000,
@@ -271,6 +256,21 @@
    "confirmed": "2026-11-27",
    "description": "추천,젊은세대가 살기 좋은집,풀에어컨,장기거주가능",
    "realtor": "신고덕(427-8955)공인중개사사무소",
+   "price_text": "105000"
+  },
+  {
+   "article_no": "2664398165",
+   "trade": "B1",
+   "deposit": 105000,
+   "rent": 0,
+   "area_exclusive": 84.95,
+   "area_supply": 114.58,
+   "floor": "저/31",
+   "building": "303",
+   "direction": "WS",
+   "confirmed": "2026-11-27",
+   "description": "빠른입주가능. 날짜 조율 가능. 풀에어컨. 초품아. 역세권.우수 커뮤니티",
+   "realtor": "고덕햇살426-3336공인중개사사무소",
    "price_text": "105000"
   },
   {
@@ -289,21 +289,6 @@
    "price_text": "105000"
   },
   {
-   "article_no": "2663988749",
-   "trade": "B1",
-   "deposit": 105000,
-   "rent": 0,
-   "area_exclusive": 84.95,
-   "area_supply": 114.58,
-   "floor": "저/31",
-   "building": "303",
-   "direction": "SS",
-   "confirmed": "2026-11-25",
-   "description": "T 02 3013 2500 단독세대 풀시에 효율적인구조 풍부한채광",
-   "realtor": "부동산뉴스공인중개사사무소",
-   "price_text": "105000"
-  },
-  {
    "article_no": "2664085018",
    "trade": "B1",
    "deposit": 105000,
@@ -316,6 +301,21 @@
    "confirmed": "2026-11-25",
    "description": "풀 에어컨.빠른입주 가능.초품아.정원뷰가 예쁜집.컨디션굿",
    "realtor": "골드공인중개사사무소",
+   "price_text": "105000"
+  },
+  {
+   "article_no": "2663988749",
+   "trade": "B1",
+   "deposit": 105000,
+   "rent": 0,
+   "area_exclusive": 84.95,
+   "area_supply": 114.58,
+   "floor": "저/31",
+   "building": "303",
+   "direction": "SS",
+   "confirmed": "2026-11-25",
+   "description": "T 02 3013 2500 단독세대 풀시에 효율적인구조 풍부한채광",
+   "realtor": "부동산뉴스공인중개사사무소",
    "price_text": "105000"
   },
   {
@@ -361,381 +361,6 @@
    "confirmed": "2026-11-28",
    "description": "추천.빠른 입주.로얄동층.채광좋은 트인뷰.풀에어컨.최상급 커뮤니티",
    "realtor": "키움공인중개사사무소",
-   "price_text": "105000"
-  },
-  {
-   "article_no": "2664682392",
-   "trade": "B1",
-   "deposit": 105000,
-   "rent": 0,
-   "area_exclusive": 84.93,
-   "area_supply": 114.35,
-   "floor": "고/21",
-   "building": "301",
-   "direction": "EE",
-   "confirmed": "2026-11-28",
-   "description": "풀에어컨 뷰좋고 관리잘됨",
-   "realtor": "고덕첫번째공인중개사사무소",
-   "price_text": "105000"
-  },
-  {
-   "article_no": "2664651989",
-   "trade": "B1",
-   "deposit": 105000,
-   "rent": 0,
-   "area_exclusive": 84.93,
-   "area_supply": 114.35,
-   "floor": "고/21",
-   "building": "301",
-   "direction": "SS",
-   "confirmed": "2026-11-28",
-   "description": "풀에어컨.채광좋은 고층뷰.쾌적한 단지내 환경.최상급 커뮤니티",
-   "realtor": "키움공인중개사사무소",
-   "price_text": "105000"
-  },
-  {
-   "article_no": "2664681512",
-   "trade": "B1",
-   "deposit": 105000,
-   "rent": 0,
-   "area_exclusive": 84.93,
-   "area_supply": 114.35,
-   "floor": "고/21",
-   "building": "301",
-   "direction": "SS",
-   "confirmed": "2026-11-28",
-   "description": "고덕천뷰,로얄동 융무 풀에어컨 ,격조높은 커뮤니티 입주 27년 1월말",
-   "realtor": "센트럴부자공인중개사사무소",
-   "price_text": "105000"
-  },
-  {
-   "article_no": "2664644484",
-   "trade": "B1",
-   "deposit": 105000,
-   "rent": 0,
-   "area_exclusive": 84.93,
-   "area_supply": 114.35,
-   "floor": "고/21",
-   "building": "301",
-   "direction": "EE",
-   "confirmed": "2026-11-28",
-   "description": "탑 단.독. 고덕천 전망. 사계절 뷰 예쁜 집 . 우수 커뮤니티 시설.",
-   "realtor": "고덕탑공인중개사사무소",
-   "price_text": "105000"
-  },
-  {
-   "article_no": "2664608394",
-   "trade": "B1",
-   "deposit": 105000,
-   "rent": 0,
-   "area_exclusive": 84.93,
-   "area_supply": 114.35,
-   "floor": "고/21",
-   "building": "301",
-   "direction": "EE",
-   "confirmed": "2026-11-28",
-   "description": "5호선 역세권. 풀에어컨. 하늘뻥뷰. 녹지 풍부한 고덕천 산책로 이용편리",
-   "realtor": "참좋은공인중개사사무소",
-   "price_text": "105000"
-  },
-  {
-   "article_no": "2664594600",
-   "trade": "B1",
-   "deposit": 105000,
-   "rent": 0,
-   "area_exclusive": 84.93,
-   "area_supply": 114.35,
-   "floor": "고/21",
-   "building": "301",
-   "direction": "ES",
-   "confirmed": "2026-11-28",
-   "description": "탁트인뻥뷰최상 풀에어컨 채광좋은로얄동층 커뮤니티우수 초품아",
-   "realtor": "고덕스카이공인중개사사무소",
-   "price_text": "105000"
-  },
-  {
-   "article_no": "2664642322",
-   "trade": "B1",
-   "deposit": 105000,
-   "rent": 0,
-   "area_exclusive": 84.93,
-   "area_supply": 114.35,
-   "floor": "고/21",
-   "building": "301",
-   "direction": "EE",
-   "confirmed": "2026-11-28",
-   "description": "추천, 탁트인 환한 뷰, 풀에어컨, 명품 커뮤니티, 초품아",
-   "realtor": "자이햇살공인중개사사무소",
-   "price_text": "105000"
-  },
-  {
-   "article_no": "2664615933",
-   "trade": "B1",
-   "deposit": 105000,
-   "rent": 0,
-   "area_exclusive": 84.93,
-   "area_supply": 114.35,
-   "floor": "고/21",
-   "building": "301",
-   "direction": "SS",
-   "confirmed": "2026-11-28",
-   "description": "T3013 2500. 커뮤니티시설 굿. 남향. 풀에어컨. 우수학군 채광굿",
-   "realtor": "부동산뉴스공인중개사사무소",
-   "price_text": "105000"
-  },
-  {
-   "article_no": "2664576169",
-   "trade": "B1",
-   "deposit": 105000,
-   "rent": 0,
-   "area_exclusive": 84.93,
-   "area_supply": 114.35,
-   "floor": "고/21",
-   "building": "301",
-   "direction": "EE",
-   "confirmed": "2026-11-28",
-   "description": "알찬 강.력.추.천. 34P 융자없는집 뻥뷰 컨디션굿 고덕천뷰 전망굿",
-   "realtor": "알찬(406-4900)공인중개사사무소",
-   "price_text": "105000"
-  },
-  {
-   "article_no": "2664585788",
-   "trade": "B1",
-   "deposit": 105000,
-   "rent": 0,
-   "area_exclusive": 84.93,
-   "area_supply": 114.35,
-   "floor": "고/21",
-   "building": "301",
-   "direction": "SS",
-   "confirmed": "2026-11-28",
-   "description": "금터 34B 남다른 채광 막힘없는 리버뷰 정갈하고 깔끔한 컨디션 풀에",
-   "realtor": "고덕그라시움금터부동산공인중개사사무소",
-   "price_text": "105000"
-  },
-  {
-   "article_no": "2664652230",
-   "trade": "B1",
-   "deposit": 105000,
-   "rent": 0,
-   "area_exclusive": 84.93,
-   "area_supply": 114.35,
-   "floor": "고/21",
-   "building": "301",
-   "direction": "SS",
-   "confirmed": "2026-11-28",
-   "description": "초역세권, 로얄동, 편의시설우수",
-   "realtor": "고덕하나부동산공인중개사사무소",
-   "price_text": "105000"
-  },
-  {
-   "article_no": "2664681541",
-   "trade": "B1",
-   "deposit": 105000,
-   "rent": 0,
-   "area_exclusive": 84.93,
-   "area_supply": 114.35,
-   "floor": "고/21",
-   "building": "301",
-   "direction": "EE",
-   "confirmed": "2026-11-28",
-   "description": "추천 고층 뻥 뷰 채광좋음  에4 내부컨디션 굿 융무 초품아",
-   "realtor": "그라시움이화공인중개사사무소",
-   "price_text": "105000"
-  },
-  {
-   "article_no": "2664682025",
-   "trade": "B1",
-   "deposit": 105000,
-   "rent": 0,
-   "area_exclusive": 84.93,
-   "area_supply": 114.35,
-   "floor": "고/21",
-   "building": "301",
-   "direction": "SS",
-   "confirmed": "2026-11-28",
-   "description": "34p 귀한전세  융무 고층뻥뷰 풀에어컨 관리잘된 밝은집",
-   "realtor": "고덕리더스부동산공인중개사사무소",
-   "price_text": "105000"
-  },
-  {
-   "article_no": "2664573113",
-   "trade": "B1",
-   "deposit": 105000,
-   "rent": 0,
-   "area_exclusive": 84.93,
-   "area_supply": 114.35,
-   "floor": "고/21",
-   "building": "301",
-   "direction": "SS",
-   "confirmed": "2026-11-28",
-   "description": "추천. 확트인뷰. 풀에어컨. 융자없고 관리잘된집",
-   "realtor": "그라시움하늘공인중개사사무소",
-   "price_text": "105000"
-  },
-  {
-   "article_no": "2664650366",
-   "trade": "B1",
-   "deposit": 105000,
-   "rent": 0,
-   "area_exclusive": 84.93,
-   "area_supply": 114.35,
-   "floor": "고/21",
-   "building": "301",
-   "direction": "SS",
-   "confirmed": "2026-11-28",
-   "description": "2월입주   막힘 없는 뷰  채광 좋은집 시스템에어컨풀",
-   "realtor": "고덕그라시움사랑부동산중개",
-   "price_text": "105000"
-  },
-  {
-   "article_no": "2664596420",
-   "trade": "B1",
-   "deposit": 105000,
-   "rent": 0,
-   "area_exclusive": 84.93,
-   "area_supply": 114.35,
-   "floor": "고/21",
-   "building": "301",
-   "direction": "SS",
-   "confirmed": "2026-11-28",
-   "description": "에어컨풀, 탁트인뷰 채광좋은집, 초품아, 커뮤니티우수, 지하세대창고",
-   "realtor": "고덕굿모닝(437-6009)공인중개사사무소",
-   "price_text": "105000"
-  },
-  {
-   "article_no": "2664357183",
-   "trade": "B1",
-   "deposit": 105000,
-   "rent": 0,
-   "area_exclusive": 84.93,
-   "area_supply": 114.35,
-   "floor": "고/21",
-   "building": "301",
-   "direction": "SS",
-   "confirmed": "2026-11-27",
-   "description": "금터 34B 남다른 채광 막힘없는 리버뷰 정갈하고 깔끔한 컨디션 풀에",
-   "realtor": "고덕그라시움금터부동산공인중개사사무소",
-   "price_text": "105000"
-  },
-  {
-   "article_no": "2664398874",
-   "trade": "B1",
-   "deposit": 105000,
-   "rent": 0,
-   "area_exclusive": 84.93,
-   "area_supply": 114.35,
-   "floor": "고/21",
-   "building": "301",
-   "direction": "SS",
-   "confirmed": "2026-11-27",
-   "description": "고층 시원한 뻥뷰. 풀에어컨. 초품아. 역세권. 명문학군. 우수 커뮤니티",
-   "realtor": "고덕햇살426-3336공인중개사사무소",
-   "price_text": "105000"
-  },
-  {
-   "article_no": "2664239614",
-   "trade": "B1",
-   "deposit": 105000,
-   "rent": 0,
-   "area_exclusive": 84.93,
-   "area_supply": 114.35,
-   "floor": "고/21",
-   "building": "301",
-   "direction": "EE",
-   "confirmed": "2026-11-26",
-   "description": "입주추천 집보여드림 풀에어컨 쾌적한 고덕천뷰 내부깔끔 초품아",
-   "realtor": "미르(426-1120)공인중개사사무소",
-   "price_text": "105000"
-  },
-  {
-   "article_no": "2664028105",
-   "trade": "B1",
-   "deposit": 105000,
-   "rent": 0,
-   "area_exclusive": 84.93,
-   "area_supply": 114.35,
-   "floor": "고/21",
-   "building": "301",
-   "direction": "EE",
-   "confirmed": "2026-11-25",
-   "description": "추천  뻥트인고덕천뷰 시스템에어컨풀옵션  눈부신채광",
-   "realtor": "고덕선경(428-3939)공인중개사사무소",
-   "price_text": "105000"
-  },
-  {
-   "article_no": "2664644666",
-   "trade": "B1",
-   "deposit": 105000,
-   "rent": 0,
-   "area_exclusive": 84.93,
-   "area_supply": 114.35,
-   "floor": "고/21",
-   "building": "301",
-   "direction": "SS",
-   "confirmed": "2026-11-28",
-   "description": "역세권,  에어컨,  앞트인 예쁜 전망,  채광 굿.",
-   "realtor": "단지내행복그라시움공인중개사사무소",
-   "price_text": "105000"
-  },
-  {
-   "article_no": "2662393206",
-   "trade": "B1",
-   "deposit": 105000,
-   "rent": 0,
-   "area_exclusive": 84.93,
-   "area_supply": 114.35,
-   "floor": "고/21",
-   "building": "301",
-   "direction": "WS",
-   "confirmed": "2026-11-17",
-   "description": "2월입주   막힘 없는 뷰  채광 좋은집 시스템에어컨풀",
-   "realtor": "사랑부동산공인중개사사무소",
-   "price_text": "105000"
-  },
-  {
-   "article_no": "2664667121",
-   "trade": "B1",
-   "deposit": 105000,
-   "rent": 0,
-   "area_exclusive": 84.93,
-   "area_supply": 114.35,
-   "floor": "고/21",
-   "building": "301",
-   "direction": "SS",
-   "confirmed": "2026-11-28",
-   "description": "손님만우수학군 멋진뷰",
-   "realtor": "스마트그라시움공인중개사사무소",
-   "price_text": "105000"
-  },
-  {
-   "article_no": "2664489948",
-   "trade": "B1",
-   "deposit": 105000,
-   "rent": 0,
-   "area_exclusive": 84.93,
-   "area_supply": 114.35,
-   "floor": "고/21",
-   "building": "301",
-   "direction": "SS",
-   "confirmed": "2026-11-27",
-   "description": "급전세, 무융, 2월협의,에4, 로얄층 막힘없는 뷰, 커뮤니티 최고",
-   "realtor": "강동명문공인중개사사무소",
-   "price_text": "105000"
-  },
-  {
-   "article_no": "2659440148",
-   "trade": "B1",
-   "deposit": 105000,
-   "rent": 0,
-   "area_exclusive": 84.93,
-   "area_supply": 114.35,
-   "floor": "고/21",
-   "building": "301",
-   "direction": "EE",
-   "confirmed": "2026-11-03",
-   "description": "34, 사방트인뷰,선호하는 타입의 밝은 집,다양한커뮤니티,에어컨풀",
-   "realtor": "고일공인중개사사무소",
    "price_text": "105000"
   },
   {
@@ -874,78 +499,33 @@
    "price_text": "108000"
   },
   {
-   "article_no": "2664457554",
+   "article_no": "2664734746",
    "trade": "B1",
    "deposit": 110000,
    "rent": 0,
    "area_exclusive": 84.93,
    "area_supply": 114.35,
-   "floor": "고/21",
-   "building": "301",
+   "floor": "고/15",
+   "building": "305",
+   "direction": "WS",
+   "confirmed": "2026-11-30",
+   "description": "선호 구조 동 호수 빠른 입주 막힘 없는 뷰  채광 좋은",
+   "realtor": "사랑부동산공인중개사사무소",
+   "price_text": "110000"
+  },
+  {
+   "article_no": "2664725514",
+   "trade": "B1",
+   "deposit": 110000,
+   "rent": 0,
+   "area_exclusive": 84.93,
+   "area_supply": 114.35,
+   "floor": "고/15",
+   "building": "305",
    "direction": "SS",
-   "confirmed": "2026-11-27",
-   "description": "시스템에어컨풀,전망뻥, 집상태굿, 명품커뮤니티,초품아",
-   "realtor": "으뜸(478-6800)그라시움공인중개사사무소",
-   "price_text": "110000"
-  },
-  {
-   "article_no": "2664205423",
-   "trade": "B1",
-   "deposit": 110000,
-   "rent": 0,
-   "area_exclusive": 84.93,
-   "area_supply": 114.35,
-   "floor": "고/21",
-   "building": "301",
-   "direction": "ES",
-   "confirmed": "2026-11-26",
-   "description": "풀에어컨.탁.트인조망권. 햇살좋은 초품아. 컨디션 좋은 초역세권.세대창고",
-   "realtor": "골드공인중개사사무소",
-   "price_text": "110000"
-  },
-  {
-   "article_no": "2663482040",
-   "trade": "B1",
-   "deposit": 110000,
-   "rent": 0,
-   "area_exclusive": 84.93,
-   "area_supply": 114.35,
-   "floor": "고/21",
-   "building": "301",
-   "direction": "EE",
-   "confirmed": "2026-11-23",
-   "description": "STAR추천 뻥뷰 고덕천뷰 탁트인뷰 시에4 관리굿 27.2월중순협의",
-   "realtor": "고덕스타(426-8944)공인중개사사무소",
-   "price_text": "110000"
-  },
-  {
-   "article_no": "2663142095",
-   "trade": "B1",
-   "deposit": 110000,
-   "rent": 0,
-   "area_exclusive": 84.93,
-   "area_supply": 114.35,
-   "floor": "고/21",
-   "building": "301",
-   "direction": "SS",
-   "confirmed": "2026-11-20",
-   "description": "34 햇빛좋은 밝은집 엘베2 커뮤니티최상 2월입주가",
-   "realtor": "고덕설연공인중개사사무소",
-   "price_text": "110000"
-  },
-  {
-   "article_no": "2662865563",
-   "trade": "B1",
-   "deposit": 110000,
-   "rent": 0,
-   "area_exclusive": 84.93,
-   "area_supply": 114.35,
-   "floor": "고/21",
-   "building": "301",
-   "direction": "SS",
-   "confirmed": "2026-11-19",
-   "description": "34  채광좋은집 2월입주 엘베2  커뮤니티굿.",
-   "realtor": "고덕설연공인중개사사무소",
+   "confirmed": "2026-11-30",
+   "description": "금터 34B 올 A급 컨디션 눈부신 채광  고층의  쭉 뻗은 조망",
+   "realtor": "고덕그라시움금터부동산공인중개사사무소",
    "price_text": "110000"
   },
   {
@@ -961,21 +541,6 @@
    "confirmed": "2026-11-28",
    "description": "하루종일 채광 뷰좋음",
    "realtor": "고덕첫번째공인중개사사무소",
-   "price_text": "110000"
-  },
-  {
-   "article_no": "2664650510",
-   "trade": "B1",
-   "deposit": 110000,
-   "rent": 0,
-   "area_exclusive": 84.93,
-   "area_supply": 114.35,
-   "floor": "고/15",
-   "building": "305",
-   "direction": "SS",
-   "confirmed": "2026-11-28",
-   "description": "선호 구조 동 호수 빠른 입주 막힘 없는 뷰  채광 좋은",
-   "realtor": "고덕그라시움사랑부동산중개",
    "price_text": "110000"
   },
   {
@@ -1009,6 +574,21 @@
    "price_text": "110000"
   },
   {
+   "article_no": "2664650510",
+   "trade": "B1",
+   "deposit": 110000,
+   "rent": 0,
+   "area_exclusive": 84.93,
+   "area_supply": 114.35,
+   "floor": "고/15",
+   "building": "305",
+   "direction": "SS",
+   "confirmed": "2026-11-28",
+   "description": "선호 구조 동 호수 빠른 입주 막힘 없는 뷰  채광 좋은",
+   "realtor": "고덕그라시움사랑부동산중개",
+   "price_text": "110000"
+  },
+  {
    "article_no": "2664642372",
    "trade": "B1",
    "deposit": 110000,
@@ -1039,21 +619,6 @@
    "price_text": "110000"
   },
   {
-   "article_no": "2664357190",
-   "trade": "B1",
-   "deposit": 110000,
-   "rent": 0,
-   "area_exclusive": 84.93,
-   "area_supply": 114.35,
-   "floor": "고/15",
-   "building": "305",
-   "direction": "SS",
-   "confirmed": "2026-11-27",
-   "description": "금터 34B 올 A급 컨디션 눈부신 채광  고층의  쭉 뻗은 조망",
-   "realtor": "고덕그라시움금터부동산공인중개사사무소",
-   "price_text": "110000"
-  },
-  {
    "article_no": "2664391331",
    "trade": "B1",
    "deposit": 110000,
@@ -1066,21 +631,6 @@
    "confirmed": "2026-11-27",
    "description": "채광 굿, 확트인 뷰, 인기타입, 고품격 커뮤니티,초품아",
    "realtor": "고덕현대공인중개사사무소",
-   "price_text": "110000"
-  },
-  {
-   "article_no": "2664351313",
-   "trade": "B1",
-   "deposit": 110000,
-   "rent": 0,
-   "area_exclusive": 84.93,
-   "area_supply": 114.35,
-   "floor": "고/15",
-   "building": "305",
-   "direction": "WS",
-   "confirmed": "2026-11-27",
-   "description": "선호 구조 동 호수 빠른 입주 막힘 없는 뷰  채광 좋은",
-   "realtor": "사랑부동산공인중개사사무소",
    "price_text": "110000"
   },
   {
@@ -1114,21 +664,6 @@
    "price_text": "110000"
   },
   {
-   "article_no": "2664197528",
-   "trade": "B1",
-   "deposit": 110000,
-   "rent": 0,
-   "area_exclusive": 84.93,
-   "area_supply": 114.35,
-   "floor": "고/15",
-   "building": "305",
-   "direction": "SS",
-   "confirmed": "2026-11-26",
-   "description": "급전세 편리한지하철 채광좋은로얄동층 커뮤니티우수 초품아",
-   "realtor": "고덕스카이공인중개사사무소",
-   "price_text": "110000"
-  },
-  {
    "article_no": "2664200138",
    "trade": "B1",
    "deposit": 110000,
@@ -1141,6 +676,21 @@
    "confirmed": "2026-11-26",
    "description": "초품아.초역세권.탁트인 개방감.활성화된 상권.고품격커뮤니티.",
    "realtor": "골드공인중개사사무소",
+   "price_text": "110000"
+  },
+  {
+   "article_no": "2664197528",
+   "trade": "B1",
+   "deposit": 110000,
+   "rent": 0,
+   "area_exclusive": 84.93,
+   "area_supply": 114.35,
+   "floor": "고/15",
+   "building": "305",
+   "direction": "SS",
+   "confirmed": "2026-11-26",
+   "description": "급전세 편리한지하철 채광좋은로얄동층 커뮤니티우수 초품아",
+   "realtor": "고덕스카이공인중개사사무소",
    "price_text": "110000"
   },
   {
@@ -1384,21 +934,6 @@
    "price_text": "110000"
   },
   {
-   "article_no": "2664366233",
-   "trade": "B1",
-   "deposit": 110000,
-   "rent": 0,
-   "area_exclusive": 84.93,
-   "area_supply": 114.35,
-   "floor": "고/25",
-   "building": "312",
-   "direction": "SS",
-   "confirmed": "2026-11-27",
-   "description": "금터 34B 출퇴근 쾌적한 엘베 2대 실물이 훨씬 예쁜집 쭉 뻗은 조망",
-   "realtor": "고덕그라시움금터부동산공인중개사사무소",
-   "price_text": "110000"
-  },
-  {
    "article_no": "2664469448",
    "trade": "B1",
    "deposit": 110000,
@@ -1411,6 +946,21 @@
    "confirmed": "2026-11-27",
    "description": "에풀 풀옵션, 선호평형 주방넓음, 상일동역세권, 세대창고, 우수커뮤니티",
    "realtor": "고덕굿모닝(437-6009)공인중개사사무소",
+   "price_text": "110000"
+  },
+  {
+   "article_no": "2664366233",
+   "trade": "B1",
+   "deposit": 110000,
+   "rent": 0,
+   "area_exclusive": 84.93,
+   "area_supply": 114.35,
+   "floor": "고/25",
+   "building": "312",
+   "direction": "SS",
+   "confirmed": "2026-11-27",
+   "description": "금터 34B 출퇴근 쾌적한 엘베 2대 실물이 훨씬 예쁜집 쭉 뻗은 조망",
+   "realtor": "고덕그라시움금터부동산공인중개사사무소",
    "price_text": "110000"
   },
   {
@@ -1429,21 +979,6 @@
    "price_text": "110000"
   },
   {
-   "article_no": "2663256705",
-   "trade": "B1",
-   "deposit": 110000,
-   "rent": 0,
-   "area_exclusive": 84.93,
-   "area_supply": 114.35,
-   "floor": "고/25",
-   "building": "312",
-   "direction": "ES",
-   "confirmed": "2026-11-21",
-   "description": "일자협의가 풀에어컨 뷰좋고 관리잘됨",
-   "realtor": "고덕첫번째공인중개사사무소",
-   "price_text": "110000"
-  },
-  {
    "article_no": "2663216451",
    "trade": "B1",
    "deposit": 110000,
@@ -1456,6 +991,21 @@
    "confirmed": "2026-11-21",
    "description": "역세권, 에어컨. 앞트인 햇빛가득한 뷰, 채광 굿",
    "realtor": "단지내행복그라시움공인중개사사무소",
+   "price_text": "110000"
+  },
+  {
+   "article_no": "2663256705",
+   "trade": "B1",
+   "deposit": 110000,
+   "rent": 0,
+   "area_exclusive": 84.93,
+   "area_supply": 114.35,
+   "floor": "고/25",
+   "building": "312",
+   "direction": "ES",
+   "confirmed": "2026-11-21",
+   "description": "일자협의가 풀에어컨 뷰좋고 관리잘됨",
+   "realtor": "고덕첫번째공인중개사사무소",
    "price_text": "110000"
   },
   {
@@ -1549,7 +1099,22 @@
    "price_text": "110000"
   },
   {
-   "article_no": "2664681982",
+   "article_no": "2664725506",
+   "trade": "B1",
+   "deposit": 115000,
+   "rent": 0,
+   "area_exclusive": 84.97,
+   "area_supply": 113.98,
+   "floor": "중/13",
+   "building": "319",
+   "direction": "SS",
+   "confirmed": "2026-11-30",
+   "description": "금터 34A 그림 같은 수변 뷰 정갈하고 깔끔한 컨디션 풀에 월세可",
+   "realtor": "고덕그라시움금터부동산공인중개사사무소",
+   "price_text": "115000"
+  },
+  {
+   "article_no": "2664724122",
    "trade": "B1",
    "deposit": 115000,
    "rent": 0,
@@ -1558,54 +1123,9 @@
    "floor": "중/13",
    "building": "319",
    "direction": "WS",
-   "confirmed": "2026-11-28",
+   "confirmed": "2026-11-30",
    "description": "로얄동 층 무융  초역세권  수변 정원 뷰  반전세 가능 강덕초인접",
    "realtor": "고덕리더스부동산공인중개사사무소",
-   "price_text": "115000"
-  },
-  {
-   "article_no": "2664652081",
-   "trade": "B1",
-   "deposit": 115000,
-   "rent": 0,
-   "area_exclusive": 84.97,
-   "area_supply": 113.98,
-   "floor": "중/13",
-   "building": "319",
-   "direction": "SS",
-   "confirmed": "2026-11-28",
-   "description": "추천.로얄동층.확트인 최고뷰.전.월세 가능.풀에어컨.최상급 커뮤니티",
-   "realtor": "키움공인중개사사무소",
-   "price_text": "115000"
-  },
-  {
-   "article_no": "2664585784",
-   "trade": "B1",
-   "deposit": 115000,
-   "rent": 0,
-   "area_exclusive": 84.97,
-   "area_supply": 113.98,
-   "floor": "중/13",
-   "building": "319",
-   "direction": "SS",
-   "confirmed": "2026-11-28",
-   "description": "금터 34A 그림 같은 수변 뷰 정갈하고 깔끔한 컨디션 풀에 월세可",
-   "realtor": "고덕그라시움금터부동산공인중개사사무소",
-   "price_text": "115000"
-  },
-  {
-   "article_no": "2664642271",
-   "trade": "B1",
-   "deposit": 115000,
-   "rent": 0,
-   "area_exclusive": 84.97,
-   "area_supply": 113.98,
-   "floor": "중/13",
-   "building": "319",
-   "direction": "SS",
-   "confirmed": "2026-11-28",
-   "description": "추천, 로얄동, 너무 예쁜 석가산 분수뷰, 넓은 동간거리,  풀에어컨",
-   "realtor": "자이햇살공인중개사사무소",
    "price_text": "115000"
   },
   {
@@ -1624,7 +1144,7 @@
    "price_text": "115000"
   },
   {
-   "article_no": "2664652198",
+   "article_no": "2664585784",
    "trade": "B1",
    "deposit": 115000,
    "rent": 0,
@@ -1634,8 +1154,8 @@
    "building": "319",
    "direction": "SS",
    "confirmed": "2026-11-28",
-   "description": "아르테온최고의입지  아르테온호수 뷰  에어컨풀",
-   "realtor": "고덕그라시움사랑부동산중개",
+   "description": "금터 34A 그림 같은 수변 뷰 정갈하고 깔끔한 컨디션 풀에 월세可",
+   "realtor": "고덕그라시움금터부동산공인중개사사무소",
    "price_text": "115000"
   },
   {
@@ -1654,6 +1174,51 @@
    "price_text": "115000"
   },
   {
+   "article_no": "2664652198",
+   "trade": "B1",
+   "deposit": 115000,
+   "rent": 0,
+   "area_exclusive": 84.97,
+   "area_supply": 113.98,
+   "floor": "중/13",
+   "building": "319",
+   "direction": "SS",
+   "confirmed": "2026-11-28",
+   "description": "아르테온최고의입지  아르테온호수 뷰  에어컨풀",
+   "realtor": "고덕그라시움사랑부동산중개",
+   "price_text": "115000"
+  },
+  {
+   "article_no": "2664652081",
+   "trade": "B1",
+   "deposit": 115000,
+   "rent": 0,
+   "area_exclusive": 84.97,
+   "area_supply": 113.98,
+   "floor": "중/13",
+   "building": "319",
+   "direction": "SS",
+   "confirmed": "2026-11-28",
+   "description": "추천.로얄동층.확트인 최고뷰.전.월세 가능.풀에어컨.최상급 커뮤니티",
+   "realtor": "키움공인중개사사무소",
+   "price_text": "115000"
+  },
+  {
+   "article_no": "2664642271",
+   "trade": "B1",
+   "deposit": 115000,
+   "rent": 0,
+   "area_exclusive": 84.97,
+   "area_supply": 113.98,
+   "floor": "중/13",
+   "building": "319",
+   "direction": "SS",
+   "confirmed": "2026-11-28",
+   "description": "추천, 로얄동, 너무 예쁜 석가산 분수뷰, 넓은 동간거리,  풀에어컨",
+   "realtor": "자이햇살공인중개사사무소",
+   "price_text": "115000"
+  },
+  {
    "article_no": "2664459469",
    "trade": "B1",
    "deposit": 115000,
@@ -1666,21 +1231,6 @@
    "confirmed": "2026-11-27",
    "description": "로얄동, 풀 에어컨 ,햇빛가득한  전망, 채광 굿.",
    "realtor": "단지내행복그라시움공인중개사사무소",
-   "price_text": "115000"
-  },
-  {
-   "article_no": "2664399377",
-   "trade": "B1",
-   "deposit": 115000,
-   "rent": 0,
-   "area_exclusive": 84.97,
-   "area_supply": 113.98,
-   "floor": "중/13",
-   "building": "319",
-   "direction": "WS",
-   "confirmed": "2026-11-27",
-   "description": "추천. 로얄동. 수변 최고뷰.풀에어컨.  초품아. 역세권. 우수 커뮤",
-   "realtor": "고덕햇살426-3336공인중개사사무소",
    "price_text": "115000"
   },
   {
@@ -1699,6 +1249,21 @@
    "price_text": "115000"
   },
   {
+   "article_no": "2664429028",
+   "trade": "B1",
+   "deposit": 115000,
+   "rent": 0,
+   "area_exclusive": 84.97,
+   "area_supply": 113.98,
+   "floor": "중/13",
+   "building": "319",
+   "direction": "WS",
+   "confirmed": "2026-11-27",
+   "description": "초역세권, 로얄동, 전망 굿, 편의시설우수",
+   "realtor": "고덕하나부동산공인중개사사무소",
+   "price_text": "115000"
+  },
+  {
    "article_no": "2664441532",
    "trade": "B1",
    "deposit": 115000,
@@ -1714,22 +1279,7 @@
    "price_text": "115000"
   },
   {
-   "article_no": "2664357184",
-   "trade": "B1",
-   "deposit": 115000,
-   "rent": 0,
-   "area_exclusive": 84.97,
-   "area_supply": 113.98,
-   "floor": "중/13",
-   "building": "319",
-   "direction": "SS",
-   "confirmed": "2026-11-27",
-   "description": "금터 34A 그림 같은 수변 뷰 정갈하고 깔끔한 컨디션 풀에 월세可",
-   "realtor": "고덕그라시움금터부동산공인중개사사무소",
-   "price_text": "115000"
-  },
-  {
-   "article_no": "2664429028",
+   "article_no": "2664399377",
    "trade": "B1",
    "deposit": 115000,
    "rent": 0,
@@ -1739,8 +1289,8 @@
    "building": "319",
    "direction": "WS",
    "confirmed": "2026-11-27",
-   "description": "초역세권, 로얄동, 전망 굿, 편의시설우수",
-   "realtor": "고덕하나부동산공인중개사사무소",
+   "description": "추천. 로얄동. 수변 최고뷰.풀에어컨.  초품아. 역세권. 우수 커뮤",
+   "realtor": "고덕햇살426-3336공인중개사사무소",
    "price_text": "115000"
   },
   {
@@ -1834,21 +1384,6 @@
    "price_text": "115000"
   },
   {
-   "article_no": "2662550341",
-   "trade": "B1",
-   "deposit": 115000,
-   "rent": 0,
-   "area_exclusive": 84.97,
-   "area_supply": 113.98,
-   "floor": "중/13",
-   "building": "319",
-   "direction": "SS",
-   "confirmed": "2026-11-18",
-   "description": "호수공원뷰최고 햇살좋은로얄동 풀에어컨 커뮤니티우수",
-   "realtor": "고덕스카이공인중개사사무소",
-   "price_text": "115000"
-  },
-  {
    "article_no": "2662529813",
    "trade": "B1",
    "deposit": 115000,
@@ -1861,6 +1396,21 @@
    "confirmed": "2026-11-18",
    "description": "뛰어라,34P,귀한전세,풀에,로얄동,예쁜 정원뷰,융자무",
    "realtor": "뛰어라공인중개사사무소",
+   "price_text": "115000"
+  },
+  {
+   "article_no": "2662550341",
+   "trade": "B1",
+   "deposit": 115000,
+   "rent": 0,
+   "area_exclusive": 84.97,
+   "area_supply": 113.98,
+   "floor": "중/13",
+   "building": "319",
+   "direction": "SS",
+   "confirmed": "2026-11-18",
+   "description": "호수공원뷰최고 햇살좋은로얄동 풀에어컨 커뮤니티우수",
+   "realtor": "고덕스카이공인중개사사무소",
    "price_text": "115000"
   },
   {
@@ -1879,21 +1429,6 @@
    "price_text": "115000"
   },
   {
-   "article_no": "2662436978",
-   "trade": "B1",
-   "deposit": 115000,
-   "rent": 0,
-   "area_exclusive": 84.97,
-   "area_supply": 113.98,
-   "floor": "중/13",
-   "building": "319",
-   "direction": "WS",
-   "confirmed": "2026-11-17",
-   "description": "초역세 전망,채광최고 에어컨풀 선호구조",
-   "realtor": "고덕명가공인중개사사무소",
-   "price_text": "115000"
-  },
-  {
    "article_no": "2662493711",
    "trade": "B1",
    "deposit": 115000,
@@ -1906,6 +1441,21 @@
    "confirmed": "2026-11-17",
    "description": "추천 귀한월세 초역세권 아르테온최고뷰  우수커뮤니티 풀에어컨    ",
    "realtor": "그라시움거성공인중개사사무소",
+   "price_text": "115000"
+  },
+  {
+   "article_no": "2662436978",
+   "trade": "B1",
+   "deposit": 115000,
+   "rent": 0,
+   "area_exclusive": 84.97,
+   "area_supply": 113.98,
+   "floor": "중/13",
+   "building": "319",
+   "direction": "WS",
+   "confirmed": "2026-11-17",
+   "description": "초역세 전망,채광최고 에어컨풀 선호구조",
+   "realtor": "고덕명가공인중개사사무소",
    "price_text": "115000"
   },
   {
@@ -2014,7 +1564,7 @@
    "price_text": "70000/140"
   },
   {
-   "article_no": "2664652251",
+   "article_no": "2664735721",
    "trade": "B2",
    "deposit": 75000,
    "rent": 140,
@@ -2022,10 +1572,25 @@
    "area_supply": 113.98,
    "floor": "5/13",
    "building": "319",
-   "direction": "WS",
-   "confirmed": "2026-11-28",
-   "description": "초역세권, 로얄동, 전망 굿, 편의시설우수",
-   "realtor": "고덕하나부동산공인중개사사무소",
+   "direction": "SS",
+   "confirmed": "2026-11-30",
+   "description": "아르테온최고의입지  아르테온호수 뷰  에어컨풀",
+   "realtor": "사랑부동산공인중개사사무소",
+   "price_text": "75000/140"
+  },
+  {
+   "article_no": "2664725500",
+   "trade": "B2",
+   "deposit": 75000,
+   "rent": 140,
+   "area_exclusive": 84.97,
+   "area_supply": 113.98,
+   "floor": "5/13",
+   "building": "319",
+   "direction": "SS",
+   "confirmed": "2026-11-30",
+   "description": "금터 34A 그림 같은 수변 뷰 정갈하고 깔끔한 컨디션 풀에 전세11억可",
+   "realtor": "고덕그라시움금터부동산공인중개사사무소",
    "price_text": "75000/140"
   },
   {
@@ -2044,21 +1609,6 @@
    "price_text": "75000/140"
   },
   {
-   "article_no": "2664652183",
-   "trade": "B2",
-   "deposit": 75000,
-   "rent": 140,
-   "area_exclusive": 84.97,
-   "area_supply": 113.98,
-   "floor": "5/13",
-   "building": "319",
-   "direction": "SS",
-   "confirmed": "2026-11-28",
-   "description": "아르테온최고의입지  아르테온호수 뷰  에어컨풀",
-   "realtor": "고덕그라시움사랑부동산중개",
-   "price_text": "75000/140"
-  },
-  {
    "article_no": "2664631996",
    "trade": "B2",
    "deposit": 75000,
@@ -2074,6 +1624,36 @@
    "price_text": "75000/140"
   },
   {
+   "article_no": "2664652251",
+   "trade": "B2",
+   "deposit": 75000,
+   "rent": 140,
+   "area_exclusive": 84.97,
+   "area_supply": 113.98,
+   "floor": "5/13",
+   "building": "319",
+   "direction": "WS",
+   "confirmed": "2026-11-28",
+   "description": "초역세권, 로얄동, 전망 굿, 편의시설우수",
+   "realtor": "고덕하나부동산공인중개사사무소",
+   "price_text": "75000/140"
+  },
+  {
+   "article_no": "2664652183",
+   "trade": "B2",
+   "deposit": 75000,
+   "rent": 140,
+   "area_exclusive": 84.97,
+   "area_supply": 113.98,
+   "floor": "5/13",
+   "building": "319",
+   "direction": "SS",
+   "confirmed": "2026-11-28",
+   "description": "아르테온최고의입지  아르테온호수 뷰  에어컨풀",
+   "realtor": "고덕그라시움사랑부동산중개",
+   "price_text": "75000/140"
+  },
+  {
    "article_no": "2664436049",
    "trade": "B2",
    "deposit": 75000,
@@ -2086,36 +1666,6 @@
    "confirmed": "2026-11-27",
    "description": "에풀, 보증금8억가능, 로얄동 채광좋은집, 초품아, 초역세권, 커뮤우수",
    "realtor": "고덕굿모닝(437-6009)공인중개사사무소",
-   "price_text": "75000/140"
-  },
-  {
-   "article_no": "2664357165",
-   "trade": "B2",
-   "deposit": 75000,
-   "rent": 140,
-   "area_exclusive": 84.97,
-   "area_supply": 113.98,
-   "floor": "5/13",
-   "building": "319",
-   "direction": "SS",
-   "confirmed": "2026-11-27",
-   "description": "금터 34A 그림 같은 수변 뷰 정갈하고 깔끔한 컨디션 풀에 전세11억可",
-   "realtor": "고덕그라시움금터부동산공인중개사사무소",
-   "price_text": "75000/140"
-  },
-  {
-   "article_no": "2664351412",
-   "trade": "B2",
-   "deposit": 75000,
-   "rent": 140,
-   "area_exclusive": 84.97,
-   "area_supply": 113.98,
-   "floor": "5/13",
-   "building": "319",
-   "direction": "SS",
-   "confirmed": "2026-11-27",
-   "description": "아르테온최고의입지  아르테온호수 뷰  에어컨풀",
-   "realtor": "사랑부동산공인중개사사무소",
    "price_text": "75000/140"
   },
   {
@@ -2179,7 +1729,7 @@
    "price_text": "75000/140"
   },
   {
-   "article_no": "2664593589",
+   "article_no": "2664662274",
    "trade": "B2",
    "deposit": 75000,
    "rent": 140,
@@ -2189,8 +1739,8 @@
    "building": "319",
    "direction": "SS",
    "confirmed": "2026-11-28",
-   "description": "추천 호수공원뷰최상 채광좋은로얄동 풀에어컨 고현초바로",
-   "realtor": "고덕스카이공인중개사사무소",
+   "description": "우수학군.초품아.상일동역근접.주거만족도최상아파트",
+   "realtor": "미래신고덕(427-3600)공인중개사사무소",
    "price_text": "75000/140"
   },
   {
@@ -2209,7 +1759,7 @@
    "price_text": "75000/140"
   },
   {
-   "article_no": "2664662274",
+   "article_no": "2664593589",
    "trade": "B2",
    "deposit": 75000,
    "rent": 140,
@@ -2219,23 +1769,8 @@
    "building": "319",
    "direction": "SS",
    "confirmed": "2026-11-28",
-   "description": "우수학군.초품아.상일동역근접.주거만족도최상아파트",
-   "realtor": "미래신고덕(427-3600)공인중개사사무소",
-   "price_text": "75000/140"
-  },
-  {
-   "article_no": "2664644267",
-   "trade": "B2",
-   "deposit": 75000,
-   "rent": 140,
-   "area_exclusive": 84.97,
-   "area_supply": 113.98,
-   "floor": "중/13",
-   "building": "319",
-   "direction": "WS",
-   "confirmed": "2026-11-28",
-   "description": "추천. 에어컨풀. 중앙동. 예쁜 연못 전망. 보증금조절가.초역세권",
-   "realtor": "고덕탑공인중개사사무소",
+   "description": "추천 호수공원뷰최상 채광좋은로얄동 풀에어컨 고현초바로",
+   "realtor": "고덕스카이공인중개사사무소",
    "price_text": "75000/140"
   },
   {
@@ -2254,7 +1789,7 @@
    "price_text": "75000/140"
   },
   {
-   "article_no": "2664563012",
+   "article_no": "2664644267",
    "trade": "B2",
    "deposit": 75000,
    "rent": 140,
@@ -2263,13 +1798,13 @@
    "floor": "중/13",
    "building": "319",
    "direction": "WS",
-   "confirmed": "2026-11-27",
-   "description": "초역세권,에어컨풀,석가산뷰",
-   "realtor": "고덕종점그라시움공인중개사사무소",
+   "confirmed": "2026-11-28",
+   "description": "추천. 에어컨풀. 중앙동. 예쁜 연못 전망. 보증금조절가.초역세권",
+   "realtor": "고덕탑공인중개사사무소",
    "price_text": "75000/140"
   },
   {
-   "article_no": "2664400092",
+   "article_no": "2664440328",
    "trade": "B2",
    "deposit": 75000,
    "rent": 140,
@@ -2277,25 +1812,10 @@
    "area_supply": 113.98,
    "floor": "중/13",
    "building": "319",
-   "direction": "WS",
+   "direction": "SS",
    "confirmed": "2026-11-27",
-   "description": "추천. 로얄동. 수변 최고뷰.풀에어컨.  초품아. 역세권. 우수 커뮤",
-   "realtor": "고덕햇살426-3336공인중개사사무소",
-   "price_text": "75000/140"
-  },
-  {
-   "article_no": "2664440344",
-   "trade": "B2",
-   "deposit": 75000,
-   "rent": 140,
-   "area_exclusive": 84.97,
-   "area_supply": 113.98,
-   "floor": "중/13",
-   "building": "319",
-   "direction": "WS",
-   "confirmed": "2026-11-27",
-   "description": "",
-   "realtor": "고일공인중개사사무소",
+   "description": "풀에어컨 역세권 초품아아파트",
+   "realtor": "대상공인중개사사무소(427-0001)",
    "price_text": "75000/140"
   },
   {
@@ -2314,6 +1834,21 @@
    "price_text": "75000/140"
   },
   {
+   "article_no": "2664440344",
+   "trade": "B2",
+   "deposit": 75000,
+   "rent": 140,
+   "area_exclusive": 84.97,
+   "area_supply": 113.98,
+   "floor": "중/13",
+   "building": "319",
+   "direction": "WS",
+   "confirmed": "2026-11-27",
+   "description": "",
+   "realtor": "고일공인중개사사무소",
+   "price_text": "75000/140"
+  },
+  {
    "article_no": "2664461402",
    "trade": "B2",
    "deposit": 75000,
@@ -2329,7 +1864,7 @@
    "price_text": "75000/140"
   },
   {
-   "article_no": "2664440328",
+   "article_no": "2664400092",
    "trade": "B2",
    "deposit": 75000,
    "rent": 140,
@@ -2337,10 +1872,25 @@
    "area_supply": 113.98,
    "floor": "중/13",
    "building": "319",
-   "direction": "SS",
+   "direction": "WS",
    "confirmed": "2026-11-27",
-   "description": "풀에어컨 역세권 초품아아파트",
-   "realtor": "대상공인중개사사무소(427-0001)",
+   "description": "추천. 로얄동. 수변 최고뷰.풀에어컨.  초품아. 역세권. 우수 커뮤",
+   "realtor": "고덕햇살426-3336공인중개사사무소",
+   "price_text": "75000/140"
+  },
+  {
+   "article_no": "2664563012",
+   "trade": "B2",
+   "deposit": 75000,
+   "rent": 140,
+   "area_exclusive": 84.97,
+   "area_supply": 113.98,
+   "floor": "중/13",
+   "building": "319",
+   "direction": "WS",
+   "confirmed": "2026-11-27",
+   "description": "초역세권,에어컨풀,석가산뷰",
+   "realtor": "고덕종점그라시움공인중개사사무소",
    "price_text": "75000/140"
   },
   {
@@ -2404,21 +1954,6 @@
    "price_text": "75000/140"
   },
   {
-   "article_no": "2662434616",
-   "trade": "B2",
-   "deposit": 75000,
-   "rent": 140,
-   "area_exclusive": 84.97,
-   "area_supply": 113.98,
-   "floor": "중/13",
-   "building": "319",
-   "direction": "WS",
-   "confirmed": "2026-11-17",
-   "description": "초역세 예쁜호수정원전망 에어컨풀 학교인접 보증금조정가능",
-   "realtor": "고덕명가공인중개사사무소",
-   "price_text": "75000/140"
-  },
-  {
    "article_no": "2662473260",
    "trade": "B2",
    "deposit": 75000,
@@ -2431,6 +1966,21 @@
    "confirmed": "2026-11-17",
    "description": "추천 초역세권 아르테온최고뷰  우수커뮤니티 풀에어컨 전세가   ",
    "realtor": "그라시움거성공인중개사사무소",
+   "price_text": "75000/140"
+  },
+  {
+   "article_no": "2662434616",
+   "trade": "B2",
+   "deposit": 75000,
+   "rent": 140,
+   "area_exclusive": 84.97,
+   "area_supply": 113.98,
+   "floor": "중/13",
+   "building": "319",
+   "direction": "WS",
+   "confirmed": "2026-11-17",
+   "description": "초역세 예쁜호수정원전망 에어컨풀 학교인접 보증금조정가능",
+   "realtor": "고덕명가공인중개사사무소",
    "price_text": "75000/140"
   },
   {
@@ -2584,21 +2134,6 @@
    "price_text": "50000/150"
   },
   {
-   "article_no": "2664409047",
-   "trade": "B2",
-   "deposit": 50000,
-   "rent": 150,
-   "area_exclusive": 59.96,
-   "area_supply": 81.4,
-   "floor": "고/21",
-   "building": "315",
-   "direction": "EE",
-   "confirmed": "2026-11-27",
-   "description": "전면 고덕천뷰,시,에,웅장한 커뮤니티,계절 창고   입주협의",
-   "realtor": "센트럴부자공인중개사사무소",
-   "price_text": "50000/150"
-  },
-  {
    "article_no": "2664399025",
    "trade": "B2",
    "deposit": 50000,
@@ -2611,6 +2146,21 @@
    "confirmed": "2026-11-27",
    "description": "정남향, 채광 굿, 초등학교 근접, 편리한 생활 인프라,4억190가능",
    "realtor": "고덕현대공인중개사사무소",
+   "price_text": "50000/150"
+  },
+  {
+   "article_no": "2664409047",
+   "trade": "B2",
+   "deposit": 50000,
+   "rent": 150,
+   "area_exclusive": 59.96,
+   "area_supply": 81.4,
+   "floor": "고/21",
+   "building": "315",
+   "direction": "EE",
+   "confirmed": "2026-11-27",
+   "description": "전면 고덕천뷰,시,에,웅장한 커뮤니티,계절 창고   입주협의",
+   "realtor": "센트럴부자공인중개사사무소",
    "price_text": "50000/150"
   },
   {
@@ -2627,6 +2177,21 @@
    "description": "우수학군 멋진뷰",
    "realtor": "스마트그라시움공인중개사사무소",
    "price_text": "50000/150"
+  },
+  {
+   "article_no": "2664734718",
+   "trade": "B2",
+   "deposit": 65000,
+   "rent": 150,
+   "area_exclusive": 84.94,
+   "area_supply": 114.14,
+   "floor": "저/25",
+   "building": "304",
+   "direction": "SS",
+   "confirmed": "2026-11-30",
+   "description": "저렴한반전세 빠른입주가능  에어컨풀  명품커뮤니티",
+   "realtor": "사랑부동산공인중개사사무소",
+   "price_text": "65000/150"
   },
   {
    "article_no": "2664689374",
@@ -2656,21 +2221,6 @@
    "confirmed": "2026-11-28",
    "description": "",
    "realtor": "고덕그라시움사랑부동산중개",
-   "price_text": "65000/150"
-  },
-  {
-   "article_no": "2664351303",
-   "trade": "B2",
-   "deposit": 65000,
-   "rent": 150,
-   "area_exclusive": 84.94,
-   "area_supply": 114.14,
-   "floor": "저/25",
-   "building": "304",
-   "direction": "SS",
-   "confirmed": "2026-11-27",
-   "description": "저렴한반전세 빠른입주가능  에어컨풀  명품커뮤니티",
-   "realtor": "사랑부동산공인중개사사무소",
    "price_text": "65000/150"
   },
   {
@@ -2764,21 +2314,6 @@
    "price_text": "65000/160"
   },
   {
-   "article_no": "2664409345",
-   "trade": "B2",
-   "deposit": 70000,
-   "rent": 160,
-   "area_exclusive": 84.97,
-   "area_supply": 113.98,
-   "floor": "중/13",
-   "building": "319",
-   "direction": "SS",
-   "confirmed": "2026-11-27",
-   "description": "역세권, 전면이 트인 단지내뷰,계절 창고,에어컨 풀,입주 협의",
-   "realtor": "센트럴부자공인중개사사무소",
-   "price_text": "70000/160"
-  },
-  {
    "article_no": "2664506586",
    "trade": "B2",
    "deposit": 70000,
@@ -2791,6 +2326,21 @@
    "confirmed": "2026-11-27",
    "description": "34p 초역세권 로얄동층 수변정원뷰 풀에어컨 다양한커뮤니티 인접동",
    "realtor": "고덕리더스부동산공인중개사사무소",
+   "price_text": "70000/160"
+  },
+  {
+   "article_no": "2664409345",
+   "trade": "B2",
+   "deposit": 70000,
+   "rent": 160,
+   "area_exclusive": 84.97,
+   "area_supply": 113.98,
+   "floor": "중/13",
+   "building": "319",
+   "direction": "SS",
+   "confirmed": "2026-11-27",
+   "description": "역세권, 전면이 트인 단지내뷰,계절 창고,에어컨 풀,입주 협의",
+   "realtor": "센트럴부자공인중개사사무소",
    "price_text": "70000/160"
   },
   {
@@ -2914,21 +2464,6 @@
    "price_text": "30000/240"
   },
   {
-   "article_no": "2663797428",
-   "trade": "B2",
-   "deposit": 30000,
-   "rent": 240,
-   "area_exclusive": 59.98,
-   "area_supply": 81.05,
-   "floor": "저/20",
-   "building": "308",
-   "direction": "SS",
-   "confirmed": "2026-11-24",
-   "description": "추천   보증금조정가 융자무 풀시스템에어컨 초품아  눈부신채광",
-   "realtor": "고덕선경(428-3939)공인중개사사무소",
-   "price_text": "30000/240"
-  },
-  {
    "article_no": "2663809287",
    "trade": "B2",
    "deposit": 30000,
@@ -2941,6 +2476,21 @@
    "confirmed": "2026-11-24",
    "description": "융무 에4 2월 입주협의 보증금조정가",
    "realtor": "고덕첫번째공인중개사사무소",
+   "price_text": "30000/240"
+  },
+  {
+   "article_no": "2663797428",
+   "trade": "B2",
+   "deposit": 30000,
+   "rent": 240,
+   "area_exclusive": 59.98,
+   "area_supply": 81.05,
+   "floor": "저/20",
+   "building": "308",
+   "direction": "SS",
+   "confirmed": "2026-11-24",
+   "description": "추천   보증금조정가 융자무 풀시스템에어컨 초품아  눈부신채광",
+   "realtor": "고덕선경(428-3939)공인중개사사무소",
    "price_text": "30000/240"
   },
   {
@@ -3064,21 +2614,6 @@
    "price_text": "20000/260"
   },
   {
-   "article_no": "2664571174",
-   "trade": "B2",
-   "deposit": 20000,
-   "rent": 280,
-   "area_exclusive": 59.98,
-   "area_supply": 81.05,
-   "floor": "저/20",
-   "building": "308",
-   "direction": "SS",
-   "confirmed": "2026-11-28",
-   "description": "일등매물 풀에어컨 보증금조율 학교인접 뷰 좋음",
-   "realtor": "고덕일등공인중개사사무소",
-   "price_text": "20000/280"
-  },
-  {
    "article_no": "2664650581",
    "trade": "B2",
    "deposit": 20000,
@@ -3094,7 +2629,7 @@
    "price_text": "20000/280"
   },
   {
-   "article_no": "2664351353",
+   "article_no": "2664571174",
    "trade": "B2",
    "deposit": 20000,
    "rent": 280,
@@ -3103,9 +2638,9 @@
    "floor": "저/20",
    "building": "308",
    "direction": "SS",
-   "confirmed": "2026-11-27",
-   "description": "2월입주 보증금조율가능  에어컨풀  명품커뮤니티",
-   "realtor": "사랑부동산공인중개사사무소",
+   "confirmed": "2026-11-28",
+   "description": "일등매물 풀에어컨 보증금조율 학교인접 뷰 좋음",
+   "realtor": "고덕일등공인중개사사무소",
    "price_text": "20000/280"
   },
   {
@@ -3289,7 +2824,7 @@
    "price_text": "40000/280"
   },
   {
-   "article_no": "2664681853",
+   "article_no": "2664677313",
    "trade": "B2",
    "deposit": 40000,
    "rent": 280,
@@ -3298,13 +2833,58 @@
    "floor": "고/32",
    "building": "326",
    "direction": "SS",
-   "confirmed": "2026-11-28",
-   "description": "추천 월세. 로열동. 선호하는 타입.입주일 협의가능.풀시스템에어컨.중문",
-   "realtor": "참좋은공인중개사사무소",
+   "confirmed": "2026-11-30",
+   "description": "초역세권, 막힘없는 고층 조망, 시스템에어컨, 커뮤니티 인접",
+   "realtor": "OK그라시움(426-4933)공인중개사사무소",
    "price_text": "40000/280"
   },
   {
-   "article_no": "2664652333",
+   "article_no": "2664725680",
+   "trade": "B2",
+   "deposit": 40000,
+   "rent": 280,
+   "area_exclusive": 84.95,
+   "area_supply": 114.58,
+   "floor": "고/32",
+   "building": "326",
+   "direction": "SS",
+   "confirmed": "2026-11-30",
+   "description": "금터 34D 정갈하고 깔끔한 컨디션 풀에 고층의 쭉 뻗은 조망",
+   "realtor": "고덕그라시움금터부동산공인중개사사무소",
+   "price_text": "40000/280"
+  },
+  {
+   "article_no": "2664735806",
+   "trade": "B2",
+   "deposit": 40000,
+   "rent": 280,
+   "area_exclusive": 84.95,
+   "area_supply": 114.58,
+   "floor": "고/32",
+   "building": "326",
+   "direction": "SS",
+   "confirmed": "2026-11-30",
+   "description": "고층뷰  빠른입주가능  에어컨풀  명품커뮤니티",
+   "realtor": "사랑부동산공인중개사사무소",
+   "price_text": "40000/280"
+  },
+  {
+   "article_no": "2664726135",
+   "trade": "B2",
+   "deposit": 40000,
+   "rent": 280,
+   "area_exclusive": 84.95,
+   "area_supply": 114.58,
+   "floor": "고/32",
+   "building": "326",
+   "direction": "SS",
+   "confirmed": "2026-11-30",
+   "description": "34P 초역세권 고층뻥뷰 시스템에어컨 빠른입주",
+   "realtor": "고덕리더스부동산공인중개사사무소",
+   "price_text": "40000/280"
+  },
+  {
+   "article_no": "2664637487",
    "trade": "B2",
    "deposit": 40000,
    "rent": 280,
@@ -3314,8 +2894,8 @@
    "building": "326",
    "direction": "SS",
    "confirmed": "2026-11-28",
-   "description": "초역세권, 로얄동, 전망 굿, 편의시설우수",
-   "realtor": "고덕하나부동산공인중개사사무소",
+   "description": "추천, 초역세권, 탁트인 고층뷰, 시스템에어컨, 초품아, 명품 커뮤니티",
+   "realtor": "자이햇살공인중개사사무소",
    "price_text": "40000/280"
   },
   {
@@ -3331,6 +2911,21 @@
    "confirmed": "2026-11-28",
    "description": "추천.로얄동층.빠른입주.확트인 채광좋은 타입. 최상급 커뮤니티",
    "realtor": "키움공인중개사사무소",
+   "price_text": "40000/280"
+  },
+  {
+   "article_no": "2664652333",
+   "trade": "B2",
+   "deposit": 40000,
+   "rent": 280,
+   "area_exclusive": 84.95,
+   "area_supply": 114.58,
+   "floor": "고/32",
+   "building": "326",
+   "direction": "SS",
+   "confirmed": "2026-11-28",
+   "description": "초역세권, 로얄동, 전망 굿, 편의시설우수",
+   "realtor": "고덕하나부동산공인중개사사무소",
    "price_text": "40000/280"
   },
   {
@@ -3364,51 +2959,6 @@
    "price_text": "40000/280"
   },
   {
-   "article_no": "2664609339",
-   "trade": "B2",
-   "deposit": 40000,
-   "rent": 280,
-   "area_exclusive": 84.95,
-   "area_supply": 114.58,
-   "floor": "고/32",
-   "building": "326",
-   "direction": "SS",
-   "confirmed": "2026-11-28",
-   "description": "34P 초역세권 고층뻥뷰 시스템에어컨 빠른입주",
-   "realtor": "고덕리더스부동산공인중개사사무소",
-   "price_text": "40000/280"
-  },
-  {
-   "article_no": "2664637487",
-   "trade": "B2",
-   "deposit": 40000,
-   "rent": 280,
-   "area_exclusive": 84.95,
-   "area_supply": 114.58,
-   "floor": "고/32",
-   "building": "326",
-   "direction": "SS",
-   "confirmed": "2026-11-28",
-   "description": "추천, 초역세권, 탁트인 고층뷰, 시스템에어컨, 초품아, 명품 커뮤니티",
-   "realtor": "자이햇살공인중개사사무소",
-   "price_text": "40000/280"
-  },
-  {
-   "article_no": "2664398266",
-   "trade": "B2",
-   "deposit": 40000,
-   "rent": 280,
-   "area_exclusive": 84.95,
-   "area_supply": 114.58,
-   "floor": "고/32",
-   "building": "326",
-   "direction": "WS",
-   "confirmed": "2026-11-27",
-   "description": "초역세권,선호하는구조,채광굿,뷰굿,풀옵션,무융",
-   "realtor": "고덕현대공인중개사사무소",
-   "price_text": "40000/280"
-  },
-  {
    "article_no": "2664452373",
    "trade": "B2",
    "deposit": 40000,
@@ -3421,21 +2971,6 @@
    "confirmed": "2026-11-27",
    "description": "뛰어라,채광 좋은 고층 뻥뷰,시에,로얄동,세대창고",
    "realtor": "뛰어라공인중개사사무소",
-   "price_text": "40000/280"
-  },
-  {
-   "article_no": "2664400199",
-   "trade": "B2",
-   "deposit": 40000,
-   "rent": 280,
-   "area_exclusive": 84.95,
-   "area_supply": 114.58,
-   "floor": "고/32",
-   "building": "326",
-   "direction": "ES",
-   "confirmed": "2026-11-27",
-   "description": "상가, 지하철 가까운동. 고층 시원한 뷰. 빠른입주 가능. 초품아",
-   "realtor": "고덕햇살426-3336공인중개사사무소",
    "price_text": "40000/280"
   },
   {
@@ -3454,6 +2989,36 @@
    "price_text": "40000/280"
   },
   {
+   "article_no": "2664398266",
+   "trade": "B2",
+   "deposit": 40000,
+   "rent": 280,
+   "area_exclusive": 84.95,
+   "area_supply": 114.58,
+   "floor": "고/32",
+   "building": "326",
+   "direction": "WS",
+   "confirmed": "2026-11-27",
+   "description": "초역세권,선호하는구조,채광굿,뷰굿,풀옵션,무융",
+   "realtor": "고덕현대공인중개사사무소",
+   "price_text": "40000/280"
+  },
+  {
+   "article_no": "2664400199",
+   "trade": "B2",
+   "deposit": 40000,
+   "rent": 280,
+   "area_exclusive": 84.95,
+   "area_supply": 114.58,
+   "floor": "고/32",
+   "building": "326",
+   "direction": "ES",
+   "confirmed": "2026-11-27",
+   "description": "상가, 지하철 가까운동. 고층 시원한 뷰. 빠른입주 가능. 초품아",
+   "realtor": "고덕햇살426-3336공인중개사사무소",
+   "price_text": "40000/280"
+  },
+  {
    "article_no": "2664436140",
    "trade": "B2",
    "deposit": 40000,
@@ -3466,36 +3031,6 @@
    "confirmed": "2026-11-27",
    "description": "시스템에어컨, 로얄동층 트인뷰 채광좋음. 초품아, 상일동역세권, 세대창고",
    "realtor": "고덕굿모닝(437-6009)공인중개사사무소",
-   "price_text": "40000/280"
-  },
-  {
-   "article_no": "2664357479",
-   "trade": "B2",
-   "deposit": 40000,
-   "rent": 280,
-   "area_exclusive": 84.95,
-   "area_supply": 114.58,
-   "floor": "고/32",
-   "building": "326",
-   "direction": "SS",
-   "confirmed": "2026-11-27",
-   "description": "금터 34D 정갈하고 깔끔한 컨디션 풀에 고층의 쭉 뻗은 조망",
-   "realtor": "고덕그라시움금터부동산공인중개사사무소",
-   "price_text": "40000/280"
-  },
-  {
-   "article_no": "2664351417",
-   "trade": "B2",
-   "deposit": 40000,
-   "rent": 280,
-   "area_exclusive": 84.95,
-   "area_supply": 114.58,
-   "floor": "고/32",
-   "building": "326",
-   "direction": "SS",
-   "confirmed": "2026-11-27",
-   "description": "고층뷰  빠른입주가능  에어컨풀  명품커뮤니티",
-   "realtor": "사랑부동산공인중개사사무소",
    "price_text": "40000/280"
   },
   {
@@ -3616,6 +3151,21 @@
    "confirmed": "2026-11-05",
    "description": "",
    "realtor": "고일공인중개사사무소",
+   "price_text": "40000/280"
+  },
+  {
+   "article_no": "2664681853",
+   "trade": "B2",
+   "deposit": 40000,
+   "rent": 280,
+   "area_exclusive": 84.95,
+   "area_supply": 114.58,
+   "floor": "고/32",
+   "building": "326",
+   "direction": "SS",
+   "confirmed": "2026-11-28",
+   "description": "추천 월세. 로열동. 선호하는 타입.입주일 협의가능.풀시스템에어컨.중문",
+   "realtor": "참좋은공인중개사사무소",
    "price_text": "40000/280"
   },
   {
@@ -3829,21 +3379,6 @@
    "price_text": "20000/350"
   },
   {
-   "article_no": "2664596583",
-   "trade": "B2",
-   "deposit": 20000,
-   "rent": 360,
-   "area_exclusive": 84.97,
-   "area_supply": 113.98,
-   "floor": "고/25",
-   "building": "302",
-   "direction": "SS",
-   "confirmed": "2026-11-28",
-   "description": "융무, 보증금조절가능, 채광좋은집, 초품아, 커뮤니티우수, 세대창고",
-   "realtor": "고덕굿모닝(437-6009)공인중개사사무소",
-   "price_text": "20000/360"
-  },
-  {
    "article_no": "2664642473",
    "trade": "B2",
    "deposit": 20000,
@@ -3856,6 +3391,21 @@
    "confirmed": "2026-11-28",
    "description": "추천, 보증금 조정 가, 탁트인 환한 뷰, 초품아, 명품 커뮤니티",
    "realtor": "자이햇살공인중개사사무소",
+   "price_text": "20000/360"
+  },
+  {
+   "article_no": "2664596583",
+   "trade": "B2",
+   "deposit": 20000,
+   "rent": 360,
+   "area_exclusive": 84.97,
+   "area_supply": 113.98,
+   "floor": "고/25",
+   "building": "302",
+   "direction": "SS",
+   "confirmed": "2026-11-28",
+   "description": "융무, 보증금조절가능, 채광좋은집, 초품아, 커뮤니티우수, 세대창고",
+   "realtor": "고덕굿모닝(437-6009)공인중개사사무소",
    "price_text": "20000/360"
   },
   {

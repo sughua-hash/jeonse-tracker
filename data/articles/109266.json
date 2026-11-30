@@ -1,5 +1,5 @@
 {
- "date": "2026-11-29",
+ "date": "2026-11-30",
  "complexNo": "109266",
  "name": "위례센트럴자이",
  "articles": [
@@ -229,21 +229,6 @@
    "price_text": "80000"
   },
   {
-   "article_no": "2662349415",
-   "trade": "B1",
-   "deposit": 80000,
-   "rent": 0,
-   "area_exclusive": 59.83,
-   "area_supply": 83.92,
-   "floor": "고/15",
-   "building": "3202",
-   "direction": "EE",
-   "confirmed": "2026-11-17",
-   "description": "WIRYE추천 25P융자무,밝고환한전망,집상태굿",
-   "realtor": "위례(02-470-9500)공인중개사사무소",
-   "price_text": "80000"
-  },
-  {
    "article_no": "2662427534",
    "trade": "B1",
    "deposit": 80000,
@@ -256,6 +241,21 @@
    "confirmed": "2026-11-17",
    "description": "입주협의  입구 가까운 편리한동 로얄층 밝고 환한집 융무",
    "realtor": "위례갤러리공인중개사사무소",
+   "price_text": "80000"
+  },
+  {
+   "article_no": "2662349415",
+   "trade": "B1",
+   "deposit": 80000,
+   "rent": 0,
+   "area_exclusive": 59.83,
+   "area_supply": 83.92,
+   "floor": "고/15",
+   "building": "3202",
+   "direction": "EE",
+   "confirmed": "2026-11-17",
+   "description": "WIRYE추천 25P융자무,밝고환한전망,집상태굿",
+   "realtor": "위례(02-470-9500)공인중개사사무소",
    "price_text": "80000"
   },
   {
@@ -394,7 +394,22 @@
    "price_text": "80000"
   },
   {
-   "article_no": "2664652957",
+   "article_no": "2664702321",
+   "trade": "B1",
+   "deposit": 88000,
+   "rent": 0,
+   "area_exclusive": 74.99,
+   "area_supply": 98.79,
+   "floor": "중/14",
+   "building": "3211",
+   "direction": "SS",
+   "confirmed": "2026-11-29",
+   "description": "전담매물 언제든지 집보는 약속잡기가  쉽습니다  입주협의가능  ",
+   "realtor": "자이해조공인중개사사무소",
+   "price_text": "88000"
+  },
+  {
+   "article_no": "2664638382",
    "trade": "B1",
    "deposit": 88000,
    "rent": 0,
@@ -404,8 +419,8 @@
    "building": "3211",
    "direction": "SS",
    "confirmed": "2026-11-28",
-   "description": "강추,30p,넓은거실,집상태최상,햇살가득남향,트램곧개통",
-   "realtor": "이화공인중개사사무소",
+   "description": "ALPHA 30p  융 無  에어컨 유 컨디션 최상",
+   "realtor": "위례알파공인중개사사무소",
    "price_text": "88000"
   },
   {
@@ -424,7 +439,7 @@
    "price_text": "88000"
   },
   {
-   "article_no": "2664638382",
+   "article_no": "2664652957",
    "trade": "B1",
    "deposit": 88000,
    "rent": 0,
@@ -434,8 +449,23 @@
    "building": "3211",
    "direction": "SS",
    "confirmed": "2026-11-28",
-   "description": "ALPHA 30p  융 無  에어컨 유 컨디션 최상",
-   "realtor": "위례알파공인중개사사무소",
+   "description": "강추,30p,넓은거실,집상태최상,햇살가득남향,트램곧개통",
+   "realtor": "이화공인중개사사무소",
+   "price_text": "88000"
+  },
+  {
+   "article_no": "2664498972",
+   "trade": "B1",
+   "deposit": 88000,
+   "rent": 0,
+   "area_exclusive": 74.99,
+   "area_supply": 98.79,
+   "floor": "중/14",
+   "building": "3211",
+   "direction": "SS",
+   "confirmed": "2026-11-27",
+   "description": "愛30 빠른입주 정남향 융자없음 에어컨 내부깨끗 교통상권편리",
+   "realtor": "위례황금부동산공인중개사사무소",
    "price_text": "88000"
   },
   {
@@ -466,21 +496,6 @@
    "confirmed": "2026-11-27",
    "description": "ALPHA 30p  융 無  에어컨 유 컨디션 최상",
    "realtor": "위례알파공인중개사사무소",
-   "price_text": "88000"
-  },
-  {
-   "article_no": "2664498972",
-   "trade": "B1",
-   "deposit": 88000,
-   "rent": 0,
-   "area_exclusive": 74.99,
-   "area_supply": 98.79,
-   "floor": "중/14",
-   "building": "3211",
-   "direction": "SS",
-   "confirmed": "2026-11-27",
-   "description": "愛30 빠른입주 정남향 융자없음 에어컨 내부깨끗 교통상권편리",
-   "realtor": "위례황금부동산공인중개사사무소",
    "price_text": "88000"
   },
   {
@@ -677,6 +692,21 @@
    "description": "전담 공동N 에어컨유 보증금조정가 방3 화2 정남향 채광굿",
    "realtor": "키움부동산공인중개사사무소",
    "price_text": "40000/200"
+  },
+  {
+   "article_no": "2664698265",
+   "trade": "B2",
+   "deposit": 20000,
+   "rent": 220,
+   "area_exclusive": 59.95,
+   "area_supply": 84.49,
+   "floor": "중/15",
+   "building": "3212",
+   "direction": "SS",
+   "confirmed": "2026-11-29",
+   "description": "전담 공동N 융자무 에어컨유 보증금조정가 집상태최상 장기거주가능",
+   "realtor": "키움부동산공인중개사사무소",
+   "price_text": "20000/220"
   }
  ]
 }
