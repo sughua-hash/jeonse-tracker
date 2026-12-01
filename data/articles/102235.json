@@ -1,8 +1,38 @@
 {
- "date": "2026-11-30",
+ "date": "2026-12-01",
  "complexNo": "102235",
  "name": "고덕리엔파크3단지",
  "articles": [
+  {
+   "article_no": "2665058373",
+   "trade": "B1",
+   "deposit": 80000,
+   "rent": 0,
+   "area_exclusive": 84.87,
+   "area_supply": 111.78,
+   "floor": "저/15",
+   "building": "323",
+   "direction": "SS",
+   "confirmed": "2026-12-01",
+   "description": "올확장 남향 트인뷰 추천 전세",
+   "realtor": "그라시움하늘공인중개사사무소",
+   "price_text": "80000"
+  },
+  {
+   "article_no": "2664913789",
+   "trade": "B1",
+   "deposit": 80000,
+   "rent": 0,
+   "area_exclusive": 84.87,
+   "area_supply": 111.78,
+   "floor": "저/15",
+   "building": "323",
+   "direction": "SS",
+   "confirmed": "2026-11-30",
+   "description": "27.3.30.입주.귀한 판상형 전세.올확장.채광좋은 남향.숲세권산책로.",
+   "realtor": "고덕삼성공인중개사사무소(02-442-2000)",
+   "price_text": "80000"
+  },
   {
    "article_no": "2664728045",
    "trade": "B1",
@@ -14,21 +44,6 @@
    "building": "323",
    "direction": "SS",
    "confirmed": "2026-11-30",
-   "description": "올확장 남향 트인뷰 추천 전세",
-   "realtor": "그라시움하늘공인중개사사무소",
-   "price_text": "80000"
-  },
-  {
-   "article_no": "2664690095",
-   "trade": "B1",
-   "deposit": 80000,
-   "rent": 0,
-   "area_exclusive": 84.87,
-   "area_supply": 111.78,
-   "floor": "저/15",
-   "building": "323",
-   "direction": "SS",
-   "confirmed": "2026-11-29",
    "description": "올확장 남향 트인뷰 추천 전세",
    "realtor": "그라시움하늘공인중개사사무소",
    "price_text": "80000"
@@ -49,21 +64,6 @@
    "price_text": "80000"
   },
   {
-   "article_no": "2663883262",
-   "trade": "B1",
-   "deposit": 80000,
-   "rent": 0,
-   "area_exclusive": 84.87,
-   "area_supply": 111.78,
-   "floor": "저/15",
-   "building": "323",
-   "direction": "SS",
-   "confirmed": "2026-11-24",
-   "description": "27.3.30.입주.귀한 판상형 전세.올확장.채광좋은 남향.숲세권산책로.",
-   "realtor": "고덕삼성공인중개사사무소(02-442-2000)",
-   "price_text": "80000"
-  },
-  {
    "article_no": "2661869325",
    "trade": "B1",
    "deposit": 80000,
@@ -77,6 +77,21 @@
    "description": "부자되는 집",
    "realtor": "고덕독도공인중개사사무소",
    "price_text": "80000"
+  },
+  {
+   "article_no": "2664913202",
+   "trade": "B2",
+   "deposit": 45000,
+   "rent": 100,
+   "area_exclusive": 59.72,
+   "area_supply": 79.24,
+   "floor": "중/15",
+   "building": "320",
+   "direction": "SS",
+   "confirmed": "2026-11-30",
+   "description": "확장됨.채광좋음.27.2월중순협의.귀한판상형.강일역 역세권.강명초중 인접",
+   "realtor": "고덕삼성공인중개사사무소(02-442-2000)",
+   "price_text": "45000/100"
   },
   {
    "article_no": "2664473950",
@@ -104,7 +119,7 @@
    "building": "320",
    "direction": "SS",
    "confirmed": "2026-11-24",
-   "description": "귀한 판상형 반전세. 확장됨. 채광좋음. 강일역.강명초중.27.2.13.",
+   "description": "귀한 판상형 반전세.확장됨.채광좋음 강일역.강명초중.27.2월중순협의",
    "realtor": "고덕삼성공인중개사사무소(02-442-2000)",
    "price_text": "40000/120"
   },

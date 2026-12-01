@@ -1,10 +1,25 @@
 {
- "date": "2026-11-30",
+ "date": "2026-12-01",
  "complexNo": "120597",
  "name": "남양주두산위브트레지움",
  "articles": [
   {
-   "article_no": "2664525824",
+   "article_no": "2664904585",
+   "trade": "B1",
+   "deposit": 27000,
+   "rent": 0,
+   "area_exclusive": 74.99,
+   "area_supply": 101.47,
+   "floor": "6/32",
+   "building": "102",
+   "direction": "WS",
+   "confirmed": "2026-11-30",
+   "description": "입구 편리동 조망최고 융자무 에4 인덕션 빌트인냉장고 반려동물안됨입주협의",
+   "realtor": "봄날트레지움 공인중개사사무소",
+   "price_text": "27000"
+  },
+  {
+   "article_no": "2664768141",
    "trade": "B1",
    "deposit": 28000,
    "rent": 0,
@@ -13,7 +28,7 @@
    "floor": "8/27",
    "building": "107",
    "direction": "WS",
-   "confirmed": "2026-11-27",
+   "confirmed": "2026-11-30",
    "description": "후문바로 융무 입주3월초협의",
    "realtor": "두산온누리공인중개사사무소",
    "price_text": "28000"
@@ -31,6 +46,21 @@
    "confirmed": "2026-11-23",
    "description": "3월초협의,인덕션,조명,부분인테리어",
    "realtor": "두산위브트레지움공인중개사사무소",
+   "price_text": "28000"
+  },
+  {
+   "article_no": "2663556404",
+   "trade": "B1",
+   "deposit": 28000,
+   "rent": 0,
+   "area_exclusive": 59.97,
+   "area_supply": 83.57,
+   "floor": "저/27",
+   "building": "107",
+   "direction": "ES",
+   "confirmed": "2026-11-23",
+   "description": "조명과 인덕션 교체, 작은방수리,3월 입주가",
+   "realtor": "리치공인중개사사무소",
    "price_text": "28000"
   },
   {
@@ -79,21 +109,6 @@
    "price_text": "29000"
   },
   {
-   "article_no": "2663556404",
-   "trade": "B1",
-   "deposit": 29000,
-   "rent": 0,
-   "area_exclusive": 59.97,
-   "area_supply": 83.57,
-   "floor": "저/27",
-   "building": "107",
-   "direction": "ES",
-   "confirmed": "2026-11-23",
-   "description": "확장,옵션없음,내년3월 입주가",
-   "realtor": "리치공인중개사사무소",
-   "price_text": "29000"
-  },
-  {
    "article_no": "2663186351",
    "trade": "B1",
    "deposit": 33000,
@@ -122,6 +137,51 @@
    "description": "3월부터 날짜협의",
    "realtor": "두산위브트레지움공인중개사사무소",
    "price_text": "37000"
+  },
+  {
+   "article_no": "2664887858",
+   "trade": "B1",
+   "deposit": 38000,
+   "rent": 0,
+   "area_exclusive": 84.95,
+   "area_supply": 114.7,
+   "floor": "33/33",
+   "building": "104",
+   "direction": "ES",
+   "confirmed": "2026-11-30",
+   "description": "탑층,특 조망권,에어컨5대,방4구조,2월입주협의",
+   "realtor": "리치공인중개사사무소",
+   "price_text": "38000"
+  },
+  {
+   "article_no": "2664890257",
+   "trade": "B1",
+   "deposit": 38000,
+   "rent": 0,
+   "area_exclusive": 84.95,
+   "area_supply": 114.7,
+   "floor": "33/33",
+   "building": "104",
+   "direction": "ES",
+   "confirmed": "2026-11-30",
+   "description": "날짜협의,방4,에어컨5,중문,줄눈,조명",
+   "realtor": "두산위브트레지움공인중개사사무소",
+   "price_text": "38000"
+  },
+  {
+   "article_no": "2664926270",
+   "trade": "B1",
+   "deposit": 38000,
+   "rent": 0,
+   "area_exclusive": 84.95,
+   "area_supply": 114.7,
+   "floor": "33/33",
+   "building": "104",
+   "direction": "ES",
+   "confirmed": "2026-11-30",
+   "description": "로열동 탑층 영구 조망 시스템에어컨5대 외 옵션다수 2월입주협의",
+   "realtor": "대교공인중개사사무소",
+   "price_text": "38000"
   }
  ]
 }
