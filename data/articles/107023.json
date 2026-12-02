@@ -1,10 +1,10 @@
 {
- "date": "2026-12-01",
+ "date": "2026-12-02",
  "complexNo": "107023",
  "name": "위례롯데캐슬",
  "articles": [
   {
-   "article_no": "2665051462",
+   "article_no": "2665332101",
    "trade": "B1",
    "deposit": 80000,
    "rent": 0,
@@ -13,13 +13,28 @@
    "floor": "고/25",
    "building": "6402",
    "direction": "SS",
-   "confirmed": "2026-12-01",
+   "confirmed": "2026-12-02",
    "description": "전담, 학교.상가.버스 정류장 가깝고 조망 최고인 집, 장기 거주",
    "realtor": "위례좋은집(02-400-2002)공인중개사사무소",
    "price_text": "80000"
   },
   {
-   "article_no": "2664677567",
+   "article_no": "2665250863",
+   "trade": "B1",
+   "deposit": 80000,
+   "rent": 0,
+   "area_exclusive": 75.48,
+   "area_supply": 101.46,
+   "floor": "저/27",
+   "building": "6412",
+   "direction": "SS",
+   "confirmed": "2026-12-01",
+   "description": "상가 학원 위례초중고 유치원 이용편리 밝고 환한 집 ",
+   "realtor": "한결공인중개사사무소",
+   "price_text": "80000"
+  },
+  {
+   "article_no": "2665145242",
    "trade": "B1",
    "deposit": 82000,
    "rent": 0,
@@ -28,13 +43,13 @@
    "floor": "중/17",
    "building": "6407",
    "direction": "SS",
-   "confirmed": "2026-11-30",
+   "confirmed": "2026-12-01",
    "description": "I일등I 에어컨, 붙박이장, 전망 굿, 채광굿, 날짜 편하게 맞춰드림",
    "realtor": "롯데일등공인중개사",
    "price_text": "82000"
   },
   {
-   "article_no": "2664744028",
+   "article_no": "2665346417",
    "trade": "B1",
    "deposit": 83000,
    "rent": 0,
@@ -43,13 +58,13 @@
    "floor": "중/25",
    "building": "6402",
    "direction": "SS",
-   "confirmed": "2026-11-30",
+   "confirmed": "2026-12-02",
    "description": "제일전담, 로얄동, 씨에풀, 넓은거실형, 위례초중고학세권",
    "realtor": "위례제일024033777공인중개사사무소",
    "price_text": "83000"
   },
   {
-   "article_no": "2664748610",
+   "article_no": "2665111940",
    "trade": "B1",
    "deposit": 84000,
    "rent": 0,
@@ -58,10 +73,40 @@
    "floor": "중/17",
    "building": "6408",
    "direction": "SS",
-   "confirmed": "2026-11-30",
+   "confirmed": "2026-12-01",
    "description": "전담, 판상형, 시스템에어컨, 1월말 입주, 햇살가득, 깨끗한 집",
    "realtor": "일번지공인중개사사무소",
    "price_text": "84000"
+  },
+  {
+   "article_no": "2665111361",
+   "trade": "B1",
+   "deposit": 85000,
+   "rent": 0,
+   "area_exclusive": 84.98,
+   "area_supply": 114.23,
+   "floor": "저/15",
+   "building": "6406",
+   "direction": "SS",
+   "confirmed": "2026-12-01",
+   "description": "판상형, 융자없음, 시스템에어컨, 시원하게 트인뷰",
+   "realtor": "일번지공인중개사사무소",
+   "price_text": "85000"
+  },
+  {
+   "article_no": "2665098021",
+   "trade": "B1",
+   "deposit": 85000,
+   "rent": 0,
+   "area_exclusive": 84.98,
+   "area_supply": 114.23,
+   "floor": "저/15",
+   "building": "6406",
+   "direction": "SS",
+   "confirmed": "2026-12-01",
+   "description": "융무. 판상형. 시스템에어컨. 위례초중고학군. 학원상가이용편리",
+   "realtor": "02-431-5600롯데부동산공인중개사사무소",
+   "price_text": "85000"
   },
   {
    "article_no": "2665008845",
@@ -76,36 +121,6 @@
    "confirmed": "2026-11-30",
    "description": "판상형 시스템에어컨 융자없음 채광좋고 학교근접",
    "realtor": "오페라(02-431-8300)공인중개사사무소",
-   "price_text": "85000"
-  },
-  {
-   "article_no": "2664748101",
-   "trade": "B1",
-   "deposit": 85000,
-   "rent": 0,
-   "area_exclusive": 84.98,
-   "area_supply": 114.23,
-   "floor": "저/15",
-   "building": "6406",
-   "direction": "SS",
-   "confirmed": "2026-11-30",
-   "description": "판상형, 융자없음, 시스템에어컨, 시원하게 트인뷰",
-   "realtor": "일번지공인중개사사무소",
-   "price_text": "85000"
-  },
-  {
-   "article_no": "2664831224",
-   "trade": "B1",
-   "deposit": 85000,
-   "rent": 0,
-   "area_exclusive": 84.98,
-   "area_supply": 114.23,
-   "floor": "저/15",
-   "building": "6406",
-   "direction": "SS",
-   "confirmed": "2026-11-30",
-   "description": "융무. 판상형. 시스템에어컨. 위례초중고학군. 학원상가이용편리",
-   "realtor": "02-431-5600롯데부동산공인중개사사무소",
    "price_text": "85000"
   },
   {
@@ -179,7 +194,7 @@
    "building": "6411",
    "direction": "SS",
    "confirmed": "2026-12-01",
-   "description": "융무 확 트인 뷰 시스템에어컨 풀 굿 위례초중고 바로 앞 버스정류장 인근",
+   "description": "융무 확 트인 뷰  굿 위례초중고 바로 앞 버스정류장 인근",
    "realtor": "위례한결공인중개사사무소",
    "price_text": "87000"
   },
@@ -194,12 +209,12 @@
    "building": "6411",
    "direction": "SS",
    "confirmed": "2026-11-30",
-   "description": "융무 확 트인 뷰 시스템에어컨 풀 굿 위례초중고 바로 앞 버스정류장 인근",
+   "description": "융무 확 트인 뷰  굿 위례초중고 바로 앞 버스정류장 인근",
    "realtor": "위례한결공인중개사사무소",
    "price_text": "87000"
   },
   {
-   "article_no": "2664607442",
+   "article_no": "2665145562",
    "trade": "B1",
    "deposit": 89000,
    "rent": 0,
@@ -208,7 +223,7 @@
    "floor": "중/25",
    "building": "6414",
    "direction": "SS",
-   "confirmed": "2026-11-28",
+   "confirmed": "2026-12-01",
    "description": "I일등I 융자무, 관리 상태최고, 채광좋고 뻥뷰, 강력추천",
    "realtor": "롯데일등공인중개사",
    "price_text": "89000"
@@ -229,7 +244,7 @@
    "price_text": "92000"
   },
   {
-   "article_no": "2665051480",
+   "article_no": "2665332262",
    "trade": "B2",
    "deposit": 70000,
    "rent": 40,
@@ -238,13 +253,13 @@
    "floor": "고/25",
    "building": "6402",
    "direction": "SS",
-   "confirmed": "2026-12-01",
+   "confirmed": "2026-12-02",
    "description": "전담,조망좋고 관리잘된 편안한 집, 학교,상가,버스정류장 한걸음",
    "realtor": "위례좋은집(02-400-2002)공인중개사사무소",
    "price_text": "70000/40"
   },
   {
-   "article_no": "2665025357",
+   "article_no": "2665110397",
    "trade": "B2",
    "deposit": 60000,
    "rent": 100,
@@ -253,13 +268,13 @@
    "floor": "저/15",
    "building": "6406",
    "direction": "SS",
-   "confirmed": "2026-11-30",
-   "description": "판상형 시스템에어컨 융자없음 채광좋고 학교근접",
-   "realtor": "오페라(02-431-8300)공인중개사사무소",
+   "confirmed": "2026-12-01",
+   "description": "융자없음, 거실넓은 타입, 시스템에어컨, 시원하게 트인뷰",
+   "realtor": "일번지공인중개사사무소",
    "price_text": "60000/100"
   },
   {
-   "article_no": "2664938753",
+   "article_no": "2665096136",
    "trade": "B2",
    "deposit": 60000,
    "rent": 100,
@@ -268,9 +283,9 @@
    "floor": "저/15",
    "building": "6406",
    "direction": "SS",
-   "confirmed": "2026-11-30",
-   "description": "융자없음, 거실넓은 타입, 시스템에어컨, 시원하게 트인뷰",
-   "realtor": "일번지공인중개사사무소",
+   "confirmed": "2026-12-01",
+   "description": "",
+   "realtor": "02-431-5600롯데부동산공인중개사사무소",
    "price_text": "60000/100"
   },
   {
@@ -289,7 +304,7 @@
    "price_text": "60000/100"
   },
   {
-   "article_no": "2664831883",
+   "article_no": "2665025357",
    "trade": "B2",
    "deposit": 60000,
    "rent": 100,
@@ -299,12 +314,12 @@
    "building": "6406",
    "direction": "SS",
    "confirmed": "2026-11-30",
-   "description": "",
-   "realtor": "02-431-5600롯데부동산공인중개사사무소",
+   "description": "판상형 시스템에어컨 융자없음 채광좋고 학교근접",
+   "realtor": "오페라(02-431-8300)공인중개사사무소",
    "price_text": "60000/100"
   },
   {
-   "article_no": "2665023219",
+   "article_no": "2665326800",
    "trade": "B2",
    "deposit": 55000,
    "rent": 130,
@@ -313,7 +328,7 @@
    "floor": "중/27",
    "building": "6413",
    "direction": "SS",
-   "confirmed": "2026-11-30",
+   "confirmed": "2026-12-02",
    "description": "시온 상가, 대중교통 이용편리 중앙동 트인뷰 시스템에어컨 초중고학세권",
    "realtor": "시온공인중개사사무소",
    "price_text": "55000/130"
@@ -329,8 +344,23 @@
    "building": "6413",
    "direction": "SS",
    "confirmed": "2026-11-28",
-   "description": "",
+   "description": "트인뷰, 판상형, 시스템에어컨, 2월말 입주협의",
    "realtor": "리치부동산중개(주)",
+   "price_text": "55000/130"
+  },
+  {
+   "article_no": "2665247167",
+   "trade": "B2",
+   "deposit": 55000,
+   "rent": 130,
+   "area_exclusive": 84.98,
+   "area_supply": 114.23,
+   "floor": "중/27",
+   "building": "6413",
+   "direction": "SS",
+   "confirmed": "2026-12-01",
+   "description": "트인 조망 에어컨 관리 잘 된 집",
+   "realtor": "롯데캐슬공인중개사사무소024459600",
    "price_text": "55000/130"
   },
   {
@@ -349,7 +379,7 @@
    "price_text": "55000/130"
   },
   {
-   "article_no": "2664580844",
+   "article_no": "2665109186",
    "trade": "B2",
    "deposit": 50000,
    "rent": 160,
@@ -358,13 +388,13 @@
    "floor": "중/17",
    "building": "6408",
    "direction": "SS",
-   "confirmed": "2026-11-28",
+   "confirmed": "2026-12-01",
    "description": "전담, 시스템에어컨, 1월말 입주, 보증금 조정가능, 깨끗한 집",
    "realtor": "일번지공인중개사사무소",
    "price_text": "50000/160"
   },
   {
-   "article_no": "2664950610",
+   "article_no": "2665125417",
    "trade": "B2",
    "deposit": 50000,
    "rent": 180,
@@ -373,13 +403,13 @@
    "floor": "3/20",
    "building": "6409",
    "direction": "SS",
-   "confirmed": "2026-11-30",
+   "confirmed": "2026-12-01",
    "description": "I 일등 I 수리되어 깔끔, 도배새로, 에어컨풀, 주인거주하여 컨디션최상",
    "realtor": "롯데일등공인중개사사무소",
    "price_text": "50000/180"
   },
   {
-   "article_no": "2664743813",
+   "article_no": "2665345292",
    "trade": "B2",
    "deposit": 40000,
    "rent": 220,
@@ -388,7 +418,7 @@
    "floor": "중/25",
    "building": "6402",
    "direction": "SS",
-   "confirmed": "2026-11-30",
+   "confirmed": "2026-12-02",
    "description": "제일전담, 로얄동, 씨에풀, 넓은거실형, 위례초중고학세권",
    "realtor": "위례제일024033777공인중개사사무소",
    "price_text": "40000/220"

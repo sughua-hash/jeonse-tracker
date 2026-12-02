@@ -1,5 +1,5 @@
 {
- "date": "2026-12-01",
+ "date": "2026-12-02",
  "complexNo": "983",
  "name": "푸른마을",
  "articles": [
@@ -14,9 +14,24 @@
    "building": "107",
    "direction": "SS",
    "confirmed": "2026-11-30",
-   "description": "방3 남향 깨끗한집 조건 협의가능",
+   "description": "방3 남향 깨끗한집 조건 협의가능  공동중계불가",
    "realtor": "일원샘터공인중개사사무소",
    "price_text": "80000"
+  },
+  {
+   "article_no": "2665312958",
+   "trade": "B1",
+   "deposit": 110000,
+   "rent": 0,
+   "area_exclusive": 84.93,
+   "area_supply": 103.49,
+   "floor": "중/15",
+   "building": "106",
+   "direction": "SS",
+   "confirmed": "2026-12-02",
+   "description": "주인직매물 거실 방 확장되고 깨끗함 전망최고 2월중입주",
+   "realtor": "삼성(3411-8100)공인중개사사무소",
+   "price_text": "110000"
   },
   {
    "article_no": "2664476895",
@@ -139,21 +154,6 @@
    "price_text": "110000"
   },
   {
-   "article_no": "2662618945",
-   "trade": "B1",
-   "deposit": 110000,
-   "rent": 0,
-   "area_exclusive": 84.93,
-   "area_supply": 103.49,
-   "floor": "중/15",
-   "building": "106",
-   "direction": "SS",
-   "confirmed": "2026-11-18",
-   "description": "주인직매물 거실 방 확장되고 깨끗함 전망최고 2월중입주",
-   "realtor": "삼성(3411-8100)공인중개사사무소",
-   "price_text": "110000"
-  },
-  {
    "article_no": "2661975223",
    "trade": "B1",
    "deposit": 110000,
@@ -209,7 +209,7 @@
    "building": "107",
    "direction": "SS",
    "confirmed": "2026-11-30",
-   "description": "방3 남향 깨끗한집 조건 협의가능",
+   "description": "방3 남향 깨끗한집 조건 협의가능 주인직매물 공동불가",
    "realtor": "일원샘터공인중개사사무소",
    "price_text": "60000/80"
   },
@@ -229,6 +229,21 @@
    "price_text": "90000/80"
   },
   {
+   "article_no": "2665198839",
+   "trade": "B2",
+   "deposit": 90000,
+   "rent": 80,
+   "area_exclusive": 84.93,
+   "area_supply": 103.49,
+   "floor": "2/15",
+   "building": "109",
+   "direction": "SS",
+   "confirmed": "2026-12-01",
+   "description": "주인직매물. 방3욕실2. 남향. 거실,입구방확장, 올수리",
+   "realtor": "엘리트공인중개사사무소",
+   "price_text": "90000/80"
+  },
+  {
    "article_no": "2664756369",
    "trade": "B2",
    "deposit": 90000,
@@ -244,7 +259,7 @@
    "price_text": "90000/80"
   },
   {
-   "article_no": "2664288837",
+   "article_no": "2665350854",
    "trade": "B2",
    "deposit": 90000,
    "rent": 80,
@@ -253,9 +268,69 @@
    "floor": "2/15",
    "building": "109",
    "direction": "SS",
-   "confirmed": "2026-11-26",
-   "description": "주인직매물. 방3욕실2. 남향. 거실,입구방확장, 올수리",
-   "realtor": "엘리트공인중개사사무소",
+   "confirmed": "2026-12-02",
+   "description": "31 거실,입구방확장수리 입주2월중순협의",
+   "realtor": "동원공인중개사사무소",
+   "price_text": "90000/80"
+  },
+  {
+   "article_no": "2665139967",
+   "trade": "B2",
+   "deposit": 90000,
+   "rent": 80,
+   "area_exclusive": 84.93,
+   "area_supply": 103.49,
+   "floor": "2/15",
+   "building": "109",
+   "direction": "SS",
+   "confirmed": "2026-12-01",
+   "description": "31 반전세  2월중순조정 남향  확장 올수리상태",
+   "realtor": "샘터공인중개사사무소",
+   "price_text": "90000/80"
+  },
+  {
+   "article_no": "2665210024",
+   "trade": "B2",
+   "deposit": 90000,
+   "rent": 80,
+   "area_exclusive": 84.93,
+   "area_supply": 103.49,
+   "floor": "2/15",
+   "building": "109",
+   "direction": "SS",
+   "confirmed": "2026-12-01",
+   "description": "31.남향,확장올수리,2월중순입주협의,초역세권단지",
+   "realtor": "일원뱅크공인중개사사무소",
+   "price_text": "90000/80"
+  },
+  {
+   "article_no": "2665199678",
+   "trade": "B2",
+   "deposit": 90000,
+   "rent": 80,
+   "area_exclusive": 84.93,
+   "area_supply": 103.49,
+   "floor": "2/15",
+   "building": "109",
+   "direction": "SS",
+   "confirmed": "2026-12-01",
+   "description": "남향 방3.올수리. 입구방확장 . 입주협의 . 학군우수한 역세권",
+   "realtor": "양지공인중개사사무소",
+   "price_text": "90000/80"
+  },
+  {
+   "article_no": "2665140983",
+   "trade": "B2",
+   "deposit": 90000,
+   "rent": 80,
+   "area_exclusive": 84.93,
+   "area_supply": 103.49,
+   "floor": "2/15",
+   "building": "109",
+   "direction": "SS",
+   "confirmed": "2026-12-01",
+   "description": "남향 화장실2 방1과 거실 확장수리됨 입주일협의가능",
+   "realtor": "일원샘터공인중개사사무소",
    "price_text": "90000/80"
   },
   {
@@ -274,36 +349,6 @@
    "price_text": "90000/80"
   },
   {
-   "article_no": "2664509348",
-   "trade": "B2",
-   "deposit": 90000,
-   "rent": 80,
-   "area_exclusive": 84.93,
-   "area_supply": 103.49,
-   "floor": "2/15",
-   "building": "109",
-   "direction": "SS",
-   "confirmed": "2026-11-27",
-   "description": "36 남향 반전세 확장올수리  입주2월중순",
-   "realtor": "가이드(단지내)공인중개사사무소",
-   "price_text": "90000/80"
-  },
-  {
-   "article_no": "2664499515",
-   "trade": "B2",
-   "deposit": 90000,
-   "rent": 80,
-   "area_exclusive": 84.93,
-   "area_supply": 103.49,
-   "floor": "2/15",
-   "building": "109",
-   "direction": "SS",
-   "confirmed": "2026-11-27",
-   "description": "31 거실,입구방확장수리 입주2월중순협의",
-   "realtor": "동원공인중개사사무소",
-   "price_text": "90000/80"
-  },
-  {
    "article_no": "2664541031",
    "trade": "B2",
    "deposit": 90000,
@@ -319,7 +364,7 @@
    "price_text": "90000/80"
   },
   {
-   "article_no": "2664539436",
+   "article_no": "2664509348",
    "trade": "B2",
    "deposit": 90000,
    "rent": 80,
@@ -329,8 +374,8 @@
    "building": "109",
    "direction": "SS",
    "confirmed": "2026-11-27",
-   "description": "남향 방3.올수리. 입구방확장 . 입주협의 . 학군우수한 역세권",
-   "realtor": "양지공인중개사사무소",
+   "description": "36 남향 반전세 확장올수리  입주2월중순",
+   "realtor": "가이드(단지내)공인중개사사무소",
    "price_text": "90000/80"
   },
   {
@@ -346,51 +391,6 @@
    "confirmed": "2026-11-27",
    "description": "31 입구방확장 올수리  입주협의",
    "realtor": "드림타운공인중개사사무소",
-   "price_text": "90000/80"
-  },
-  {
-   "article_no": "2664292364",
-   "trade": "B2",
-   "deposit": 90000,
-   "rent": 80,
-   "area_exclusive": 84.93,
-   "area_supply": 103.49,
-   "floor": "2/15",
-   "building": "109",
-   "direction": "SS",
-   "confirmed": "2026-11-26",
-   "description": "남향 화장실2 방1과 거실 확장수리됨 입주일협의가능",
-   "realtor": "일원샘터공인중개사사무소",
-   "price_text": "90000/80"
-  },
-  {
-   "article_no": "2664286892",
-   "trade": "B2",
-   "deposit": 90000,
-   "rent": 80,
-   "area_exclusive": 84.93,
-   "area_supply": 103.49,
-   "floor": "2/15",
-   "building": "109",
-   "direction": "SS",
-   "confirmed": "2026-11-26",
-   "description": "31 반전세  2월중순조정 남향  확장 올수리상태",
-   "realtor": "샘터공인중개사사무소",
-   "price_text": "90000/80"
-  },
-  {
-   "article_no": "2664089291",
-   "trade": "B2",
-   "deposit": 90000,
-   "rent": 80,
-   "area_exclusive": 84.93,
-   "area_supply": 103.49,
-   "floor": "2/15",
-   "building": "109",
-   "direction": "SS",
-   "confirmed": "2026-11-25",
-   "description": "31.남향,확장올수리,2월중순입주협의,초역세권단지",
-   "realtor": "일원뱅크공인중개사사무소",
    "price_text": "90000/80"
   },
   {
@@ -634,6 +634,21 @@
    "price_text": "20000/360"
   },
   {
+   "article_no": "2665210083",
+   "trade": "B2",
+   "deposit": 20000,
+   "rent": 360,
+   "area_exclusive": 84.93,
+   "area_supply": 103.49,
+   "floor": "14/15",
+   "building": "102",
+   "direction": "SS",
+   "confirmed": "2026-12-01",
+   "description": "31.남향,로얄층,방확장수리깨끗한집,초역세권단지",
+   "realtor": "일원뱅크공인중개사사무소",
+   "price_text": "20000/360"
+  },
+  {
    "article_no": "2664945102",
    "trade": "B2",
    "deposit": 20000,
@@ -646,21 +661,6 @@
    "confirmed": "2026-11-30",
    "description": "주인직매물.공동환영. 수리깨끗 . 방확장 . 보증금조정가능",
    "realtor": "양지공인중개사사무소",
-   "price_text": "20000/360"
-  },
-  {
-   "article_no": "2663883988",
-   "trade": "B2",
-   "deposit": 20000,
-   "rent": 360,
-   "area_exclusive": 84.93,
-   "area_supply": 103.49,
-   "floor": "14/15",
-   "building": "102",
-   "direction": "SS",
-   "confirmed": "2026-11-24",
-   "description": "집내부깨끗,일조권전망좋은집,주차편리",
-   "realtor": "푸른닷컴공인중개사사무소",
    "price_text": "20000/360"
   },
   {
@@ -679,6 +679,21 @@
    "price_text": "20000/360"
   },
   {
+   "article_no": "2663883988",
+   "trade": "B2",
+   "deposit": 20000,
+   "rent": 360,
+   "area_exclusive": 84.93,
+   "area_supply": 103.49,
+   "floor": "14/15",
+   "building": "102",
+   "direction": "SS",
+   "confirmed": "2026-11-24",
+   "description": "집내부깨끗,일조권전망좋은집,주차편리",
+   "realtor": "푸른닷컴공인중개사사무소",
+   "price_text": "20000/360"
+  },
+  {
    "article_no": "2663667004",
    "trade": "B2",
    "deposit": 20000,
@@ -691,21 +706,6 @@
    "confirmed": "2026-11-23",
    "description": "31집주인직매물 깨끗한수리상태 남향 로얄동 층 입주일조정",
    "realtor": "샘터공인중개사사무소",
-   "price_text": "20000/360"
-  },
-  {
-   "article_no": "2663041296",
-   "trade": "B2",
-   "deposit": 20000,
-   "rent": 360,
-   "area_exclusive": 84.93,
-   "area_supply": 103.49,
-   "floor": "14/15",
-   "building": "102",
-   "direction": "SS",
-   "confirmed": "2026-11-20",
-   "description": "31.남향,로얄층,방확장수리깨끗한집,초역세권단지",
-   "realtor": "일원뱅크공인중개사사무소",
    "price_text": "20000/360"
   },
   {
@@ -722,21 +722,6 @@
    "description": "31 로열동 깨끗한 내부  우수학군 입주협의",
    "realtor": "드림타운공인중개사사무소",
    "price_text": "20000/360"
-  },
-  {
-   "article_no": "2662584404",
-   "trade": "B2",
-   "deposit": 10000,
-   "rent": 370,
-   "area_exclusive": 84.93,
-   "area_supply": 103.49,
-   "floor": "8/13",
-   "building": "110",
-   "direction": "SS",
-   "confirmed": "2026-11-18",
-   "description": "샤시교체 거실확장 특올수리  2028년 9월까지 1년도 계약환영",
-   "realtor": "일원샘터공인중개사사무소",
-   "price_text": "10000/370"
   },
   {
    "article_no": "2663667895",
@@ -767,6 +752,21 @@
    "description": "31집주인매물 전체올수리확장 입주일조정",
    "realtor": "샘터공인중개사사무소",
    "price_text": "10000/370"
+  },
+  {
+   "article_no": "2665156050",
+   "trade": "B2",
+   "deposit": 10000,
+   "rent": 380,
+   "area_exclusive": 84.93,
+   "area_supply": 103.49,
+   "floor": "8/13",
+   "building": "110",
+   "direction": "SS",
+   "confirmed": "2026-12-01",
+   "description": "샤시교체 거실확장 특올수리  2028년 9월까지 1년 계약환영",
+   "realtor": "일원샘터공인중개사사무소",
+   "price_text": "10000/380"
   }
  ]
 }

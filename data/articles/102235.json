@@ -1,8 +1,23 @@
 {
- "date": "2026-12-01",
+ "date": "2026-12-02",
  "complexNo": "102235",
  "name": "고덕리엔파크3단지",
  "articles": [
+  {
+   "article_no": "2665333666",
+   "trade": "B1",
+   "deposit": 80000,
+   "rent": 0,
+   "area_exclusive": 84.87,
+   "area_supply": 111.78,
+   "floor": "저/15",
+   "building": "323",
+   "direction": "SS",
+   "confirmed": "2026-12-02",
+   "description": "올확장 남향 트인뷰 추천 전세",
+   "realtor": "그라시움하늘공인중개사사무소",
+   "price_text": "80000"
+  },
   {
    "article_no": "2665058373",
    "trade": "B1",
@@ -34,21 +49,6 @@
    "price_text": "80000"
   },
   {
-   "article_no": "2664728045",
-   "trade": "B1",
-   "deposit": 80000,
-   "rent": 0,
-   "area_exclusive": 84.87,
-   "area_supply": 111.78,
-   "floor": "저/15",
-   "building": "323",
-   "direction": "SS",
-   "confirmed": "2026-11-30",
-   "description": "올확장 남향 트인뷰 추천 전세",
-   "realtor": "그라시움하늘공인중개사사무소",
-   "price_text": "80000"
-  },
-  {
    "article_no": "2664473475",
    "trade": "B1",
    "deposit": 80000,
@@ -77,6 +77,21 @@
    "description": "부자되는 집",
    "realtor": "고덕독도공인중개사사무소",
    "price_text": "80000"
+  },
+  {
+   "article_no": "2665106705",
+   "trade": "B2",
+   "deposit": 45000,
+   "rent": 100,
+   "area_exclusive": 59.72,
+   "area_supply": 79.24,
+   "floor": "중/15",
+   "building": "320",
+   "direction": "SS",
+   "confirmed": "2026-12-01",
+   "description": "1번지. 무융자 I 확장수리 I 강일역도보역세권",
+   "realtor": "1번지힐스테이트공인중개사사무소",
+   "price_text": "45000/100"
   },
   {
    "article_no": "2664913202",
@@ -122,36 +137,6 @@
    "description": "귀한 판상형 반전세.확장됨.채광좋음 강일역.강명초중.27.2월중순협의",
    "realtor": "고덕삼성공인중개사사무소(02-442-2000)",
    "price_text": "40000/120"
-  },
-  {
-   "article_no": "2663492044",
-   "trade": "B2",
-   "deposit": 20000,
-   "rent": 210,
-   "area_exclusive": 84.87,
-   "area_supply": 111.78,
-   "floor": "중/15",
-   "building": "320",
-   "direction": "SS",
-   "confirmed": "2026-11-23",
-   "description": "34P융무.최저가.판상형.손님만.즉시입주협의가.관리굿",
-   "realtor": "파크공인중개사사무소",
-   "price_text": "20000/210"
-  },
-  {
-   "article_no": "2662167249",
-   "trade": "B2",
-   "deposit": 20000,
-   "rent": 210,
-   "area_exclusive": 84.87,
-   "area_supply": 111.78,
-   "floor": "중/15",
-   "building": "320",
-   "direction": "SS",
-   "confirmed": "2026-11-16",
-   "description": "즉시입주.판상형구조로 채광.뷰굿.손님만",
-   "realtor": "파크공인중개사사무소",
-   "price_text": "20000/210"
   },
   {
    "article_no": "2663916299",

@@ -1,5 +1,5 @@
 {
- "date": "2026-12-01",
+ "date": "2026-12-02",
  "complexNo": "115018",
  "name": "더샵지제역센트럴파크(1BL)",
  "articles": [
@@ -49,18 +49,33 @@
    "price_text": "27000"
   },
   {
-   "article_no": "2664082414",
+   "article_no": "2665283337",
    "trade": "B1",
    "deposit": 28000,
    "rent": 0,
    "area_exclusive": 59.62,
    "area_supply": 79.7,
-   "floor": "고/24",
-   "building": "123",
+   "floor": "고/27",
+   "building": "119",
    "direction": "ES",
-   "confirmed": "2026-11-25",
-   "description": "부엉이확인 에어컨3 뻥뷰 초품아 지제역차로5분 공동x",
-   "realtor": "지제부엉이공인중개사사무소",
+   "confirmed": "2026-12-01",
+   "description": "시스템에어컨4대 빠른협의입주 융자상환말소조건 언제든볼수있어요",
+   "realtor": "지제더샵단지내공인중개사사무소",
+   "price_text": "28000"
+  },
+  {
+   "article_no": "2665272015",
+   "trade": "B1",
+   "deposit": 28000,
+   "rent": 0,
+   "area_exclusive": 59.62,
+   "area_supply": 79.7,
+   "floor": "고/27",
+   "building": "119",
+   "direction": "ES",
+   "confirmed": "2026-12-01",
+   "description": "즉시입주 시스템4대  초품아   주차장 편리",
+   "realtor": "지제역더샵1단지공인중개사사무소",
    "price_text": "28000"
   },
   {
@@ -199,21 +214,6 @@
    "price_text": "31000"
   },
   {
-   "article_no": "2661714074",
-   "trade": "B1",
-   "deposit": 31000,
-   "rent": 0,
-   "area_exclusive": 74.99,
-   "area_supply": 98.71,
-   "floor": "1/27",
-   "building": "110",
-   "direction": "WS",
-   "confirmed": "2026-11-13",
-   "description": "GM.시에4대,필로팅1층으로 바닥 층고 높음.중문,27년 2월 협의 입주",
-   "realtor": "THESHARP굿모닝공인중개사사무소",
-   "price_text": "31000"
-  },
-  {
    "article_no": "2661764149",
    "trade": "B1",
    "deposit": 31000,
@@ -226,6 +226,21 @@
    "confirmed": "2026-11-13",
    "description": "시스템에어컨4 필로티1층 중문 27년2월협의입주",
    "realtor": "더샵미소공인중개사사무소",
+   "price_text": "31000"
+  },
+  {
+   "article_no": "2661714074",
+   "trade": "B1",
+   "deposit": 31000,
+   "rent": 0,
+   "area_exclusive": 74.99,
+   "area_supply": 98.71,
+   "floor": "1/27",
+   "building": "110",
+   "direction": "WS",
+   "confirmed": "2026-11-13",
+   "description": "GM.시에4대,필로팅1층으로 바닥 층고 높음.중문,27년 2월 협의 입주",
+   "realtor": "THESHARP굿모닝공인중개사사무소",
    "price_text": "31000"
   },
   {
@@ -259,49 +274,19 @@
    "price_text": "34000"
   },
   {
-   "article_no": "2664934661",
+   "article_no": "2665101843",
    "trade": "B2",
    "deposit": 2000,
-   "rent": 120,
-   "area_exclusive": 59.62,
-   "area_supply": 79.7,
-   "floor": "고/27",
-   "building": "119",
+   "rent": 130,
+   "area_exclusive": 74.97,
+   "area_supply": 99.14,
+   "floor": "중/27",
+   "building": "105",
    "direction": "ES",
-   "confirmed": "2026-11-30",
-   "description": "추천 시스템에어컨4대 줄눈 탄성 집깔끔 빠른 협의 언제든볼수있어요",
-   "realtor": "지제더샵단지내공인중개사사무소",
-   "price_text": "2000/120"
-  },
-  {
-   "article_no": "2664912196",
-   "trade": "B2",
-   "deposit": 2000,
-   "rent": 120,
-   "area_exclusive": 59.62,
-   "area_supply": 79.7,
-   "floor": "고/27",
-   "building": "119",
-   "direction": "ES",
-   "confirmed": "2026-11-30",
-   "description": "즉시입주  시스템4대  깨끗함",
-   "realtor": "지제역더샵1단지공인중개사사무소",
-   "price_text": "2000/120"
-  },
-  {
-   "article_no": "2663145632",
-   "trade": "B2",
-   "deposit": 2000,
-   "rent": 120,
-   "area_exclusive": 59.62,
-   "area_supply": 79.7,
-   "floor": "고/27",
-   "building": "119",
-   "direction": "ES",
-   "confirmed": "2026-11-20",
-   "description": "추천 시스템에어컨4대 줄눈 탄성 단지조망 빠른 협의입주",
-   "realtor": "지제더샵단지내공인중개사사무소",
-   "price_text": "2000/120"
+   "confirmed": "2026-12-01",
+   "description": "시스템에어컨3대중문27년2월말 협의가능",
+   "realtor": "지제역더샵영신부동산공인중개사사무소",
+   "price_text": "2000/130"
   },
   {
    "article_no": "2664129011",
