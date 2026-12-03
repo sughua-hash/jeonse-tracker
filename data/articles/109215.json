@@ -1,5 +1,5 @@
 {
- "date": "2026-12-02",
+ "date": "2026-12-03",
  "complexNo": "109215",
  "name": "미사강변센트럴자이",
  "articles": [
@@ -19,7 +19,7 @@
    "price_text": "100000"
   },
   {
-   "article_no": "2665273938",
+   "article_no": "2665381610",
    "trade": "B1",
    "deposit": 100000,
    "rent": 0,
@@ -28,7 +28,22 @@
    "floor": "저/29",
    "building": "108",
    "direction": "ES",
-   "confirmed": "2026-12-01",
+   "confirmed": "2026-12-02",
+   "description": "1월하순 입주협의 가능, 풀에어컨, 트인뷰, 컨디션 최상",
+   "realtor": "백프로부동산공인중개사사무소",
+   "price_text": "100000"
+  },
+  {
+   "article_no": "2665398201",
+   "trade": "B1",
+   "deposit": 100000,
+   "rent": 0,
+   "area_exclusive": 101.79,
+   "area_supply": 130.08,
+   "floor": "저/29",
+   "building": "108",
+   "direction": "ES",
+   "confirmed": "2026-12-02",
    "description": "더원강추. 1월하순 협의. 트인뷰. 인테리어. 에풀. 초중고 학세권",
    "realtor": "미사역더원공인중개사사무소",
    "price_text": "100000"
@@ -77,6 +92,21 @@
    "description": "시세보다 넘 저렴하게 놓은 반전세 아파트",
    "realtor": "더감일공인중개사사무소",
    "price_text": "65000/100"
+  },
+  {
+   "article_no": "2665528927",
+   "trade": "B2",
+   "deposit": 40000,
+   "rent": 200,
+   "area_exclusive": 91.44,
+   "area_supply": 117.87,
+   "floor": "저/29",
+   "building": "112",
+   "direction": "ES",
+   "confirmed": "2026-12-02",
+   "description": "방3 에어컨풀 알파룸 내부관리잘된 따뜻한집 2월말입주 손님만연락주세요",
+   "realtor": "미사행복한공인중개사사무소",
+   "price_text": "40000/200"
   }
  ]
 }
