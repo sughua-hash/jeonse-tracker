@@ -1,5 +1,5 @@
 {
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "complexNo": "116370",
  "name": "e편한세상시티인하대역",
  "articles": [
@@ -19,6 +19,21 @@
    "price_text": "4800/40"
   },
   {
+   "article_no": "2665749274",
+   "trade": "B2",
+   "deposit": 500,
+   "rent": 62,
+   "area_exclusive": 19.84,
+   "area_supply": 30.82,
+   "floor": "21/37",
+   "building": "102",
+   "direction": "ES",
+   "confirmed": "2026-12-03",
+   "description": "현 세입자가 집보여주는 시간 정해서 알려준다함기다려주세요",
+   "realtor": "바른부동산공인중개사사무소",
+   "price_text": "500/62"
+  },
+  {
    "article_no": "2663907855",
    "trade": "B2",
    "deposit": 500,
@@ -34,19 +49,19 @@
    "price_text": "500/70"
   },
   {
-   "article_no": "2663808391",
+   "article_no": "2665783054",
    "trade": "B2",
    "deposit": 500,
-   "rent": 70,
-   "area_exclusive": 19.84,
-   "area_supply": 30.82,
-   "floor": "저/37",
+   "rent": 75,
+   "area_exclusive": 27.11,
+   "area_supply": 41.23,
+   "floor": "고/37",
    "building": "102",
    "direction": "SS",
-   "confirmed": "2026-11-24",
-   "description": "기본옵션있음 인하대역3분 편의시설굿",
+   "confirmed": "2026-12-03",
+   "description": "대출없음 전입신고안됨 기본옵션있음 인하대역3분 편의시설굿",
    "realtor": "e편한씨티공인중개사사무소",
-   "price_text": "500/70"
+   "price_text": "500/75"
   }
  ]
 }
