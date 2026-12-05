@@ -1,27 +1,42 @@
 {
- "date": "2026-12-04",
+ "date": "2026-12-05",
  "complexNo": "110765",
  "name": "고덕숲아이파크",
  "articles": [
   {
-   "article_no": "2665165295",
+   "article_no": "2665971510",
    "trade": "B1",
-   "deposit": 95000,
+   "deposit": 90000,
+   "rent": 0,
+   "area_exclusive": 84.85,
+   "area_supply": 112.83,
+   "floor": "저/21",
+   "building": "107",
+   "direction": "WS",
+   "confirmed": "2026-12-04",
+   "description": "숲세권.명문학군.숲도서관 이용편리. 에1대.",
+   "realtor": "태양공인중개사사무소",
+   "price_text": "90000"
+  },
+  {
+   "article_no": "2666065319",
+   "trade": "B1",
+   "deposit": 93000,
    "rent": 0,
    "area_exclusive": 84.85,
    "area_supply": 112.83,
    "floor": "19/21",
    "building": "107",
    "direction": "WS",
-   "confirmed": "2026-12-01",
+   "confirmed": "2026-12-04",
    "description": " 숲전망, 에어컨4, 장기거주 환영,1말2초.",
    "realtor": "나라공인",
-   "price_text": "95000"
+   "price_text": "93000"
   },
   {
    "article_no": "2665487070",
    "trade": "B1",
-   "deposit": 95000,
+   "deposit": 93000,
    "rent": 0,
    "area_exclusive": 84.85,
    "area_supply": 112.83,
@@ -31,12 +46,12 @@
    "confirmed": "2026-12-02",
    "description": "숲과 롯데타워를 한 눈에, 에어컨4,장기거주 환영",
    "realtor": "나라공인중개사사무소",
-   "price_text": "95000"
+   "price_text": "93000"
   },
   {
    "article_no": "2665657017",
    "trade": "B1",
-   "deposit": 108000,
+   "deposit": 105000,
    "rent": 0,
    "area_exclusive": 108.24,
    "area_supply": 137.28,
@@ -46,7 +61,7 @@
    "confirmed": "2026-12-03",
    "description": "단독.풀옵션 융무 남향 명문중고교 구립서관 근거리입니다",
    "realtor": "대일공인중개사",
-   "price_text": "108000"
+   "price_text": "105000"
   },
   {
    "article_no": "2665185416",

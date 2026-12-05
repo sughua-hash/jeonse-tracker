@@ -1,10 +1,10 @@
 {
- "date": "2026-12-04",
+ "date": "2026-12-05",
  "complexNo": "107663",
  "name": "미사강변푸르지오",
  "articles": [
   {
-   "article_no": "2665842763",
+   "article_no": "2666091579",
    "trade": "B1",
    "deposit": 85000,
    "rent": 0,
@@ -13,13 +13,13 @@
    "floor": "고/29",
    "building": "112",
    "direction": "WS",
-   "confirmed": "2026-12-04",
+   "confirmed": "2026-12-05",
    "description": "미사 최강단지 로얄동 고층 시원한 호수조망 롯데 타워뷰  집깨끗함 관리특",
    "realtor": "푸르지오플러스(031-795-9933)공인중개사사무소",
    "price_text": "85000"
   },
   {
-   "article_no": "2665840357",
+   "article_no": "2666090082",
    "trade": "B1",
    "deposit": 85000,
    "rent": 0,
@@ -28,7 +28,7 @@
    "floor": "고/29",
    "building": "112",
    "direction": "WS",
-   "confirmed": "2026-12-04",
+   "confirmed": "2026-12-05",
    "description": "추천 시원한 조망 롯데타워 망월천 호수 뷰  집 깨끗 애완동물X",
    "realtor": "푸르지오플러스(031-795-9933)공인중개사사무소",
    "price_text": "85000"
@@ -49,6 +49,36 @@
    "price_text": "85000"
   },
   {
+   "article_no": "2666091285",
+   "trade": "B1",
+   "deposit": 87000,
+   "rent": 0,
+   "area_exclusive": 84.99,
+   "area_supply": 111.63,
+   "floor": "중/18",
+   "building": "108",
+   "direction": "WS",
+   "confirmed": "2026-12-05",
+   "description": "Lucky.최저가 전세, 중문, 에2대, 중간층으로 뷰좋아요. 학세권",
+   "realtor": "푸르지오럭키(031-795-0091)공인중개사사무소",
+   "price_text": "87000"
+  },
+  {
+   "article_no": "2665896468",
+   "trade": "B1",
+   "deposit": 87000,
+   "rent": 0,
+   "area_exclusive": 84.99,
+   "area_supply": 111.63,
+   "floor": "중/18",
+   "building": "108",
+   "direction": "WS",
+   "confirmed": "2026-12-04",
+   "description": "Lucky.최저가 전세, 중문, 에2대, 중간층으로 뷰좋아요. 학세권",
+   "realtor": "푸르지오럭키(031-795-0091)공인중개사사무소",
+   "price_text": "87000"
+  },
+  {
    "article_no": "2664764862",
    "trade": "B1",
    "deposit": 87000,
@@ -60,21 +90,6 @@
    "direction": "WS",
    "confirmed": "2026-11-30",
    "description": "Lucky.강력추천, 융자무,에2대, 중문, 화장실 리모델링, 우수학군 ",
-   "realtor": "푸르지오럭키(031-795-0091)공인중개사사무소",
-   "price_text": "87000"
-  },
-  {
-   "article_no": "2664156843",
-   "trade": "B1",
-   "deposit": 87000,
-   "rent": 0,
-   "area_exclusive": 84.99,
-   "area_supply": 111.63,
-   "floor": "중/18",
-   "building": "108",
-   "direction": "WS",
-   "confirmed": "2026-11-26",
-   "description": "Lucky.최저가 전세, 중문, 에2대, 중간층으로 뷰좋아요. 학세권",
    "realtor": "푸르지오럭키(031-795-0091)공인중개사사무소",
    "price_text": "87000"
   },
@@ -94,7 +109,7 @@
    "price_text": "90000"
   },
   {
-   "article_no": "2665845205",
+   "article_no": "2666094128",
    "trade": "B1",
    "deposit": 93000,
    "rent": 0,
@@ -103,13 +118,28 @@
    "floor": "저/22",
    "building": "104",
    "direction": "ES",
-   "confirmed": "2026-12-04",
+   "confirmed": "2026-12-05",
    "description": "4Bay 판상형   시스템에어컨3  중문 특관리  윤슬초중 하남고",
    "realtor": "푸르지오플러스(031-795-9933)공인중개사사무소",
    "price_text": "93000"
   },
   {
-   "article_no": "2665842791",
+   "article_no": "2666091580",
+   "trade": "B1",
+   "deposit": 93000,
+   "rent": 0,
+   "area_exclusive": 84.98,
+   "area_supply": 111.83,
+   "floor": "저/22",
+   "building": "104",
+   "direction": "ES",
+   "confirmed": "2026-12-05",
+   "description": "시스템에어컨3대 판상형   채광 좋은집 넓은 방구조 초중고 인접",
+   "realtor": "푸르지오플러스(031-795-9933)공인중개사사무소",
+   "price_text": "93000"
+  },
+  {
+   "article_no": "2665941365",
    "trade": "B1",
    "deposit": 93000,
    "rent": 0,
@@ -119,8 +149,8 @@
    "building": "104",
    "direction": "ES",
    "confirmed": "2026-12-04",
-   "description": "시스템에어컨3대 판상형   채광 좋은집 넓은 방구조 초중고 인접",
-   "realtor": "푸르지오플러스(031-795-9933)공인중개사사무소",
+   "description": "삶이푸르지오. 에어컨3, 중문, 판상형, 집상태 최상, 윤슬초중인접",
+   "realtor": "푸르지오(031-794-4950)공인중개사사무소",
    "price_text": "93000"
   },
   {
@@ -169,7 +199,7 @@
    "price_text": "93000"
   },
   {
-   "article_no": "2665187602",
+   "article_no": "2664728310",
    "trade": "B1",
    "deposit": 93000,
    "rent": 0,
@@ -178,9 +208,9 @@
    "floor": "저/22",
    "building": "104",
    "direction": "ES",
-   "confirmed": "2026-12-01",
-   "description": "삶이푸르지오. 에어컨3, 중문, 판상형, 집상태 최상, 윤슬초중인접",
-   "realtor": "푸르지오(031-794-4950)공인중개사사무소",
+   "confirmed": "2026-11-30",
+   "description": "Lucky. 귀한 판상형, 에3대, 중문, 장기거주 가능",
+   "realtor": "푸르지오럭키(031-795-0091)공인중개사사무소",
    "price_text": "93000"
   },
   {
@@ -196,21 +226,6 @@
    "confirmed": "2026-11-30",
    "description": "푸릇푸릇푸르지오 귀한전세 아늑한 정원뷰의 판상형 시에3,중문  집상태좋음",
    "realtor": "푸르지오비비(031-793-3000)공인중개사사무소",
-   "price_text": "93000"
-  },
-  {
-   "article_no": "2664728310",
-   "trade": "B1",
-   "deposit": 93000,
-   "rent": 0,
-   "area_exclusive": 84.98,
-   "area_supply": 111.83,
-   "floor": "저/22",
-   "building": "104",
-   "direction": "ES",
-   "confirmed": "2026-11-30",
-   "description": "Lucky. 귀한 판상형, 에3대, 중문, 장기거주 가능",
-   "realtor": "푸르지오럭키(031-795-0091)공인중개사사무소",
    "price_text": "93000"
   },
   {
@@ -244,6 +259,21 @@
    "price_text": "93000"
   },
   {
+   "article_no": "2665953470",
+   "trade": "B1",
+   "deposit": 93000,
+   "rent": 0,
+   "area_exclusive": 84.98,
+   "area_supply": 111.83,
+   "floor": "저/22",
+   "building": "104",
+   "direction": "ES",
+   "confirmed": "2026-12-04",
+   "description": " 추천  판상형 에어컨 전망트임   집깨끗함 ",
+   "realtor": "푸르지오플러스(031-795-9933)공인중개사사무소",
+   "price_text": "93000"
+  },
+  {
    "article_no": "2665777680",
    "trade": "B1",
    "deposit": 93000,
@@ -256,21 +286,6 @@
    "confirmed": "2026-12-03",
    "description": "선호하는 판상형구조,조용한 정원뷰,학교가까운동,집깨끗",
    "realtor": "푸르지오호수(031-794-8300)공인중개사사무소",
-   "price_text": "93000"
-  },
-  {
-   "article_no": "2665659423",
-   "trade": "B1",
-   "deposit": 93000,
-   "rent": 0,
-   "area_exclusive": 84.98,
-   "area_supply": 111.83,
-   "floor": "저/22",
-   "building": "104",
-   "direction": "ES",
-   "confirmed": "2026-12-03",
-   "description": " 추천  판상형 에어컨 전망트임   집깨끗함 ",
-   "realtor": "푸르지오플러스(031-795-9933)공인중개사사무소",
    "price_text": "93000"
   },
   {
@@ -289,6 +304,21 @@
    "price_text": "93000"
   },
   {
+   "article_no": "2666094768",
+   "trade": "B1",
+   "deposit": 95000,
+   "rent": 0,
+   "area_exclusive": 84.98,
+   "area_supply": 111.83,
+   "floor": "고/18",
+   "building": "108",
+   "direction": "ES",
+   "confirmed": "2026-12-05",
+   "description": "Lucky, 에어컨풀, 로얄동 로얄층 판상형, 단기 월세도 가능",
+   "realtor": "푸르지오럭키(031-795-0091)공인중개사사무소",
+   "price_text": "95000"
+  },
+  {
    "article_no": "2665846202",
    "trade": "B1",
    "deposit": 95000,
@@ -299,21 +329,6 @@
    "building": "108",
    "direction": "ES",
    "confirmed": "2026-12-04",
-   "description": "Lucky, 에어컨풀, 로얄동 로얄층 판상형, 단기 월세도 가능",
-   "realtor": "푸르지오럭키(031-795-0091)공인중개사사무소",
-   "price_text": "95000"
-  },
-  {
-   "article_no": "2665554635",
-   "trade": "B1",
-   "deposit": 95000,
-   "rent": 0,
-   "area_exclusive": 84.98,
-   "area_supply": 111.83,
-   "floor": "고/18",
-   "building": "108",
-   "direction": "ES",
-   "confirmed": "2026-12-03",
    "description": "Lucky, 에어컨풀, 로얄동 로얄층 판상형, 단기 월세도 가능",
    "realtor": "푸르지오럭키(031-795-0091)공인중개사사무소",
    "price_text": "95000"
@@ -332,6 +347,21 @@
    "description": "Lucky. 판상형, 망월천뷰, 중문, 풀에어컨, 장기거주가능",
    "realtor": "푸르지오럭키(031-795-0091)공인중개사사무소",
    "price_text": "95000"
+  },
+  {
+   "article_no": "2665901399",
+   "trade": "B2",
+   "deposit": 75000,
+   "rent": 60,
+   "area_exclusive": 84.99,
+   "area_supply": 111.63,
+   "floor": "중/23",
+   "building": "114",
+   "direction": "ES",
+   "confirmed": "2026-12-04",
+   "description": "융무 망월천뷰 귀한반전세 윤슬초중 하남고 ",
+   "realtor": "올바른부동산공인중개사사무소",
+   "price_text": "75000/60"
   },
   {
    "article_no": "2665058515",
@@ -364,6 +394,21 @@
    "price_text": "80000/60"
   },
   {
+   "article_no": "2666090038",
+   "trade": "B2",
+   "deposit": 65000,
+   "rent": 100,
+   "area_exclusive": 84.99,
+   "area_supply": 111.63,
+   "floor": "저/29",
+   "building": "112",
+   "direction": "WS",
+   "confirmed": "2026-12-05",
+   "description": "푸릇푸릇 푸르지오  초록이 예쁜 정원뷰  망월천일부조망  밝고환한집",
+   "realtor": "푸르지오비비(031-793-3000)공인중개사사무소",
+   "price_text": "65000/100"
+  },
+  {
    "article_no": "2665840312",
    "trade": "B2",
    "deposit": 65000,
@@ -379,18 +424,18 @@
    "price_text": "65000/100"
   },
   {
-   "article_no": "2665549013",
+   "article_no": "2666093088",
    "trade": "B2",
    "deposit": 65000,
    "rent": 100,
    "area_exclusive": 84.99,
    "area_supply": 111.63,
-   "floor": "저/29",
+   "floor": "고/29",
    "building": "112",
    "direction": "WS",
-   "confirmed": "2026-12-03",
-   "description": "푸릇푸릇 푸르지오  초록이 예쁜 정원뷰  망월천일부조망  밝고환한집",
-   "realtor": "푸르지오비비(031-793-3000)공인중개사사무소",
+   "confirmed": "2026-12-05",
+   "description": "추천 시원한 조망 롯데타워 망월천 호수 뷰  집 깨끗 애완동물X",
+   "realtor": "푸르지오플러스(031-795-9933)공인중개사사무소",
    "price_text": "65000/100"
   },
   {
@@ -404,21 +449,6 @@
    "building": "112",
    "direction": "WS",
    "confirmed": "2026-12-04",
-   "description": "추천 시원한 조망 롯데타워 망월천 호수 뷰  집 깨끗 애완동물X",
-   "realtor": "푸르지오플러스(031-795-9933)공인중개사사무소",
-   "price_text": "65000/100"
-  },
-  {
-   "article_no": "2665552475",
-   "trade": "B2",
-   "deposit": 65000,
-   "rent": 100,
-   "area_exclusive": 84.99,
-   "area_supply": 111.63,
-   "floor": "고/29",
-   "building": "112",
-   "direction": "WS",
-   "confirmed": "2026-12-03",
    "description": "추천 시원한 조망 롯데타워 망월천 호수 뷰  집 깨끗 애완동물X",
    "realtor": "푸르지오플러스(031-795-9933)공인중개사사무소",
    "price_text": "65000/100"
@@ -439,19 +469,19 @@
    "price_text": "65000/100"
   },
   {
-   "article_no": "2659679204",
+   "article_no": "2665972126",
    "trade": "B2",
-   "deposit": 70000,
-   "rent": 100,
+   "deposit": 65000,
+   "rent": 110,
    "area_exclusive": 84.99,
    "area_supply": 111.63,
-   "floor": "중/23",
-   "building": "114",
-   "direction": "ES",
-   "confirmed": "2026-11-04",
-   "description": "융무 망월천뷰 귀한반전세 윤슬초중 하남고 ",
-   "realtor": "올바른부동산공인중개사사무소",
-   "price_text": "70000/100"
+   "floor": "저/29",
+   "building": "112",
+   "direction": "SS",
+   "confirmed": "2026-12-04",
+   "description": "민영아파트  거실뷰가 환상 임대인이 도배해요",
+   "realtor": "예스031-793-8002공인중개사사무소",
+   "price_text": "65000/110"
   },
   {
    "article_no": "2664989305",
@@ -467,51 +497,6 @@
    "description": "88.푸르지오 망월천 조망으로 밝고 환한집",
    "realtor": "미사역팔팔공인중개사사무소",
    "price_text": "65000/110"
-  },
-  {
-   "article_no": "2664937452",
-   "trade": "B2",
-   "deposit": 65000,
-   "rent": 110,
-   "area_exclusive": 84.99,
-   "area_supply": 111.63,
-   "floor": "저/29",
-   "building": "112",
-   "direction": "SS",
-   "confirmed": "2026-11-30",
-   "description": "민영아파트  거실뷰가 환상 임대인이 도배해요",
-   "realtor": "예스031-793-8002공인중개사사무소",
-   "price_text": "65000/110"
-  },
-  {
-   "article_no": "2665845911",
-   "trade": "B2",
-   "deposit": 40000,
-   "rent": 170,
-   "area_exclusive": 84.98,
-   "area_supply": 111.83,
-   "floor": "중/23",
-   "building": "102",
-   "direction": "SS",
-   "confirmed": "2026-12-04",
-   "description": "공동 가능  인기좋은  정남향  깔끔한  인기동 입니다.",
-   "realtor": "OK부동산공인중개사사무소",
-   "price_text": "40000/170"
-  },
-  {
-   "article_no": "2665329637",
-   "trade": "B2",
-   "deposit": 40000,
-   "rent": 170,
-   "area_exclusive": 84.98,
-   "area_supply": 111.83,
-   "floor": "중/23",
-   "building": "102",
-   "direction": "SS",
-   "confirmed": "2026-12-02",
-   "description": "공동 가능  인기좋은  정남향  깔끔한  인기동 입니다.",
-   "realtor": "OK부동산공인중개사사무소",
-   "price_text": "40000/170"
   },
   {
    "article_no": "2665395996",
