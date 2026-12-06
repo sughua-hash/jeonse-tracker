@@ -1,8 +1,23 @@
 {
- "date": "2026-12-05",
+ "date": "2026-12-06",
  "complexNo": "107663",
  "name": "미사강변푸르지오",
  "articles": [
+  {
+   "article_no": "2666250139",
+   "trade": "B1",
+   "deposit": 85000,
+   "rent": 0,
+   "area_exclusive": 84.99,
+   "area_supply": 111.63,
+   "floor": "고/29",
+   "building": "112",
+   "direction": "WS",
+   "confirmed": "2026-12-06",
+   "description": "추천 시원한 조망 롯데타워 망월천 호수 뷰  집 깨끗 애완동물X",
+   "realtor": "푸르지오플러스(031-795-9933)공인중개사사무소",
+   "price_text": "85000"
+  },
   {
    "article_no": "2666091579",
    "trade": "B1",
@@ -15,21 +30,6 @@
    "direction": "WS",
    "confirmed": "2026-12-05",
    "description": "미사 최강단지 로얄동 고층 시원한 호수조망 롯데 타워뷰  집깨끗함 관리특",
-   "realtor": "푸르지오플러스(031-795-9933)공인중개사사무소",
-   "price_text": "85000"
-  },
-  {
-   "article_no": "2666090082",
-   "trade": "B1",
-   "deposit": 85000,
-   "rent": 0,
-   "area_exclusive": 84.99,
-   "area_supply": 111.63,
-   "floor": "고/29",
-   "building": "112",
-   "direction": "WS",
-   "confirmed": "2026-12-05",
-   "description": "추천 시원한 조망 롯데타워 망월천 호수 뷰  집 깨끗 애완동물X",
    "realtor": "푸르지오플러스(031-795-9933)공인중개사사무소",
    "price_text": "85000"
   },
@@ -59,21 +59,6 @@
    "building": "108",
    "direction": "WS",
    "confirmed": "2026-12-05",
-   "description": "Lucky.최저가 전세, 중문, 에2대, 중간층으로 뷰좋아요. 학세권",
-   "realtor": "푸르지오럭키(031-795-0091)공인중개사사무소",
-   "price_text": "87000"
-  },
-  {
-   "article_no": "2665896468",
-   "trade": "B1",
-   "deposit": 87000,
-   "rent": 0,
-   "area_exclusive": 84.99,
-   "area_supply": 111.63,
-   "floor": "중/18",
-   "building": "108",
-   "direction": "WS",
-   "confirmed": "2026-12-04",
    "description": "Lucky.최저가 전세, 중문, 에2대, 중간층으로 뷰좋아요. 학세권",
    "realtor": "푸르지오럭키(031-795-0091)공인중개사사무소",
    "price_text": "87000"
@@ -109,7 +94,7 @@
    "price_text": "90000"
   },
   {
-   "article_no": "2666094128",
+   "article_no": "2666252680",
    "trade": "B1",
    "deposit": 93000,
    "rent": 0,
@@ -118,7 +103,7 @@
    "floor": "저/22",
    "building": "104",
    "direction": "ES",
-   "confirmed": "2026-12-05",
+   "confirmed": "2026-12-06",
    "description": "4Bay 판상형   시스템에어컨3  중문 특관리  윤슬초중 하남고",
    "realtor": "푸르지오플러스(031-795-9933)공인중개사사무소",
    "price_text": "93000"
@@ -139,7 +124,7 @@
    "price_text": "93000"
   },
   {
-   "article_no": "2665941365",
+   "article_no": "2666215655",
    "trade": "B1",
    "deposit": 93000,
    "rent": 0,
@@ -148,7 +133,7 @@
    "floor": "저/22",
    "building": "104",
    "direction": "ES",
-   "confirmed": "2026-12-04",
+   "confirmed": "2026-12-05",
    "description": "삶이푸르지오. 에어컨3, 중문, 판상형, 집상태 최상, 윤슬초중인접",
    "realtor": "푸르지오(031-794-4950)공인중개사사무소",
    "price_text": "93000"
@@ -199,21 +184,6 @@
    "price_text": "93000"
   },
   {
-   "article_no": "2664728310",
-   "trade": "B1",
-   "deposit": 93000,
-   "rent": 0,
-   "area_exclusive": 84.98,
-   "area_supply": 111.83,
-   "floor": "저/22",
-   "building": "104",
-   "direction": "ES",
-   "confirmed": "2026-11-30",
-   "description": "Lucky. 귀한 판상형, 에3대, 중문, 장기거주 가능",
-   "realtor": "푸르지오럭키(031-795-0091)공인중개사사무소",
-   "price_text": "93000"
-  },
-  {
    "article_no": "2664722510",
    "trade": "B1",
    "deposit": 93000,
@@ -226,6 +196,21 @@
    "confirmed": "2026-11-30",
    "description": "푸릇푸릇푸르지오 귀한전세 아늑한 정원뷰의 판상형 시에3,중문  집상태좋음",
    "realtor": "푸르지오비비(031-793-3000)공인중개사사무소",
+   "price_text": "93000"
+  },
+  {
+   "article_no": "2664728310",
+   "trade": "B1",
+   "deposit": 93000,
+   "rent": 0,
+   "area_exclusive": 84.98,
+   "area_supply": 111.83,
+   "floor": "저/22",
+   "building": "104",
+   "direction": "ES",
+   "confirmed": "2026-11-30",
+   "description": "Lucky. 귀한 판상형, 에3대, 중문, 장기거주 가능",
+   "realtor": "푸르지오럭키(031-795-0091)공인중개사사무소",
    "price_text": "93000"
   },
   {
@@ -394,6 +379,36 @@
    "price_text": "80000/60"
   },
   {
+   "article_no": "2666251965",
+   "trade": "B2",
+   "deposit": 65000,
+   "rent": 100,
+   "area_exclusive": 84.99,
+   "area_supply": 111.63,
+   "floor": "고/29",
+   "building": "112",
+   "direction": "WS",
+   "confirmed": "2026-12-06",
+   "description": "추천 시원한 조망 롯데타워 망월천 호수 뷰  집 깨끗 애완동물X",
+   "realtor": "푸르지오플러스(031-795-9933)공인중개사사무소",
+   "price_text": "65000/100"
+  },
+  {
+   "article_no": "2666093088",
+   "trade": "B2",
+   "deposit": 65000,
+   "rent": 100,
+   "area_exclusive": 84.99,
+   "area_supply": 111.63,
+   "floor": "고/29",
+   "building": "112",
+   "direction": "WS",
+   "confirmed": "2026-12-05",
+   "description": "추천 시원한 조망 롯데타워 망월천 호수 뷰  집 깨끗 애완동물X",
+   "realtor": "푸르지오플러스(031-795-9933)공인중개사사무소",
+   "price_text": "65000/100"
+  },
+  {
    "article_no": "2666090038",
    "trade": "B2",
    "deposit": 65000,
@@ -421,36 +436,6 @@
    "confirmed": "2026-12-04",
    "description": "푸릇푸릇 푸르지오  초록이 예쁜 정원뷰  망월천일부조망  밝고환한집",
    "realtor": "푸르지오비비(031-793-3000)공인중개사사무소",
-   "price_text": "65000/100"
-  },
-  {
-   "article_no": "2666093088",
-   "trade": "B2",
-   "deposit": 65000,
-   "rent": 100,
-   "area_exclusive": 84.99,
-   "area_supply": 111.63,
-   "floor": "고/29",
-   "building": "112",
-   "direction": "WS",
-   "confirmed": "2026-12-05",
-   "description": "추천 시원한 조망 롯데타워 망월천 호수 뷰  집 깨끗 애완동물X",
-   "realtor": "푸르지오플러스(031-795-9933)공인중개사사무소",
-   "price_text": "65000/100"
-  },
-  {
-   "article_no": "2665843995",
-   "trade": "B2",
-   "deposit": 65000,
-   "rent": 100,
-   "area_exclusive": 84.99,
-   "area_supply": 111.63,
-   "floor": "고/29",
-   "building": "112",
-   "direction": "WS",
-   "confirmed": "2026-12-04",
-   "description": "추천 시원한 조망 롯데타워 망월천 호수 뷰  집 깨끗 애완동물X",
-   "realtor": "푸르지오플러스(031-795-9933)공인중개사사무소",
    "price_text": "65000/100"
   },
   {
@@ -499,7 +484,7 @@
    "price_text": "65000/110"
   },
   {
-   "article_no": "2665395996",
+   "article_no": "2666149236",
    "trade": "B2",
    "deposit": 45000,
    "rent": 170,
@@ -508,8 +493,8 @@
    "floor": "6/20",
    "building": "103",
    "direction": "SS",
-   "confirmed": "2026-12-02",
-   "description": "확 트인뷰, 시에어컨4대 ,입주협의 ,윤슬초중",
+   "confirmed": "2026-12-05",
+   "description": "트인뷰 시에어컨4 보증금 조정가능 입주협의 윤슬초중",
    "realtor": "미사자이(031-795-3600)미래공인중개사사무소",
    "price_text": "45000/170"
   }

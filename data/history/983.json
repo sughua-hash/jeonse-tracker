@@ -28640,5 +28640,383 @@
     }
    }
   }
+ },
+ {
+  "jeonse": {
+   "price": 110000,
+   "article": {
+    "article_no": "2665724527",
+    "deposit": 110000,
+    "rent": 0,
+    "area": 84.93,
+    "floor": "중/15",
+    "building": "111",
+    "direction": "SS",
+    "confirmed": "2026-12-03",
+    "price_text": "110000",
+    "url": "https://m.land.naver.com/article/info/2665724527"
+   }
+  },
+  "wolse_rent": {
+   "rent": 240,
+   "deposit": 50000,
+   "article": {
+    "article_no": "2666128596",
+    "deposit": 50000,
+    "rent": 240,
+    "area": 84.93,
+    "floor": "고/15",
+    "building": "102",
+    "direction": "SS",
+    "confirmed": "2026-12-05",
+    "price_text": "50000/240",
+    "url": "https://m.land.naver.com/article/info/2666128596"
+   }
+  },
+  "wolse_conv": {
+   "conv": 102500,
+   "rent": 370,
+   "deposit": 10000,
+   "rate_pct": 4.8,
+   "article": {
+    "article_no": "2663667895",
+    "deposit": 10000,
+    "rent": 370,
+    "area": 84.93,
+    "floor": "중/13",
+    "building": "110",
+    "direction": "EE",
+    "confirmed": "2026-11-23",
+    "price_text": "10000/370",
+    "url": "https://m.land.naver.com/article/info/2663667895"
+   }
+  },
+  "counts": {
+   "all": 49,
+   "in_area": 49,
+   "jeonse": 14,
+   "wolse": 35,
+   "wolse_ok": 20
+  },
+  "areas": {
+   "84.9": 49
+  },
+  "date": "2026-12-06",
+  "source": "fin",
+  "deltas": {
+   "jeonse": {
+    "d1": {
+     "date": "2026-12-05",
+     "prev": 110000,
+     "delta": 0
+    },
+    "d7": {
+     "date": "2026-11-29",
+     "prev": 110000,
+     "delta": 0
+    },
+    "d30": {
+     "date": "2026-11-06",
+     "prev": 110000,
+     "delta": 0
+    }
+   },
+   "wolse_rent": {
+    "d1": {
+     "date": "2026-12-05",
+     "prev": 280,
+     "delta": -40
+    },
+    "d7": {
+     "date": "2026-11-29",
+     "prev": 280,
+     "delta": -40
+    },
+    "d30": {
+     "date": "2026-11-06",
+     "prev": 280,
+     "delta": -40
+    }
+   },
+   "wolse_conv": {
+    "d1": {
+     "date": "2026-12-05",
+     "prev": 102500,
+     "delta": 0
+    },
+    "d7": {
+     "date": "2026-11-29",
+     "prev": 102500,
+     "delta": 0
+    },
+    "d30": {
+     "date": "2026-11-06",
+     "prev": 107500,
+     "delta": -5000
+    }
+   }
+  },
+  "bands": {
+   "100": {
+    "jeonse": null,
+    "wolse_rent": null,
+    "wolse_conv": null,
+    "counts": {
+     "all": 49,
+     "in_area": 0,
+     "jeonse": 0,
+     "wolse": 0,
+     "wolse_ok": 0
+    },
+    "deltas": {
+     "jeonse": {
+      "d1": {
+       "date": "2026-12-05",
+       "prev": null,
+       "delta": null
+      },
+      "d7": {
+       "date": "2026-11-29",
+       "prev": null,
+       "delta": null
+      },
+      "d30": {
+       "date": "2026-11-06",
+       "prev": null,
+       "delta": null
+      }
+     },
+     "wolse_rent": {
+      "d1": {
+       "date": "2026-12-05",
+       "prev": null,
+       "delta": null
+      },
+      "d7": {
+       "date": "2026-11-29",
+       "prev": null,
+       "delta": null
+      },
+      "d30": {
+       "date": "2026-11-06",
+       "prev": null,
+       "delta": null
+      }
+     },
+     "wolse_conv": {
+      "d1": {
+       "date": "2026-12-05",
+       "prev": null,
+       "delta": null
+      },
+      "d7": {
+       "date": "2026-11-29",
+       "prev": null,
+       "delta": null
+      },
+      "d30": {
+       "date": "2026-11-06",
+       "prev": null,
+       "delta": null
+      }
+     }
+    }
+   },
+   "115": {
+    "jeonse": null,
+    "wolse_rent": null,
+    "wolse_conv": null,
+    "counts": {
+     "all": 49,
+     "in_area": 0,
+     "jeonse": 0,
+     "wolse": 0,
+     "wolse_ok": 0
+    },
+    "deltas": {
+     "jeonse": {
+      "d1": {
+       "date": "2026-12-05",
+       "prev": null,
+       "delta": null
+      },
+      "d7": {
+       "date": "2026-11-29",
+       "prev": null,
+       "delta": null
+      },
+      "d30": {
+       "date": "2026-11-06",
+       "prev": null,
+       "delta": null
+      }
+     },
+     "wolse_rent": {
+      "d1": {
+       "date": "2026-12-05",
+       "prev": null,
+       "delta": null
+      },
+      "d7": {
+       "date": "2026-11-29",
+       "prev": null,
+       "delta": null
+      },
+      "d30": {
+       "date": "2026-11-06",
+       "prev": null,
+       "delta": null
+      }
+     },
+     "wolse_conv": {
+      "d1": {
+       "date": "2026-12-05",
+       "prev": null,
+       "delta": null
+      },
+      "d7": {
+       "date": "2026-11-29",
+       "prev": null,
+       "delta": null
+      },
+      "d30": {
+       "date": "2026-11-06",
+       "prev": null,
+       "delta": null
+      }
+     }
+    }
+   },
+   "130": {
+    "jeonse": null,
+    "wolse_rent": null,
+    "wolse_conv": null,
+    "counts": {
+     "all": 49,
+     "in_area": 0,
+     "jeonse": 0,
+     "wolse": 0,
+     "wolse_ok": 0
+    },
+    "deltas": {
+     "jeonse": {
+      "d1": {
+       "date": "2026-12-05",
+       "prev": null,
+       "delta": null
+      },
+      "d7": {
+       "date": "2026-11-29",
+       "prev": null,
+       "delta": null
+      },
+      "d30": {
+       "date": "2026-11-06",
+       "prev": null,
+       "delta": null
+      }
+     },
+     "wolse_rent": {
+      "d1": {
+       "date": "2026-12-05",
+       "prev": null,
+       "delta": null
+      },
+      "d7": {
+       "date": "2026-11-29",
+       "prev": null,
+       "delta": null
+      },
+      "d30": {
+       "date": "2026-11-06",
+       "prev": null,
+       "delta": null
+      }
+     },
+     "wolse_conv": {
+      "d1": {
+       "date": "2026-12-05",
+       "prev": null,
+       "delta": null
+      },
+      "d7": {
+       "date": "2026-11-29",
+       "prev": null,
+       "delta": null
+      },
+      "d30": {
+       "date": "2026-11-06",
+       "prev": null,
+       "delta": null
+      }
+     }
+    }
+   },
+   "150": {
+    "jeonse": null,
+    "wolse_rent": null,
+    "wolse_conv": null,
+    "counts": {
+     "all": 49,
+     "in_area": 0,
+     "jeonse": 0,
+     "wolse": 0,
+     "wolse_ok": 0
+    },
+    "deltas": {
+     "jeonse": {
+      "d1": {
+       "date": "2026-12-05",
+       "prev": null,
+       "delta": null
+      },
+      "d7": {
+       "date": "2026-11-29",
+       "prev": null,
+       "delta": null
+      },
+      "d30": {
+       "date": "2026-11-06",
+       "prev": null,
+       "delta": null
+      }
+     },
+     "wolse_rent": {
+      "d1": {
+       "date": "2026-12-05",
+       "prev": null,
+       "delta": null
+      },
+      "d7": {
+       "date": "2026-11-29",
+       "prev": null,
+       "delta": null
+      },
+      "d30": {
+       "date": "2026-11-06",
+       "prev": null,
+       "delta": null
+      }
+     },
+     "wolse_conv": {
+      "d1": {
+       "date": "2026-12-05",
+       "prev": null,
+       "delta": null
+      },
+      "d7": {
+       "date": "2026-11-29",
+       "prev": null,
+       "delta": null
+      },
+      "d30": {
+       "date": "2026-11-06",
+       "prev": null,
+       "delta": null
+      }
+     }
+    }
+   }
+  }
  }
 ]

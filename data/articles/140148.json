@@ -1,8 +1,23 @@
 {
- "date": "2026-12-05",
+ "date": "2026-12-06",
  "complexNo": "140148",
  "name": "고덕풍경채어바니티",
  "articles": [
+  {
+   "article_no": "2666246740",
+   "trade": "B1",
+   "deposit": 85000,
+   "rent": 0,
+   "area_exclusive": 84.15,
+   "area_supply": 116.38,
+   "floor": "저/25",
+   "building": "103",
+   "direction": "SS",
+   "confirmed": "2026-12-05",
+   "description": "방4 화2 구조, 풀에어컨, 남향 채광, 단지내 커뮤니티",
+   "realtor": "OK그라시움(426-4933)공인중개사사무소",
+   "price_text": "85000"
+  },
   {
    "article_no": "2666021596",
    "trade": "B1",
@@ -31,21 +46,6 @@
    "confirmed": "2026-12-04",
    "description": "입주협의가 선호하는타입 풀시스템에어컨  관리잘된세대",
    "realtor": "고덕선경(428-3939)공인중개사사무소",
-   "price_text": "85000"
-  },
-  {
-   "article_no": "2666040571",
-   "trade": "B1",
-   "deposit": 85000,
-   "rent": 0,
-   "area_exclusive": 84.15,
-   "area_supply": 116.38,
-   "floor": "저/25",
-   "building": "103",
-   "direction": "SS",
-   "confirmed": "2026-12-04",
-   "description": "방4 화2 구조, 풀에어컨, 남향 채광, 단지내 커뮤니티",
-   "realtor": "OK그라시움(426-4933)공인중개사사무소",
    "price_text": "85000"
   },
   {
@@ -139,18 +139,18 @@
    "price_text": "85000"
   },
   {
-   "article_no": "2665726344",
+   "article_no": "2666139725",
    "trade": "B1",
    "deposit": 90000,
    "rent": 0,
-   "area_exclusive": 84.23,
-   "area_supply": 117.54,
+   "area_exclusive": 84.67,
+   "area_supply": 118.24,
    "floor": "저/25",
    "building": "102",
    "direction": "SS",
-   "confirmed": "2026-12-03",
-   "description": "방3화2 ,에5,복층,테라스,남향,뷰좋음,오래거주가능한집,12월중순이후",
-   "realtor": "풍경채어바니티(단지내)부동산중개",
+   "confirmed": "2026-12-05",
+   "description": "넉넉한 수납공간. 다락방.풀에어컨. 실링팬.주인거주 관리 잘된집",
+   "realtor": "고덕햇살426-3336공인중개사사무소",
    "price_text": "90000"
   },
   {
@@ -181,21 +181,6 @@
    "confirmed": "2026-11-28",
    "description": "34p 큰문 다락형 넓은펜트리 수납공간 풀옵션",
    "realtor": "큰문공인중개사사무소",
-   "price_text": "90000"
-  },
-  {
-   "article_no": "2664404586",
-   "trade": "B1",
-   "deposit": 90000,
-   "rent": 0,
-   "area_exclusive": 84.67,
-   "area_supply": 118.24,
-   "floor": "저/25",
-   "building": "102",
-   "direction": "SS",
-   "confirmed": "2026-11-27",
-   "description": "넉넉한 수납공간. 다락방.풀에어컨. 실링팬.주인거주 관리 잘된집",
-   "realtor": "고덕햇살426-3336공인중개사사무소",
    "price_text": "90000"
   },
   {
@@ -274,6 +259,21 @@
    "price_text": "90000"
   },
   {
+   "article_no": "2665726344",
+   "trade": "B1",
+   "deposit": 95000,
+   "rent": 0,
+   "area_exclusive": 84.23,
+   "area_supply": 117.54,
+   "floor": "저/25",
+   "building": "102",
+   "direction": "SS",
+   "confirmed": "2026-12-03",
+   "description": "방3화2 ,에5,복층,테라스,남향,뷰좋음,오래거주가능한집,12월중순이후",
+   "realtor": "풍경채어바니티(단지내)부동산중개",
+   "price_text": "95000"
+  },
+  {
    "article_no": "2663129188",
    "trade": "B1",
    "deposit": 100000,
@@ -334,6 +334,21 @@
    "price_text": "120000"
   },
   {
+   "article_no": "2666140152",
+   "trade": "B2",
+   "deposit": 70000,
+   "rent": 100,
+   "area_exclusive": 84.67,
+   "area_supply": 118.24,
+   "floor": "저/25",
+   "building": "102",
+   "direction": "SS",
+   "confirmed": "2026-12-05",
+   "description": "넓은 다락방. 팬트리등 수납공간 좋은집. 풀에어컨.아이들 키우기 좋은집",
+   "realtor": "고덕햇살426-3336공인중개사사무소",
+   "price_text": "70000/100"
+  },
+  {
    "article_no": "2664160973",
    "trade": "B2",
    "deposit": 70000,
@@ -346,21 +361,6 @@
    "confirmed": "2026-11-26",
    "description": "34p 큰문 다락형 넓은펜트리 수납공간 풀옵션",
    "realtor": "큰문공인중개사사무소",
-   "price_text": "70000/100"
-  },
-  {
-   "article_no": "2664023451",
-   "trade": "B2",
-   "deposit": 70000,
-   "rent": 100,
-   "area_exclusive": 84.67,
-   "area_supply": 118.24,
-   "floor": "저/25",
-   "building": "102",
-   "direction": "SS",
-   "confirmed": "2026-11-25",
-   "description": "넓은 다락방. 팬트리등 수납공간 좋은집. 풀에어컨.아이들 키우기 좋은집",
-   "realtor": "고덕햇살426-3336공인중개사사무소",
    "price_text": "70000/100"
   },
   {
@@ -484,6 +484,21 @@
    "price_text": "80000/160"
   },
   {
+   "article_no": "2666133558",
+   "trade": "B2",
+   "deposit": 80000,
+   "rent": 160,
+   "area_exclusive": 101.04,
+   "area_supply": 138.88,
+   "floor": "중/25",
+   "building": "103",
+   "direction": "WS",
+   "confirmed": "2026-12-05",
+   "description": "방4화2 ,인덕션,펜트리,3면이 뚫인뷰한강,숲에6,지하철개통시 역세권",
+   "realtor": "풍경채어바니티(단지내)부동산중개",
+   "price_text": "80000/160"
+  },
+  {
    "article_no": "2665900050",
    "trade": "B2",
    "deposit": 80000,
@@ -529,21 +544,6 @@
    "price_text": "80000/160"
   },
   {
-   "article_no": "2665207802",
-   "trade": "B2",
-   "deposit": 80000,
-   "rent": 160,
-   "area_exclusive": 101.04,
-   "area_supply": 138.88,
-   "floor": "중/25",
-   "building": "103",
-   "direction": "SS",
-   "confirmed": "2026-12-01",
-   "description": "탁트인 숲조망, 시스템에어컨 6대, 풀옵션 인테리어",
-   "realtor": "OK그라시움(426-4933)공인중개사사무소",
-   "price_text": "80000/160"
-  },
-  {
    "article_no": "2665184616",
    "trade": "B2",
    "deposit": 80000,
@@ -556,6 +556,21 @@
    "confirmed": "2026-12-01",
    "description": "STAR추천 40풀인테리어 시에6 중문 인덕션 오븐 붙박이장 2.27이후",
    "realtor": "고덕스타(426-8944)공인중개사사무소",
+   "price_text": "80000/160"
+  },
+  {
+   "article_no": "2665207802",
+   "trade": "B2",
+   "deposit": 80000,
+   "rent": 160,
+   "area_exclusive": 101.04,
+   "area_supply": 138.88,
+   "floor": "중/25",
+   "building": "103",
+   "direction": "SS",
+   "confirmed": "2026-12-01",
+   "description": "탁트인 숲조망, 시스템에어컨 6대, 풀옵션 인테리어",
+   "realtor": "OK그라시움(426-4933)공인중개사사무소",
    "price_text": "80000/160"
   },
   {
@@ -676,66 +691,6 @@
    "confirmed": "2026-11-09",
    "description": "숲뷰 에6 중문 식세기 등 옵션 좋음 2월말이후",
    "realtor": "고덕첫번째공인중개사사무소",
-   "price_text": "80000/160"
-  },
-  {
-   "article_no": "2659866636",
-   "trade": "B2",
-   "deposit": 80000,
-   "rent": 160,
-   "area_exclusive": 101.04,
-   "area_supply": 138.88,
-   "floor": "중/25",
-   "building": "103",
-   "direction": "WW",
-   "confirmed": "2026-11-05",
-   "description": "최고의 숲뷰, 방4화2, 에어컨풀, 붙박이, 식세기외 완전풀옵션",
-   "realtor": "풍경채선우부동산공인중개사사무소",
-   "price_text": "80000/160"
-  },
-  {
-   "article_no": "2659858162",
-   "trade": "B2",
-   "deposit": 80000,
-   "rent": 160,
-   "area_exclusive": 101.04,
-   "area_supply": 138.88,
-   "floor": "중/25",
-   "building": "103",
-   "direction": "WS",
-   "confirmed": "2026-11-05",
-   "description": "행복42 숲뷰 조망권좋음 풀옵션 입주일 금액 협의가능",
-   "realtor": "포레온행복부동산중개",
-   "price_text": "80000/160"
-  },
-  {
-   "article_no": "2659885632",
-   "trade": "B2",
-   "deposit": 80000,
-   "rent": 160,
-   "area_exclusive": 101.04,
-   "area_supply": 138.88,
-   "floor": "중/25",
-   "building": "103",
-   "direction": "SS",
-   "confirmed": "2026-11-05",
-   "description": "Ace추천. 보증금조정가 2월말 협의 에어컨풀 붙박이장 중문 식세기등",
-   "realtor": "미사에이스부동산공인중개사사무소",
-   "price_text": "80000/160"
-  },
-  {
-   "article_no": "2659903245",
-   "trade": "B2",
-   "deposit": 80000,
-   "rent": 160,
-   "area_exclusive": 101.04,
-   "area_supply": 138.88,
-   "floor": "중/25",
-   "building": "103",
-   "direction": "SS",
-   "confirmed": "2026-11-05",
-   "description": "예쁜숲뷰 I 풀시스템에어컨 I 붙박이장 등 풀옵션",
-   "realtor": "노아공인중개사사무소",
    "price_text": "80000/160"
   },
   {
@@ -889,51 +844,6 @@
    "price_text": "70000/200"
   },
   {
-   "article_no": "2659832809",
-   "trade": "B2",
-   "deposit": 70000,
-   "rent": 200,
-   "area_exclusive": 101.04,
-   "area_supply": 138.88,
-   "floor": "중/25",
-   "building": "103",
-   "direction": "SS",
-   "confirmed": "2026-11-05",
-   "description": "고덕 풍경채 어바니티 숲뷰 시스템에어컨 6대 고급 인테리어",
-   "realtor": "정원(02-470-3339)공인중개사사무소",
-   "price_text": "70000/200"
-  },
-  {
-   "article_no": "2659881057",
-   "trade": "B2",
-   "deposit": 70000,
-   "rent": 200,
-   "area_exclusive": 101.04,
-   "area_supply": 138.88,
-   "floor": "중/25",
-   "building": "103",
-   "direction": "SS",
-   "confirmed": "2026-11-05",
-   "description": "풍경채   42p 최고옵션,최상 관리",
-   "realtor": "포인트공인중개사사무소",
-   "price_text": "70000/200"
-  },
-  {
-   "article_no": "2659903638",
-   "trade": "B2",
-   "deposit": 70000,
-   "rent": 200,
-   "area_exclusive": 101.04,
-   "area_supply": 138.88,
-   "floor": "중/25",
-   "building": "103",
-   "direction": "SS",
-   "confirmed": "2026-11-05",
-   "description": "강력추천. 풀옵션. 탁트인 숲뷰. 관리잘된 집.",
-   "realtor": "고덕삼성공인중개사사무소",
-   "price_text": "70000/200"
-  },
-  {
    "article_no": "2665974279",
    "trade": "B2",
    "deposit": 30000,
@@ -1024,6 +934,21 @@
    "price_text": "20000/400"
   },
   {
+   "article_no": "2666140252",
+   "trade": "B2",
+   "deposit": 10000,
+   "rent": 440,
+   "area_exclusive": 101.05,
+   "area_supply": 139.46,
+   "floor": "16/26",
+   "building": "104",
+   "direction": "SS",
+   "confirmed": "2026-12-05",
+   "description": "채광 좋은 남향. 풀에어컨등 옵션 좋음. 빠른입주 가능. 보증금2억가능",
+   "realtor": "고덕햇살426-3336공인중개사사무소",
+   "price_text": "10000/440"
+  },
+  {
    "article_no": "2666089199",
    "trade": "B2",
    "deposit": 10000,
@@ -1039,18 +964,18 @@
    "price_text": "10000/440"
   },
   {
-   "article_no": "2664022913",
+   "article_no": "2665253092",
    "trade": "B2",
    "deposit": 10000,
    "rent": 440,
    "area_exclusive": 101.05,
    "area_supply": 139.46,
-   "floor": "16/26",
+   "floor": "중/26",
    "building": "104",
    "direction": "SS",
-   "confirmed": "2026-11-25",
-   "description": "채광 좋은 남향. 풀에어컨등 옵션 좋음. 빠른입주 가능. 보증금2억가능",
-   "realtor": "고덕햇살426-3336공인중개사사무소",
+   "confirmed": "2026-12-01",
+   "description": "남향, 입주일 협의, 옵션좋아요, 보증금2억도가능",
+   "realtor": "채운공인중개사사무소",
    "price_text": "10000/440"
   },
   {
@@ -1066,21 +991,6 @@
    "confirmed": "2026-12-01",
    "description": "빠른입주  에어컨풀  붙박이장  드레스룸  팬트리",
    "realtor": "사랑부동산공인중개사사무소",
-   "price_text": "10000/440"
-  },
-  {
-   "article_no": "2665253092",
-   "trade": "B2",
-   "deposit": 10000,
-   "rent": 440,
-   "area_exclusive": 101.05,
-   "area_supply": 139.46,
-   "floor": "중/26",
-   "building": "104",
-   "direction": "SS",
-   "confirmed": "2026-12-01",
-   "description": "남향, 입주일 협의, 옵션좋아요, 보증금2억도가능",
-   "realtor": "채운공인중개사사무소",
    "price_text": "10000/440"
   },
   {
