@@ -1,5 +1,5 @@
 {
- "date": "2026-12-06",
+ "date": "2026-12-07",
  "complexNo": "108479",
  "name": "미사강변푸르지오2차",
  "articles": [
@@ -79,6 +79,21 @@
    "price_text": "98000"
   },
   {
+   "article_no": "2666278090",
+   "trade": "B1",
+   "deposit": 100000,
+   "rent": 0,
+   "area_exclusive": 101.89,
+   "area_supply": 132.06,
+   "floor": "26/29",
+   "building": "103",
+   "direction": "SS",
+   "confirmed": "2026-12-07",
+   "description": "빠른입주가능.  한강뷰 . 풀에어콘. 융무",
+   "realtor": "미사강변왕공인중개사사무소",
+   "price_text": "100000"
+  },
+  {
    "article_no": "2666252044",
    "trade": "B1",
    "deposit": 100000,
@@ -89,21 +104,6 @@
    "building": "103",
    "direction": "SS",
    "confirmed": "2026-12-06",
-   "description": "빠른입주가능.  한강뷰 . 풀에어콘. 융무",
-   "realtor": "미사강변왕공인중개사사무소",
-   "price_text": "100000"
-  },
-  {
-   "article_no": "2666093201",
-   "trade": "B1",
-   "deposit": 100000,
-   "rent": 0,
-   "area_exclusive": 101.89,
-   "area_supply": 132.06,
-   "floor": "26/29",
-   "building": "103",
-   "direction": "SS",
-   "confirmed": "2026-12-05",
    "description": "빠른입주가능.  한강뷰 . 풀에어콘. 융무",
    "realtor": "미사강변왕공인중개사사무소",
    "price_text": "100000"
@@ -124,7 +124,7 @@
    "price_text": "100000"
   },
   {
-   "article_no": "2666115819",
+   "article_no": "2666256188",
    "trade": "B1",
    "deposit": 100000,
    "rent": 0,
@@ -133,7 +133,7 @@
    "floor": "고/29",
    "building": "103",
    "direction": "SS",
-   "confirmed": "2026-12-05",
+   "confirmed": "2026-12-07",
    "description": "더원강추. 귀한전세. 고층트인뷰. 초중고학세권. 광역버스 편리",
    "realtor": "미사역더원공인중개사사무소",
    "price_text": "100000"
@@ -304,6 +304,36 @@
    "price_text": "100000"
   },
   {
+   "article_no": "2666276101",
+   "trade": "B1",
+   "deposit": 105000,
+   "rent": 0,
+   "area_exclusive": 101.87,
+   "area_supply": 131.38,
+   "floor": "18/29",
+   "building": "103",
+   "direction": "EN",
+   "confirmed": "2026-12-07",
+   "description": "거실전면 한강뷰  귀한 전세임  초 중 고 인접  공원인접 교통편리함",
+   "realtor": "미사더샵공인중개사사무소",
+   "price_text": "105000"
+  },
+  {
+   "article_no": "2666280972",
+   "trade": "B1",
+   "deposit": 105000,
+   "rent": 0,
+   "area_exclusive": 101.87,
+   "area_supply": 131.38,
+   "floor": "18/29",
+   "building": "103",
+   "direction": "EN",
+   "confirmed": "2026-12-07",
+   "description": "거실 전면 한강뷰  풀옵션   프리미엄 가치  시스템 에어컨  선동IC",
+   "realtor": "푸르지오플러스(031-795-9933)공인중개사사무소",
+   "price_text": "105000"
+  },
+  {
    "article_no": "2666251052",
    "trade": "B1",
    "deposit": 105000,
@@ -331,21 +361,6 @@
    "confirmed": "2026-12-06",
    "description": "거실 전면 한강뷰  풀옵션   프리미엄 가치  시스템 에어컨  선동IC",
    "realtor": "푸르지오플러스(031-795-9933)공인중개사사무소",
-   "price_text": "105000"
-  },
-  {
-   "article_no": "2666115253",
-   "trade": "B1",
-   "deposit": 105000,
-   "rent": 0,
-   "area_exclusive": 101.87,
-   "area_supply": 131.38,
-   "floor": "18/29",
-   "building": "103",
-   "direction": "WS",
-   "confirmed": "2026-12-05",
-   "description": "북향 한강뷰.  풀에어콘. 내부상태 매우 양호",
-   "realtor": "미사강변왕공인중개사사무소",
    "price_text": "105000"
   },
   {
@@ -379,22 +394,7 @@
    "price_text": "105000"
   },
   {
-   "article_no": "2666167119",
-   "trade": "B1",
-   "deposit": 105000,
-   "rent": 0,
-   "area_exclusive": 101.87,
-   "area_supply": 131.38,
-   "floor": "18/29",
-   "building": "103",
-   "direction": "EN",
-   "confirmed": "2026-12-05",
-   "description": "거실 전면 한강뷰  풀옵션   프리미엄 가치  시스템 에어컨  선동IC",
-   "realtor": "푸르지오플러스(031-795-9933)공인중개사사무소",
-   "price_text": "105000"
-  },
-  {
-   "article_no": "2665845290",
+   "article_no": "2666115253",
    "trade": "B1",
    "deposit": 105000,
    "rent": 0,
@@ -403,24 +403,9 @@
    "floor": "18/29",
    "building": "103",
    "direction": "WS",
-   "confirmed": "2026-12-04",
-   "description": "거실전면 한강뷰, 풀에어컨, 컨디션굿, 초중고5분내",
-   "realtor": "미사솔로몬공인중개사사무소",
-   "price_text": "105000"
-  },
-  {
-   "article_no": "2665979696",
-   "trade": "B1",
-   "deposit": 105000,
-   "rent": 0,
-   "area_exclusive": 101.87,
-   "area_supply": 131.38,
-   "floor": "18/29",
-   "building": "103",
-   "direction": "EN",
-   "confirmed": "2026-12-04",
-   "description": "MAIN.39 거실전면프리미엄한강뷰 풀에어컨 특화타입 초중고5분거리",
-   "realtor": "미사푸르지오공인중개사사무소",
+   "confirmed": "2026-12-05",
+   "description": "북향 한강뷰.  풀에어콘. 내부상태 매우 양호",
+   "realtor": "미사강변왕공인중개사사무소",
    "price_text": "105000"
   },
   {
@@ -439,6 +424,21 @@
    "price_text": "105000"
   },
   {
+   "article_no": "2665845290",
+   "trade": "B1",
+   "deposit": 105000,
+   "rent": 0,
+   "area_exclusive": 101.87,
+   "area_supply": 131.38,
+   "floor": "18/29",
+   "building": "103",
+   "direction": "WS",
+   "confirmed": "2026-12-04",
+   "description": "거실전면 한강뷰, 풀에어컨, 컨디션굿, 초중고5분내",
+   "realtor": "미사솔로몬공인중개사사무소",
+   "price_text": "105000"
+  },
+  {
    "article_no": "2665960606",
    "trade": "B1",
    "deposit": 105000,
@@ -451,6 +451,21 @@
    "confirmed": "2026-12-04",
    "description": "No1. 거실 한강뷰 I 에어컨 풀 I 교통 학교 공원 모두를 누리세요",
    "realtor": "미사대우공인중개사사무소",
+   "price_text": "105000"
+  },
+  {
+   "article_no": "2665979696",
+   "trade": "B1",
+   "deposit": 105000,
+   "rent": 0,
+   "area_exclusive": 101.87,
+   "area_supply": 131.38,
+   "floor": "18/29",
+   "building": "103",
+   "direction": "EN",
+   "confirmed": "2026-12-04",
+   "description": "MAIN.39 거실전면프리미엄한강뷰 풀에어컨 특화타입 초중고5분거리",
+   "realtor": "미사푸르지오공인중개사사무소",
    "price_text": "105000"
   },
   {
@@ -469,6 +484,36 @@
    "price_text": "105000"
   },
   {
+   "article_no": "2666275633",
+   "trade": "B1",
+   "deposit": 105000,
+   "rent": 0,
+   "area_exclusive": 101.87,
+   "area_supply": 131.38,
+   "floor": "중/29",
+   "building": "103",
+   "direction": "EN",
+   "confirmed": "2026-12-07",
+   "description": "",
+   "realtor": "오메가(031-794-1515)푸르지오공인중개사사무소",
+   "price_text": "105000"
+  },
+  {
+   "article_no": "2666312373",
+   "trade": "B1",
+   "deposit": 105000,
+   "rent": 0,
+   "area_exclusive": 101.87,
+   "area_supply": 131.38,
+   "floor": "중/29",
+   "building": "103",
+   "direction": "EN",
+   "confirmed": "2026-12-07",
+   "description": "주인거주, 거실한강뷰, 풀에어컨,초중고인접, 선동ic인접",
+   "realtor": "소현공인중개사사무소",
+   "price_text": "105000"
+  },
+  {
    "article_no": "2666250334",
    "trade": "B1",
    "deposit": 105000,
@@ -479,21 +524,6 @@
    "building": "103",
    "direction": "EN",
    "confirmed": "2026-12-06",
-   "description": "",
-   "realtor": "오메가(031-794-1515)푸르지오공인중개사사무소",
-   "price_text": "105000"
-  },
-  {
-   "article_no": "2666090499",
-   "trade": "B1",
-   "deposit": 105000,
-   "rent": 0,
-   "area_exclusive": 101.87,
-   "area_supply": 131.38,
-   "floor": "중/29",
-   "building": "103",
-   "direction": "EN",
-   "confirmed": "2026-12-05",
    "description": "",
    "realtor": "오메가(031-794-1515)푸르지오공인중개사사무소",
    "price_text": "105000"
@@ -664,21 +694,6 @@
    "price_text": "105000"
   },
   {
-   "article_no": "2660062431",
-   "trade": "B1",
-   "deposit": 105000,
-   "rent": 0,
-   "area_exclusive": 101.87,
-   "area_supply": 131.38,
-   "floor": "18/29",
-   "building": "103",
-   "direction": "EN",
-   "confirmed": "2026-11-06",
-   "description": "1번지. 고층의 한강뷰 I  풀에어컨 ",
-   "realtor": "1번지힐스테이트공인중개사사무소",
-   "price_text": "105000"
-  },
-  {
    "article_no": "2660734397",
    "trade": "B1",
    "deposit": 105000,
@@ -691,21 +706,6 @@
    "confirmed": "2026-11-10",
    "description": "한강뷰,에어컨5대,집상태최고,초중고근거리",
    "realtor": "단지내미사신도시공인중개사사무소",
-   "price_text": "105000"
-  },
-  {
-   "article_no": "2660250034",
-   "trade": "B1",
-   "deposit": 105000,
-   "rent": 0,
-   "area_exclusive": 101.87,
-   "area_supply": 131.38,
-   "floor": "중/29",
-   "building": "103",
-   "direction": "WN",
-   "confirmed": "2026-11-06",
-   "description": "거실 멋진  한강 트인뷰,풀 시스템에이콘,집 깨끗초,중고 도보 9호선",
-   "realtor": "미사뉴파크공인중개사사무소",
    "price_text": "105000"
   },
   {

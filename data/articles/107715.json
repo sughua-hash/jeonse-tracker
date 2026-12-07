@@ -1,5 +1,5 @@
 {
- "date": "2026-12-06",
+ "date": "2026-12-07",
  "complexNo": "107715",
  "name": "위례래미안이편한세상",
  "articles": [
@@ -229,6 +229,21 @@
    "price_text": "89000"
   },
   {
+   "article_no": "2666276082",
+   "trade": "B1",
+   "deposit": 90000,
+   "rent": 0,
+   "area_exclusive": 75.99,
+   "area_supply": 99.91,
+   "floor": "고/21",
+   "building": "5608",
+   "direction": "SS",
+   "confirmed": "2026-12-07",
+   "description": "방3. 화2. 탁트인 뷰. 남위례역 도보. 채광 좋고 관리잘된 집",
+   "realtor": "위례열린공인중개사사무소",
+   "price_text": "90000"
+  },
+  {
    "article_no": "2666149602",
    "trade": "B1",
    "deposit": 90000,
@@ -240,21 +255,6 @@
    "direction": "WS",
    "confirmed": "2026-12-05",
    "description": "집상태좋음. 로얄동 층 남위례역근접동 초품아",
-   "realtor": "단지내래미안이편한부동산중개법인 주식회사",
-   "price_text": "90000"
-  },
-  {
-   "article_no": "2665913337",
-   "trade": "B1",
-   "deposit": 90000,
-   "rent": 0,
-   "area_exclusive": 75.99,
-   "area_supply": 99.91,
-   "floor": "고/21",
-   "building": "5608",
-   "direction": "WS",
-   "confirmed": "2026-12-04",
-   "description": "트인조망 남위례도보 로얄동 로얄층 집상태최상 초중고어린이집",
    "realtor": "단지내래미안이편한부동산중개법인 주식회사",
    "price_text": "90000"
   },
@@ -274,7 +274,7 @@
    "price_text": "90000"
   },
   {
-   "article_no": "2665330760",
+   "article_no": "2665913337",
    "trade": "B1",
    "deposit": 90000,
    "rent": 0,
@@ -282,10 +282,10 @@
    "area_supply": 99.91,
    "floor": "고/21",
    "building": "5608",
-   "direction": "SS",
-   "confirmed": "2026-12-02",
-   "description": "방3. 화2. 탁트인 뷰. 남위례역 도보. 채광 좋고 관리잘된 집",
-   "realtor": "위례열린공인중개사사무소",
+   "direction": "WS",
+   "confirmed": "2026-12-04",
+   "description": "트인조망 남위례도보 로얄동 로얄층 집상태최상 초중고어린이집",
+   "realtor": "단지내래미안이편한부동산중개법인 주식회사",
    "price_text": "90000"
   },
   {
@@ -319,7 +319,7 @@
    "price_text": "90000"
   },
   {
-   "article_no": "2666207744",
+   "article_no": "2666276480",
    "trade": "B1",
    "deposit": 90000,
    "rent": 0,
@@ -327,14 +327,14 @@
    "area_supply": 99.91,
    "floor": "4/19",
    "building": "5606",
-   "direction": "WS",
-   "confirmed": "2026-12-05",
-   "description": "L 조용하고 아늑한 집, 단지내 초중의 학세권, 커뮤니티 시설",
-   "realtor": "위례스마트부동산공인중개사사무소",
+   "direction": "SS",
+   "confirmed": "2026-12-07",
+   "description": "내부 최상. 정원뷰. 초중고 인접. 시스템에어컨. 남위례역 도보. 인덕션",
+   "realtor": "위례열린공인중개사사무소",
    "price_text": "90000"
   },
   {
-   "article_no": "2666144822",
+   "article_no": "2666280504",
    "trade": "B1",
    "deposit": 90000,
    "rent": 0,
@@ -343,9 +343,24 @@
    "floor": "4/19",
    "building": "5606",
    "direction": "WS",
-   "confirmed": "2026-12-05",
-   "description": "시스템에어컨 조용하고 전망 예쁜 집",
-   "realtor": "명품현대공인중개사사무소",
+   "confirmed": "2026-12-07",
+   "description": "L 초품아. 안전한 통학. 커뮤니티 이용편리. 개방감 있음. 에어컨 유",
+   "realtor": "월드공인중개사사무소",
+   "price_text": "90000"
+  },
+  {
+   "article_no": "2666273613",
+   "trade": "B1",
+   "deposit": 90000,
+   "rent": 0,
+   "area_exclusive": 75.99,
+   "area_supply": 99.91,
+   "floor": "4/19",
+   "building": "5606",
+   "direction": "WS",
+   "confirmed": "2026-12-07",
+   "description": "시온 중앙광장 로얄동 로얄층 방3 시스템 초중고학세권 남위례역대단지",
+   "realtor": "시온공인중개사사무소",
    "price_text": "90000"
   },
   {
@@ -364,6 +379,21 @@
    "price_text": "90000"
   },
   {
+   "article_no": "2666201534",
+   "trade": "B1",
+   "deposit": 90000,
+   "rent": 0,
+   "area_exclusive": 75.99,
+   "area_supply": 99.91,
+   "floor": "4/19",
+   "building": "5606",
+   "direction": "WS",
+   "confirmed": "2026-12-05",
+   "description": "초중고 인접동, 커뮤니티이용퍈리. 남위례도보이용가, 시스템에어컨",
+   "realtor": "힐스테이트부동산중개법인주식회사",
+   "price_text": "90000"
+  },
+  {
    "article_no": "2666122043",
    "trade": "B1",
    "deposit": 90000,
@@ -376,6 +406,36 @@
    "confirmed": "2026-12-05",
    "description": "시스템에어컨 로얄동 조용하고 밝은집입니다 남위례역 도보가능",
    "realtor": "명품래미안공인중개사사무소",
+   "price_text": "90000"
+  },
+  {
+   "article_no": "2666144822",
+   "trade": "B1",
+   "deposit": 90000,
+   "rent": 0,
+   "area_exclusive": 75.99,
+   "area_supply": 99.91,
+   "floor": "4/19",
+   "building": "5606",
+   "direction": "WS",
+   "confirmed": "2026-12-05",
+   "description": "시스템에어컨 조용하고 전망 예쁜 집",
+   "realtor": "명품현대공인중개사사무소",
+   "price_text": "90000"
+  },
+  {
+   "article_no": "2666207744",
+   "trade": "B1",
+   "deposit": 90000,
+   "rent": 0,
+   "area_exclusive": 75.99,
+   "area_supply": 99.91,
+   "floor": "4/19",
+   "building": "5606",
+   "direction": "WS",
+   "confirmed": "2026-12-05",
+   "description": "L 조용하고 아늑한 집, 단지내 초중의 학세권, 커뮤니티 시설",
+   "realtor": "위례스마트부동산공인중개사사무소",
    "price_text": "90000"
   },
   {
@@ -394,7 +454,7 @@
    "price_text": "90000"
   },
   {
-   "article_no": "2666201534",
+   "article_no": "2666092661",
    "trade": "B1",
    "deposit": 90000,
    "rent": 0,
@@ -404,8 +464,8 @@
    "building": "5606",
    "direction": "WS",
    "confirmed": "2026-12-05",
-   "description": "초중고 인접동, 커뮤니티이용퍈리. 남위례도보이용가, 시스템에어컨",
-   "realtor": "힐스테이트부동산중개법인주식회사",
+   "description": "house. 30A, 로얄동, 정원 뷰, 시스템에어컨 有, 초중고 초인접",
+   "realtor": "하우스이음공인중개사사무소",
    "price_text": "90000"
   },
   {
@@ -424,21 +484,6 @@
    "price_text": "90000"
   },
   {
-   "article_no": "2666088806",
-   "trade": "B1",
-   "deposit": 90000,
-   "rent": 0,
-   "area_exclusive": 75.99,
-   "area_supply": 99.91,
-   "floor": "4/19",
-   "building": "5606",
-   "direction": "WS",
-   "confirmed": "2026-12-05",
-   "description": "시온 중앙광장 로얄동 로얄층 방3 시스템 초중고학세권 남위례역대단지",
-   "realtor": "시온공인중개사사무소",
-   "price_text": "90000"
-  },
-  {
    "article_no": "2666091049",
    "trade": "B1",
    "deposit": 90000,
@@ -454,7 +499,7 @@
    "price_text": "90000"
   },
   {
-   "article_no": "2666092661",
+   "article_no": "2665842518",
    "trade": "B1",
    "deposit": 90000,
    "rent": 0,
@@ -462,10 +507,10 @@
    "area_supply": 99.91,
    "floor": "4/19",
    "building": "5606",
-   "direction": "WS",
-   "confirmed": "2026-12-05",
-   "description": "house. 30A, 로얄동, 정원 뷰, 시스템에어컨 有, 초중고 초인접",
-   "realtor": "하우스이음공인중개사사무소",
+   "direction": "SS",
+   "confirmed": "2026-12-04",
+   "description": "내부 최상. 정원뷰. 초중고 인접. 시스템에어컨. 남위례역 도보. 인덕션",
+   "realtor": "위례열린공인중개사사무소",
    "price_text": "90000"
   },
   {
@@ -499,7 +544,7 @@
    "price_text": "90000"
   },
   {
-   "article_no": "2665842518",
+   "article_no": "2666029436",
    "trade": "B1",
    "deposit": 90000,
    "rent": 0,
@@ -509,8 +554,8 @@
    "building": "5606",
    "direction": "SS",
    "confirmed": "2026-12-04",
-   "description": "내부 최상. 정원뷰. 초중고 인접. 시스템에어컨. 남위례역 도보. 인덕션",
-   "realtor": "위례열린공인중개사사무소",
+   "description": "愛31 빠른입주 시스템에어컨 로얄동 한빛초중고 남위례역도보권",
+   "realtor": "위례황금부동산공인중개사사무소",
    "price_text": "90000"
   },
   {
@@ -529,7 +574,7 @@
    "price_text": "90000"
   },
   {
-   "article_no": "2666029436",
+   "article_no": "2665625711",
    "trade": "B1",
    "deposit": 90000,
    "rent": 0,
@@ -537,10 +582,10 @@
    "area_supply": 99.91,
    "floor": "4/19",
    "building": "5606",
-   "direction": "SS",
-   "confirmed": "2026-12-04",
-   "description": "愛31 빠른입주 시스템에어컨 로얄동 한빛초중고 남위례역도보권",
-   "realtor": "위례황금부동산공인중개사사무소",
+   "direction": "WS",
+   "confirmed": "2026-12-03",
+   "description": "30a 로얄동 층  초중고어린이집 남위례도보",
+   "realtor": "단지내래미안이편한부동산중개법인 주식회사",
    "price_text": "90000"
   },
   {
@@ -559,21 +604,6 @@
    "price_text": "90000"
   },
   {
-   "article_no": "2665625711",
-   "trade": "B1",
-   "deposit": 90000,
-   "rent": 0,
-   "area_exclusive": 75.99,
-   "area_supply": 99.91,
-   "floor": "4/19",
-   "building": "5606",
-   "direction": "WS",
-   "confirmed": "2026-12-03",
-   "description": "30a 로얄동 층  초중고어린이집 남위례도보",
-   "realtor": "단지내래미안이편한부동산중개법인 주식회사",
-   "price_text": "90000"
-  },
-  {
    "article_no": "2665682510",
    "trade": "B1",
    "deposit": 90000,
@@ -586,21 +616,6 @@
    "confirmed": "2026-12-03",
    "description": "로얄동, 시스템에어컨유, 내부최상컨디션, 학군우수, 편의시설편리",
    "realtor": "위례제일024033777공인중개사사무소",
-   "price_text": "90000"
-  },
-  {
-   "article_no": "2665784473",
-   "trade": "B1",
-   "deposit": 90000,
-   "rent": 0,
-   "area_exclusive": 75.99,
-   "area_supply": 99.91,
-   "floor": "4/19",
-   "building": "5606",
-   "direction": "WS",
-   "confirmed": "2026-12-03",
-   "description": "L 초품아. 안전한 통학. 커뮤니티 이용편리. 개방감 있음. 에어컨 유",
-   "realtor": "월드공인중개사사무소",
    "price_text": "90000"
   },
   {
@@ -619,21 +634,6 @@
    "price_text": "90000"
   },
   {
-   "article_no": "2665331052",
-   "trade": "B1",
-   "deposit": 90000,
-   "rent": 0,
-   "area_exclusive": 75.99,
-   "area_supply": 99.91,
-   "floor": "4/19",
-   "building": "5606",
-   "direction": "SS",
-   "confirmed": "2026-12-02",
-   "description": "내부 최상. 정원뷰. 초중고 인접. 시스템에어컨. 남위례역 도보. 인덕션",
-   "realtor": "위례열린공인중개사사무소",
-   "price_text": "90000"
-  },
-  {
    "article_no": "2665084355",
    "trade": "B1",
    "deposit": 90000,
@@ -649,21 +649,6 @@
    "price_text": "90000"
   },
   {
-   "article_no": "2664479514",
-   "trade": "B1",
-   "deposit": 90000,
-   "rent": 0,
-   "area_exclusive": 75.99,
-   "area_supply": 99.91,
-   "floor": "4/19",
-   "building": "5606",
-   "direction": "WS",
-   "confirmed": "2026-11-27",
-   "description": "Bom 중앙광장 정원뷰 에어컨유 초중고 학세권 남위례역 도보이용",
-   "realtor": "호반의봄(02-402-7070)공인중개사사무소",
-   "price_text": "90000"
-  },
-  {
    "article_no": "2664423029",
    "trade": "B1",
    "deposit": 90000,
@@ -676,6 +661,21 @@
    "confirmed": "2026-11-27",
    "description": "시스템에어컨유,조용한로얄동주인거주입주시기편함,초중고근접동",
    "realtor": "위례호반그랜드공인중개사사무소",
+   "price_text": "90000"
+  },
+  {
+   "article_no": "2664479514",
+   "trade": "B1",
+   "deposit": 90000,
+   "rent": 0,
+   "area_exclusive": 75.99,
+   "area_supply": 99.91,
+   "floor": "4/19",
+   "building": "5606",
+   "direction": "WS",
+   "confirmed": "2026-11-27",
+   "description": "Bom 중앙광장 정원뷰 에어컨유 초중고 학세권 남위례역 도보이용",
+   "realtor": "호반의봄(02-402-7070)공인중개사사무소",
    "price_text": "90000"
   },
   {
@@ -829,19 +829,19 @@
    "price_text": "92000"
   },
   {
-   "article_no": "2660208286",
+   "article_no": "2666275745",
    "trade": "B1",
-   "deposit": 92000,
+   "deposit": 94000,
    "rent": 0,
-   "area_exclusive": 75.99,
-   "area_supply": 99.91,
-   "floor": "저/19",
-   "building": "5606",
-   "direction": "WS",
-   "confirmed": "2026-11-06",
-   "description": "시스템에어컨 초중고  남위례역 ",
-   "realtor": "단지내래미안이편한부동산중개법인",
-   "price_text": "92000"
+   "area_exclusive": 84.98,
+   "area_supply": 111.85,
+   "floor": "고/13",
+   "building": "5621",
+   "direction": "SS",
+   "confirmed": "2026-12-07",
+   "description": "L 급전세. 협의가능.",
+   "realtor": "월드공인중개사사무소",
+   "price_text": "94000"
   },
   {
    "article_no": "2666090773",
@@ -856,21 +856,6 @@
    "confirmed": "2026-12-05",
    "description": "L 급전세. 협의가능.",
    "realtor": "월드공인중개사사무소",
-   "price_text": "94000"
-  },
-  {
-   "article_no": "2665955167",
-   "trade": "B1",
-   "deposit": 94000,
-   "rent": 0,
-   "area_exclusive": 84.98,
-   "area_supply": 111.85,
-   "floor": "고/13",
-   "building": "5621",
-   "direction": "WS",
-   "confirmed": "2026-12-04",
-   "description": "초중고어린이집 남위례역 도보 집상태좋음 생활편리 에어컨",
-   "realtor": "단지내래미안이편한부동산중개법인 주식회사",
    "price_text": "94000"
   },
   {
@@ -889,7 +874,7 @@
    "price_text": "94000"
   },
   {
-   "article_no": "2665841256",
+   "article_no": "2665955167",
    "trade": "B1",
    "deposit": 94000,
    "rent": 0,
@@ -897,10 +882,10 @@
    "area_supply": 111.85,
    "floor": "고/13",
    "building": "5621",
-   "direction": "SS",
+   "direction": "WS",
    "confirmed": "2026-12-04",
-   "description": "L 급전세. 협의가능.",
-   "realtor": "월드공인중개사사무소",
+   "description": "초중고어린이집 남위례역 도보 집상태좋음 생활편리 에어컨",
+   "realtor": "단지내래미안이편한부동산중개법인 주식회사",
    "price_text": "94000"
   },
   {
@@ -994,7 +979,7 @@
    "price_text": "94000"
   },
   {
-   "article_no": "2666209286",
+   "article_no": "2666279837",
    "trade": "B1",
    "deposit": 95000,
    "rent": 0,
@@ -1003,9 +988,9 @@
    "floor": "14/19",
    "building": "5606",
    "direction": "WS",
-   "confirmed": "2026-12-05",
-   "description": "L 조용하고 아늑한 집, 단지내 초중의 학세권, 커뮤니티 시설",
-   "realtor": "위례스마트부동산공인중개사사무소",
+   "confirmed": "2026-12-07",
+   "description": "방3.화2. 초중고 인접동. 남위레역 도보. 채광 내부 상태 굿",
+   "realtor": "위례열린공인중개사사무소",
    "price_text": "95000"
   },
   {
@@ -1024,6 +1009,21 @@
    "price_text": "95000"
   },
   {
+   "article_no": "2666209286",
+   "trade": "B1",
+   "deposit": 95000,
+   "rent": 0,
+   "area_exclusive": 75.99,
+   "area_supply": 99.91,
+   "floor": "14/19",
+   "building": "5606",
+   "direction": "WS",
+   "confirmed": "2026-12-05",
+   "description": "L 조용하고 아늑한 집, 단지내 초중의 학세권, 커뮤니티 시설",
+   "realtor": "위례스마트부동산공인중개사사무소",
+   "price_text": "95000"
+  },
+  {
    "article_no": "2666126846",
    "trade": "B1",
    "deposit": 95000,
@@ -1035,36 +1035,6 @@
    "direction": "WS",
    "confirmed": "2026-12-05",
    "description": "트인조망 남위례도보 로얄동 로얄층 집상태최상 시스템에어컨 초중고어린이집",
-   "realtor": "단지내래미안이편한부동산중개법인 주식회사",
-   "price_text": "95000"
-  },
-  {
-   "article_no": "2665985861",
-   "trade": "B1",
-   "deposit": 95000,
-   "rent": 0,
-   "area_exclusive": 75.99,
-   "area_supply": 99.91,
-   "floor": "14/19",
-   "building": "5606",
-   "direction": "WS",
-   "confirmed": "2026-12-04",
-   "description": "30 입주일조율가 조용한선호동 로얄층 트인뷰 채광우수 풀에어컨",
-   "realtor": "위례래미안공인중개사사무소",
-   "price_text": "95000"
-  },
-  {
-   "article_no": "2665911365",
-   "trade": "B1",
-   "deposit": 95000,
-   "rent": 0,
-   "area_exclusive": 75.99,
-   "area_supply": 99.91,
-   "floor": "14/19",
-   "building": "5606",
-   "direction": "WS",
-   "confirmed": "2026-12-04",
-   "description": "집상태좋음. 로얄동 층 남위례역근접동 초품아",
    "realtor": "단지내래미안이편한부동산중개법인 주식회사",
    "price_text": "95000"
   },
@@ -1084,6 +1054,36 @@
    "price_text": "95000"
   },
   {
+   "article_no": "2665911365",
+   "trade": "B1",
+   "deposit": 95000,
+   "rent": 0,
+   "area_exclusive": 75.99,
+   "area_supply": 99.91,
+   "floor": "14/19",
+   "building": "5606",
+   "direction": "WS",
+   "confirmed": "2026-12-04",
+   "description": "집상태좋음. 로얄동 층 남위례역근접동 초품아",
+   "realtor": "단지내래미안이편한부동산중개법인 주식회사",
+   "price_text": "95000"
+  },
+  {
+   "article_no": "2665985861",
+   "trade": "B1",
+   "deposit": 95000,
+   "rent": 0,
+   "area_exclusive": 75.99,
+   "area_supply": 99.91,
+   "floor": "14/19",
+   "building": "5606",
+   "direction": "WS",
+   "confirmed": "2026-12-04",
+   "description": "30 입주일조율가 조용한선호동 로얄층 트인뷰 채광우수 풀에어컨",
+   "realtor": "위례래미안공인중개사사무소",
+   "price_text": "95000"
+  },
+  {
    "article_no": "2665804315",
    "trade": "B1",
    "deposit": 95000,
@@ -1096,21 +1096,6 @@
    "confirmed": "2026-12-03",
    "description": "시스템에어컨풀 로얄동 조용하고 아주밝은 집입니다 초중고 인접",
    "realtor": "명품래미안공인중개사사무소",
-   "price_text": "95000"
-  },
-  {
-   "article_no": "2665319733",
-   "trade": "B1",
-   "deposit": 95000,
-   "rent": 0,
-   "area_exclusive": 75.99,
-   "area_supply": 99.91,
-   "floor": "14/19",
-   "building": "5606",
-   "direction": "WS",
-   "confirmed": "2026-12-01",
-   "description": "방3.화2. 초중고 인접동. 남위레역 도보. 채광 내부 상태 굿",
-   "realtor": "위례열린공인중개사사무소",
    "price_text": "95000"
   },
   {
@@ -1219,21 +1204,6 @@
    "price_text": "95000"
   },
   {
-   "article_no": "2660207058",
-   "trade": "B1",
-   "deposit": 95000,
-   "rent": 0,
-   "area_exclusive": 84.98,
-   "area_supply": 111.85,
-   "floor": "고/21",
-   "building": "5610",
-   "direction": "SS",
-   "confirmed": "2026-11-06",
-   "description": "전담 시스템에어컨풀  초 중고 남위례역 커뮤니티 가까운동 ",
-   "realtor": "단지내래미안이편한부동산중개법인",
-   "price_text": "95000"
-  },
-  {
    "article_no": "2661811422",
    "trade": "B1",
    "deposit": 97000,
@@ -1264,6 +1234,51 @@
    "price_text": "97000"
   },
   {
+   "article_no": "2666277152",
+   "trade": "B1",
+   "deposit": 100000,
+   "rent": 0,
+   "area_exclusive": 84.98,
+   "area_supply": 111.85,
+   "floor": "9/15",
+   "building": "5615",
+   "direction": "SS",
+   "confirmed": "2026-12-07",
+   "description": "남위례역 도보권. 에어컨있어요. 햇살 가득한 집. 융자무.  입주협의",
+   "realtor": "위례열린공인중개사사무소",
+   "price_text": "100000"
+  },
+  {
+   "article_no": "2666273611",
+   "trade": "B1",
+   "deposit": 100000,
+   "rent": 0,
+   "area_exclusive": 84.98,
+   "area_supply": 111.85,
+   "floor": "9/15",
+   "building": "5615",
+   "direction": "WS",
+   "confirmed": "2026-12-07",
+   "description": "시온 빠른입주 남위례역 가까운동 로얄동 융자무 에어컨 초중고학세권",
+   "realtor": "시온공인중개사사무소",
+   "price_text": "100000"
+  },
+  {
+   "article_no": "2666276366",
+   "trade": "B1",
+   "deposit": 100000,
+   "rent": 0,
+   "area_exclusive": 84.98,
+   "area_supply": 111.85,
+   "floor": "9/15",
+   "building": "5615",
+   "direction": "WS",
+   "confirmed": "2026-12-07",
+   "description": "L 하시입주 빠른입주 융자없음 지하철 초근접동 입주일 편히 조정가능",
+   "realtor": "월드공인중개사사무소",
+   "price_text": "100000"
+  },
+  {
    "article_no": "2666151301",
    "trade": "B1",
    "deposit": 100000,
@@ -1291,6 +1306,21 @@
    "confirmed": "2026-12-05",
    "description": "34P l 즉시입주 l 남위례역 근접동 l 판상형 4bay 채광 조망 굿",
    "realtor": "위례원탑공인중개사사무소",
+   "price_text": "100000"
+  },
+  {
+   "article_no": "2666122016",
+   "trade": "B1",
+   "deposit": 100000,
+   "rent": 0,
+   "area_exclusive": 84.98,
+   "area_supply": 111.85,
+   "floor": "9/15",
+   "building": "5615",
+   "direction": "WS",
+   "confirmed": "2026-12-05",
+   "description": "빠른 입주가능  융무  에어컨 월세가 남위례역 가까운동입니다",
+   "realtor": "명품래미안공인중개사사무소",
    "price_text": "100000"
   },
   {
@@ -1324,36 +1354,6 @@
    "price_text": "100000"
   },
   {
-   "article_no": "2666122016",
-   "trade": "B1",
-   "deposit": 100000,
-   "rent": 0,
-   "area_exclusive": 84.98,
-   "area_supply": 111.85,
-   "floor": "9/15",
-   "building": "5615",
-   "direction": "WS",
-   "confirmed": "2026-12-05",
-   "description": "빠른 입주가능  융무  에어컨 월세가 남위례역 가까운동입니다",
-   "realtor": "명품래미안공인중개사사무소",
-   "price_text": "100000"
-  },
-  {
-   "article_no": "2666088807",
-   "trade": "B1",
-   "deposit": 100000,
-   "rent": 0,
-   "area_exclusive": 84.98,
-   "area_supply": 111.85,
-   "floor": "9/15",
-   "building": "5615",
-   "direction": "WS",
-   "confirmed": "2026-12-05",
-   "description": "시온 빠른입주 남위례역 가까운동 로얄동 융자무 에어컨 초중고학세권",
-   "realtor": "시온공인중개사사무소",
-   "price_text": "100000"
-  },
-  {
    "article_no": "2666204601",
    "trade": "B1",
    "deposit": 100000,
@@ -1381,21 +1381,6 @@
    "confirmed": "2026-12-05",
    "description": "L 하시입주 빠른입주 융자없음 지하철 초근접동 입주일 편히 조정가능",
    "realtor": "월드공인중개사사무소",
-   "price_text": "100000"
-  },
-  {
-   "article_no": "2665947106",
-   "trade": "B1",
-   "deposit": 100000,
-   "rent": 0,
-   "area_exclusive": 84.98,
-   "area_supply": 111.85,
-   "floor": "9/15",
-   "building": "5615",
-   "direction": "WS",
-   "confirmed": "2026-12-04",
-   "description": "융자무 빠른입주가 에어컨 트인조망 남위례역도보 초중고학세권 편의시설굿",
-   "realtor": "단지내래미안이편한부동산중개법인 주식회사",
    "price_text": "100000"
   },
   {
@@ -1429,6 +1414,21 @@
    "price_text": "100000"
   },
   {
+   "article_no": "2665947106",
+   "trade": "B1",
+   "deposit": 100000,
+   "rent": 0,
+   "area_exclusive": 84.98,
+   "area_supply": 111.85,
+   "floor": "9/15",
+   "building": "5615",
+   "direction": "WS",
+   "confirmed": "2026-12-04",
+   "description": "융자무 빠른입주가 에어컨 트인조망 남위례역도보 초중고학세권 편의시설굿",
+   "realtor": "단지내래미안이편한부동산중개법인 주식회사",
+   "price_text": "100000"
+  },
+  {
    "article_no": "2666004483",
    "trade": "B1",
    "deposit": 100000,
@@ -1441,21 +1441,6 @@
    "confirmed": "2026-12-04",
    "description": "남위례역가까운 로얄동 트인뷰 빠른입주 융무 에어컨유",
    "realtor": "위례갤러리공인중개사사무소",
-   "price_text": "100000"
-  },
-  {
-   "article_no": "2665842443",
-   "trade": "B1",
-   "deposit": 100000,
-   "rent": 0,
-   "area_exclusive": 84.98,
-   "area_supply": 111.85,
-   "floor": "9/15",
-   "building": "5615",
-   "direction": "WS",
-   "confirmed": "2026-12-04",
-   "description": "L 하시입주 빠른입주 융자없음 지하철 초근접동 입주일 편히 조정가능",
-   "realtor": "월드공인중개사사무소",
    "price_text": "100000"
   },
   {
@@ -1561,21 +1546,6 @@
    "confirmed": "2026-11-26",
    "description": "남위례역 가까운동 남향 초중고 판상형 상태아주깨끗",
    "realtor": "위례힐링공인중개사사무소",
-   "price_text": "100000"
-  },
-  {
-   "article_no": "2663405351",
-   "trade": "B1",
-   "deposit": 100000,
-   "rent": 0,
-   "area_exclusive": 84.98,
-   "area_supply": 111.85,
-   "floor": "9/15",
-   "building": "5615",
-   "direction": "SS",
-   "confirmed": "2026-11-23",
-   "description": "남위례역 도보권. 에어컨있어요. 햇살 가득한 집. 융자무.  입주협의",
-   "realtor": "위례열린공인중개사사무소",
    "price_text": "100000"
   },
   {
@@ -1699,21 +1669,6 @@
    "price_text": "100000"
   },
   {
-   "article_no": "2660092261",
-   "trade": "B1",
-   "deposit": 100000,
-   "rent": 0,
-   "area_exclusive": 84.98,
-   "area_supply": 111.85,
-   "floor": "16/21",
-   "building": "5609",
-   "direction": "SS",
-   "confirmed": "2026-11-06",
-   "description": "융자무,시스템에어컨유,조용한로얄동,초중고근접동",
-   "realtor": "위례호반그랜드공인중개사사무소",
-   "price_text": "100000"
-  },
-  {
    "article_no": "2663453864",
    "trade": "B1",
    "deposit": 100000,
@@ -1726,21 +1681,6 @@
    "confirmed": "2026-11-23",
    "description": "전담, 트인 조망, 에어컨, 내부 최상 관리 잘 된 집 초중고 초근접,",
    "realtor": "롯데캐슬공인중개사사무소024459600",
-   "price_text": "100000"
-  },
-  {
-   "article_no": "2659935883",
-   "trade": "B1",
-   "deposit": 100000,
-   "rent": 0,
-   "area_exclusive": 84.98,
-   "area_supply": 111.85,
-   "floor": "고/19",
-   "building": "5606",
-   "direction": "SS",
-   "confirmed": "2026-11-06",
-   "description": "34P l 채광좋은 4Bay 판상형 l 초중고 인접 l 남위례역 도보권",
-   "realtor": "위례원탑공인중개사사무소",
    "price_text": "100000"
   },
   {
@@ -1816,21 +1756,6 @@
    "confirmed": "2026-11-09",
    "description": "L 시스템에어컨. 융무. 보증금 5억 반전세 가능. 커뮤니티 편리 ",
    "realtor": "월드공인중개사사무소",
-   "price_text": "100000"
-  },
-  {
-   "article_no": "2660191508",
-   "trade": "B1",
-   "deposit": 100000,
-   "rent": 0,
-   "area_exclusive": 84.98,
-   "area_supply": 111.85,
-   "floor": "고/21",
-   "building": "5610",
-   "direction": "SS",
-   "confirmed": "2026-11-06",
-   "description": "융자무,시스템에어컨유,조용한로얄동,초중고근접동",
-   "realtor": "위례호반그랜드공인중개사사무소",
    "price_text": "100000"
   },
   {
@@ -1924,6 +1849,51 @@
    "price_text": "50000/160"
   },
   {
+   "article_no": "2666319221",
+   "trade": "B2",
+   "deposit": 60000,
+   "rent": 160,
+   "area_exclusive": 84.98,
+   "area_supply": 111.85,
+   "floor": "9/15",
+   "building": "5615",
+   "direction": "WS",
+   "confirmed": "2026-12-07",
+   "description": "빠른입주가능  보증금 조정가능전망 햇살좋은 집 지하철 가까운 동입니다",
+   "realtor": "명품현대공인중개사사무소",
+   "price_text": "60000/160"
+  },
+  {
+   "article_no": "2666276367",
+   "trade": "B2",
+   "deposit": 60000,
+   "rent": 160,
+   "area_exclusive": 84.98,
+   "area_supply": 111.85,
+   "floor": "9/15",
+   "building": "5615",
+   "direction": "WS",
+   "confirmed": "2026-12-07",
+   "description": "L 하시입주. 입주일 편히 조정가능. 지하철 도보권 근접",
+   "realtor": "월드공인중개사사무소",
+   "price_text": "60000/160"
+  },
+  {
+   "article_no": "2666273614",
+   "trade": "B2",
+   "deposit": 60000,
+   "rent": 160,
+   "area_exclusive": 84.98,
+   "area_supply": 111.85,
+   "floor": "9/15",
+   "building": "5615",
+   "direction": "WS",
+   "confirmed": "2026-12-07",
+   "description": "시온 빠른입주 남위례역 가까운동 로얄동 융자무 에어컨 초중고학세권",
+   "realtor": "시온공인중개사사무소",
+   "price_text": "60000/160"
+  },
+  {
    "article_no": "2666251445",
    "trade": "B2",
    "deposit": 60000,
@@ -1939,7 +1909,7 @@
    "price_text": "60000/160"
   },
   {
-   "article_no": "2666112257",
+   "article_no": "2666107385",
    "trade": "B2",
    "deposit": 60000,
    "rent": 160,
@@ -1949,8 +1919,38 @@
    "building": "5615",
    "direction": "WS",
    "confirmed": "2026-12-05",
-   "description": "빠른입주가능  보증금 조정가능전망 햇살좋은 집 지하철 가까운 동입니다",
-   "realtor": "명품현대공인중개사사무소",
+   "description": "입주 남위례역 가까운동  로얄동 초중고 인접단지",
+   "realtor": "단지내래미안이편한부동산중개법인 주식회사",
+   "price_text": "60000/160"
+  },
+  {
+   "article_no": "2666148891",
+   "trade": "B2",
+   "deposit": 60000,
+   "rent": 160,
+   "area_exclusive": 84.98,
+   "area_supply": 111.85,
+   "floor": "9/15",
+   "building": "5615",
+   "direction": "WS",
+   "confirmed": "2026-12-05",
+   "description": "융무 채광밝은 집 에어컨 알파룸 초중고 인접 남위례역 도보권",
+   "realtor": "금메달공인중개사사무소",
+   "price_text": "60000/160"
+  },
+  {
+   "article_no": "2666120694",
+   "trade": "B2",
+   "deposit": 60000,
+   "rent": 160,
+   "area_exclusive": 84.98,
+   "area_supply": 111.85,
+   "floor": "9/15",
+   "building": "5615",
+   "direction": "WS",
+   "confirmed": "2026-12-05",
+   "description": "34A 빠른입주가능 채광굿 남위례역인접동 커뮤니티굿 학군우수",
+   "realtor": "엘리트래미안e편한공인중개사사무소",
    "price_text": "60000/160"
   },
   {
@@ -1999,7 +1999,7 @@
    "price_text": "60000/160"
   },
   {
-   "article_no": "2666148891",
+   "article_no": "2666204201",
    "trade": "B2",
    "deposit": 60000,
    "rent": 160,
@@ -2009,38 +2009,8 @@
    "building": "5615",
    "direction": "WS",
    "confirmed": "2026-12-05",
-   "description": "융무 채광밝은 집 에어컨 알파룸 초중고 인접 남위례역 도보권",
-   "realtor": "금메달공인중개사사무소",
-   "price_text": "60000/160"
-  },
-  {
-   "article_no": "2666107385",
-   "trade": "B2",
-   "deposit": 60000,
-   "rent": 160,
-   "area_exclusive": 84.98,
-   "area_supply": 111.85,
-   "floor": "9/15",
-   "building": "5615",
-   "direction": "WS",
-   "confirmed": "2026-12-05",
-   "description": "입주 남위례역 가까운동  로얄동 초중고 인접단지",
-   "realtor": "단지내래미안이편한부동산중개법인 주식회사",
-   "price_text": "60000/160"
-  },
-  {
-   "article_no": "2666120694",
-   "trade": "B2",
-   "deposit": 60000,
-   "rent": 160,
-   "area_exclusive": 84.98,
-   "area_supply": 111.85,
-   "floor": "9/15",
-   "building": "5615",
-   "direction": "WS",
-   "confirmed": "2026-12-05",
-   "description": "34A 빠른입주가능 채광굿 남위례역인접동 커뮤니티굿 학군우수",
-   "realtor": "엘리트래미안e편한공인중개사사무소",
+   "description": "34P 융무 에어컨 방3화장실2 초중고 인접 빠른입주",
+   "realtor": "센트럴자이단지내 위례공인중개사사무소",
    "price_text": "60000/160"
   },
   {
@@ -2059,51 +2029,6 @@
    "price_text": "60000/160"
   },
   {
-   "article_no": "2666204201",
-   "trade": "B2",
-   "deposit": 60000,
-   "rent": 160,
-   "area_exclusive": 84.98,
-   "area_supply": 111.85,
-   "floor": "9/15",
-   "building": "5615",
-   "direction": "WS",
-   "confirmed": "2026-12-05",
-   "description": "34P 융무 에어컨 방3화장실2 초중고 인접 빠른입주",
-   "realtor": "센트럴자이단지내 위례공인중개사사무소",
-   "price_text": "60000/160"
-  },
-  {
-   "article_no": "2666088808",
-   "trade": "B2",
-   "deposit": 60000,
-   "rent": 160,
-   "area_exclusive": 84.98,
-   "area_supply": 111.85,
-   "floor": "9/15",
-   "building": "5615",
-   "direction": "WS",
-   "confirmed": "2026-12-05",
-   "description": "시온 빠른입주 남위례역 가까운동 로얄동 융자무 에어컨 초중고학세권",
-   "realtor": "시온공인중개사사무소",
-   "price_text": "60000/160"
-  },
-  {
-   "article_no": "2665947594",
-   "trade": "B2",
-   "deposit": 60000,
-   "rent": 160,
-   "area_exclusive": 84.98,
-   "area_supply": 111.85,
-   "floor": "9/15",
-   "building": "5615",
-   "direction": "WS",
-   "confirmed": "2026-12-04",
-   "description": "융자무 빠른입주가 에어컨 트인조망 남위례역도보 초중고학세권 편의시설굿",
-   "realtor": "단지내래미안이편한부동산중개법인 주식회사",
-   "price_text": "60000/160"
-  },
-  {
    "article_no": "2665979045",
    "trade": "B2",
    "deposit": 60000,
@@ -2119,7 +2044,7 @@
    "price_text": "60000/160"
   },
   {
-   "article_no": "2665842444",
+   "article_no": "2665947594",
    "trade": "B2",
    "deposit": 60000,
    "rent": 160,
@@ -2129,8 +2054,8 @@
    "building": "5615",
    "direction": "WS",
    "confirmed": "2026-12-04",
-   "description": "L 하시입주. 입주일 편히 조정가능. 지하철 도보권 근접",
-   "realtor": "월드공인중개사사무소",
+   "description": "융자무 빠른입주가 에어컨 트인조망 남위례역도보 초중고학세권 편의시설굿",
+   "realtor": "단지내래미안이편한부동산중개법인 주식회사",
    "price_text": "60000/160"
   },
   {
@@ -2164,21 +2089,6 @@
    "price_text": "60000/160"
   },
   {
-   "article_no": "2665591081",
-   "trade": "B2",
-   "deposit": 60000,
-   "rent": 160,
-   "area_exclusive": 84.98,
-   "area_supply": 111.85,
-   "floor": "9/15",
-   "building": "5615",
-   "direction": "WS",
-   "confirmed": "2026-12-03",
-   "description": "34,즉시입주가 남위례역최근접선호동 융자무 에어컨유",
-   "realtor": "위례래미안공인중개사사무소",
-   "price_text": "60000/160"
-  },
-  {
    "article_no": "2665804255",
    "trade": "B2",
    "deposit": 60000,
@@ -2191,6 +2101,21 @@
    "confirmed": "2026-12-03",
    "description": "빠른입주 가능  로얄동  남위례역 가까운동입니다",
    "realtor": "명품래미안공인중개사사무소",
+   "price_text": "60000/160"
+  },
+  {
+   "article_no": "2665591081",
+   "trade": "B2",
+   "deposit": 60000,
+   "rent": 160,
+   "area_exclusive": 84.98,
+   "area_supply": 111.85,
+   "floor": "9/15",
+   "building": "5615",
+   "direction": "WS",
+   "confirmed": "2026-12-03",
+   "description": "34,즉시입주가 남위례역최근접선호동 융자무 에어컨유",
+   "realtor": "위례래미안공인중개사사무소",
    "price_text": "60000/160"
   },
   {
@@ -2299,7 +2224,7 @@
    "price_text": "60000/160"
   },
   {
-   "article_no": "2666112230",
+   "article_no": "2666090345",
    "trade": "B2",
    "deposit": 60000,
    "rent": 160,
@@ -2309,8 +2234,8 @@
    "building": "5618",
    "direction": "WS",
    "confirmed": "2026-12-05",
-   "description": "빠른입주가능 시스템에어컨풀  햇살좋은 집 판상형 방3 알파룸",
-   "realtor": "명품현대공인중개사사무소",
+   "description": "남위례역 도보권. 빠른입주 가능. 깔끔하고 채광 상태 좋음. 초중고인접",
+   "realtor": "위례열린공인중개사사무소",
    "price_text": "60000/160"
   },
   {
@@ -2329,21 +2254,6 @@
    "price_text": "60000/160"
   },
   {
-   "article_no": "2666090345",
-   "trade": "B2",
-   "deposit": 60000,
-   "rent": 160,
-   "area_exclusive": 84.98,
-   "area_supply": 111.85,
-   "floor": "13/18",
-   "building": "5618",
-   "direction": "WS",
-   "confirmed": "2026-12-05",
-   "description": "남위례역 도보권. 빠른입주 가능. 깔끔하고 채광 상태 좋음. 초중고인접",
-   "realtor": "위례열린공인중개사사무소",
-   "price_text": "60000/160"
-  },
-  {
    "article_no": "2665979134",
    "trade": "B2",
    "deposit": 60000,
@@ -2355,6 +2265,21 @@
    "direction": "WS",
    "confirmed": "2026-12-04",
    "description": "34, 융자무 즉시입주가 남위례역근접로얄동 풀에어컨 트인조망 채광우수",
+   "realtor": "위례래미안공인중개사사무소",
+   "price_text": "60000/160"
+  },
+  {
+   "article_no": "2665592370",
+   "trade": "B2",
+   "deposit": 60000,
+   "rent": 160,
+   "area_exclusive": 84.98,
+   "area_supply": 111.85,
+   "floor": "13/18",
+   "building": "5618",
+   "direction": "WS",
+   "confirmed": "2026-12-03",
+   "description": "34, 판상형 즉시입주가 보증금조율가 지하철역근접동 상권이용편리 채광우수",
    "realtor": "위례래미안공인중개사사무소",
    "price_text": "60000/160"
   },
@@ -2371,21 +2296,6 @@
    "confirmed": "2026-12-03",
    "description": "빠른입주 가능 시스템에어컨 설치  밝은집입니다",
    "realtor": "명품래미안공인중개사사무소",
-   "price_text": "60000/160"
-  },
-  {
-   "article_no": "2665592370",
-   "trade": "B2",
-   "deposit": 60000,
-   "rent": 160,
-   "area_exclusive": 84.98,
-   "area_supply": 111.85,
-   "floor": "13/18",
-   "building": "5618",
-   "direction": "WS",
-   "confirmed": "2026-12-03",
-   "description": "34, 판상형 즉시입주가 보증금조율가 지하철역근접동 상권이용편리 채광우수",
-   "realtor": "위례래미안공인중개사사무소",
    "price_text": "60000/160"
   },
   {
@@ -2599,21 +2509,6 @@
    "price_text": "50000/200"
   },
   {
-   "article_no": "2660181884",
-   "trade": "B2",
-   "deposit": 50000,
-   "rent": 200,
-   "area_exclusive": 84.98,
-   "area_supply": 111.85,
-   "floor": "16/21",
-   "building": "5609",
-   "direction": "SS",
-   "confirmed": "2026-11-06",
-   "description": "융자무,시스템에어컨유,조용한로얄동,초중고근접동",
-   "realtor": "위례호반그랜드공인중개사사무소",
-   "price_text": "50000/200"
-  },
-  {
    "article_no": "2665387110",
    "trade": "B2",
    "deposit": 50000,
@@ -2644,34 +2539,19 @@
    "price_text": "50000/200"
   },
   {
-   "article_no": "2660068502",
+   "article_no": "2666306988",
    "trade": "B2",
-   "deposit": 50000,
-   "rent": 200,
-   "area_exclusive": 84.98,
-   "area_supply": 111.85,
-   "floor": "고/21",
-   "building": "5609",
+   "deposit": 20000,
+   "rent": 280,
+   "area_exclusive": 75.98,
+   "area_supply": 101.01,
+   "floor": "중/18",
+   "building": "5614",
    "direction": "WS",
-   "confirmed": "2026-11-06",
-   "description": "에어컨유, 위례역도보권, 컨디션아주좋음, 트인뷰  ",
-   "realtor": "두리 공인중개사 사무소",
-   "price_text": "50000/200"
-  },
-  {
-   "article_no": "2660191875",
-   "trade": "B2",
-   "deposit": 50000,
-   "rent": 200,
-   "area_exclusive": 84.98,
-   "area_supply": 111.85,
-   "floor": "고/21",
-   "building": "5610",
-   "direction": "SS",
-   "confirmed": "2026-11-06",
-   "description": "융자무,시스템에어컨유,조용한로얄동,초중고근접동",
-   "realtor": "위례호반그랜드공인중개사사무소",
-   "price_text": "50000/200"
+   "confirmed": "2026-12-07",
+   "description": "시스템에어컨풀 햇살좋고 전망좋은 집이에요 공동x",
+   "realtor": "명품현대공인중개사사무소",
+   "price_text": "20000/280"
   },
   {
    "article_no": "2666121872",
@@ -2686,21 +2566,6 @@
    "confirmed": "2026-12-05",
    "description": "시스템에어컨풀 공동x 남위례역 가까운 동입니다",
    "realtor": "명품래미안공인중개사사무소",
-   "price_text": "20000/280"
-  },
-  {
-   "article_no": "2666112244",
-   "trade": "B2",
-   "deposit": 20000,
-   "rent": 280,
-   "area_exclusive": 75.98,
-   "area_supply": 101.01,
-   "floor": "중/18",
-   "building": "5614",
-   "direction": "WS",
-   "confirmed": "2026-12-05",
-   "description": "시스템에어컨풀 햇살좋고 전망좋은 집이에요 공동x",
-   "realtor": "명품현대공인중개사사무소",
    "price_text": "20000/280"
   },
   {
